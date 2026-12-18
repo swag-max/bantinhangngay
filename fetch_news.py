@@ -4,16 +4,46 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 
 VN = timezone(timedelta(hours=7))
-PER_SOURCE = 2          # số tin lấy từ mỗi báo cho mỗi chủ đề
+PER_SOURCE = 1          # số tin lấy từ mỗi báo cho mỗi chủ đề
 KEEP_DAYS = 7           # số ngày lưu lại
 MODEL = "claude-haiku-5-5"
 
 FEEDS = {
-    "Thời sự":   [("VnExpress", "https://vnexpress.net/rss/thoi-su.rss"),   ("Tuổi Trẻ", "https://tuoitre.vn/rss/thoi-su.rss")],
-    "Thế giới":  [("VnExpress", "https://vnexpress.net/rss/the-gioi.rss"),  ("Tuổi Trẻ", "https://tuoitre.vn/rss/the-gioi.rss")],
-    "Kinh tế":   [("VnExpress", "https://vnexpress.net/rss/kinh-doanh.rss"),("Tuổi Trẻ", "https://tuoitre.vn/rss/kinh-doanh.rss")],
-    "Công nghệ": [("VnExpress", "https://vnexpress.net/rss/so-hoa.rss"),    ("Tuổi Trẻ", "https://tuoitre.vn/rss/nhip-song-so.rss")],
-    "Thể thao":  [("VnExpress", "https://vnexpress.net/rss/the-thao.rss"),  ("Tuổi Trẻ", "https://tuoitre.vn/rss/the-thao.rss")],
+    "Thời sự": [
+        ("VnExpress", "https://vnexpress.net/rss/thoi-su.rss"),
+        ("Tuổi Trẻ", "https://tuoitre.vn/rss/thoi-su.rss"),
+        ("Thanh Niên", "https://thanhnien.vn/rss/thoi-su.rss"),
+        ("Dân Trí", "https://dantri.com.vn/rss/xa-hoi.rss"),
+        ("VietnamPlus", "https://www.vietnamplus.vn/rss/xahoi-314.rss"),
+    ],
+    "Thế giới": [
+        ("VnExpress", "https://vnexpress.net/rss/the-gioi.rss"),
+        ("Tuổi Trẻ", "https://tuoitre.vn/rss/the-gioi.rss"),
+        ("Thanh Niên", "https://thanhnien.vn/rss/the-gioi.rss"),
+        ("Dân Trí", "https://dantri.com.vn/rss/the-gioi.rss"),
+        ("VietnamPlus", "https://www.vietnamplus.vn/rss/thegioi-209.rss"),
+    ],
+    "Kinh tế": [
+        ("VnExpress", "https://vnexpress.net/rss/kinh-doanh.rss"),
+        ("Tuổi Trẻ", "https://tuoitre.vn/rss/kinh-doanh.rss"),
+        ("Thanh Niên", "https://thanhnien.vn/rss/tai-chinh-kinh-doanh.rss"),
+        ("Dân Trí", "https://dantri.com.vn/rss/kinh-doanh.rss"),
+        ("VietnamPlus", "https://www.vietnamplus.vn/rss/kinhte-311.rss"),
+    ],
+    "Công nghệ": [
+        ("VnExpress", "https://vnexpress.net/rss/so-hoa.rss"),
+        ("Tuổi Trẻ", "https://tuoitre.vn/rss/nhip-song-so.rss"),
+        ("Thanh Niên", "https://thanhnien.vn/rss/cong-nghe.rss"),
+        ("Dân Trí", "https://dantri.com.vn/rss/suc-manh-so.rss"),
+        ("VietnamPlus", "https://www.vietnamplus.vn/rss/congnghe-212.rss"),
+    ],
+    "Thể thao": [
+        ("VnExpress", "https://vnexpress.net/rss/the-thao.rss"),
+        ("Tuổi Trẻ", "https://tuoitre.vn/rss/the-thao.rss"),
+        ("Thanh Niên", "https://thanhnien.vn/rss/the-thao.rss"),
+        ("Dân Trí", "https://dantri.com.vn/rss/the-thao.rss"),
+        ("VietnamPlus", "https://www.vietnamplus.vn/rss/thethao-214.rss"),
+    ],
 }
 
 def clean(t):
@@ -46,7 +76,7 @@ def ai_summarize(items):
               "- overview: 2-3 câu điểm nhanh trong ngày\n"
               "- summaries: tóm tắt mỗi tin 1-2 câu, khóa là số thứ tự\n"
               'Chỉ trả về JSON dạng {"overview":"...","summaries":{"0":"...","1":"..."}}\n\n' + lines)
-    body = json.dumps({"model": MODEL, "max_tokens": 3000,
+    body = json.dumps({"model": MODEL, "max_tokens": 6000,
                        "messages": [{"role": "user", "content": prompt}]}).encode()
     req = urllib.request.Request("https://api.anthropic.com/v1/messages", data=body, headers={
         "x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"})
