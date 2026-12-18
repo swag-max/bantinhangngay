@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Bản tin hằng ngày</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{--bg:#f7f5f0;--card:#fff;--ink:#1f2328;--mute:#6b7280;--line:#e5e1d8;--accent:#b4442b;--chip:#efeae0;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#17181a;--card:#222426;--ink:#ecebe6;--mute:#9a9da3;--line:#34373a;--accent:#e2735a;--chip:#2c2f31}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Georgia,"Times New Roman",serif}
+main{max-width:720px;margin:0 auto;padding:28px 18px 60px}
+h1{font-size:30px;margin:0}
+.sub{color:var(--mute);font:14px system-ui,sans-serif;margin:2px 0 18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 16px;font-family:system-ui,sans-serif}
+.chip{border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;padding:5px 13px;font:inherit;font-size:14px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--accent);color:#fff;border-color:var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px 16px 10px}
+.overview{font-size:17px;padding:12px 0 4px}
+.item{padding:14px 0;border-top:1px solid var(--line)}
+.card>.item:first-child{border-top:0}
+.tag{font:600 11px system-ui,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--accent)}
+.item h3{margin:2px 0 4px;font-size:18px;line-height:1.35}
+.item p{margin:0 0 4px}
+.item a{font:13px system-ui,sans-serif;color:var(--mute)}
+.msg{color:var(--mute);font-family:system-ui,sans-serif;text-align:center;padding:40px 0}
+</style>
+</head>
+<body>
+<main>
+  <h1>Bản tin hằng ngày</h1>
+  <p class="sub" id="meta"></p>
+  <div class="chips" id="days"></div>
+  <div class="chips" id="topics"></div>
+  <div id="out"><p class="msg">Đang tải…</p></div>
+</main>
+<script>
+let DAYS=[],cur=0,topic="Tất cả";
+const $=id=>document.getElementById(id);
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const fmt=k=>k.split("-").reverse().join("/");
+function chip(label,on,fn){const b=el("button","chip",label);b.type="button";b.setAttribute("aria-pressed",on);b.onclick=fn;return b}
+
+function render(){
+  const d=DAYS[cur],out=$("out");out.textContent="";
+  $("meta").textContent="Cập nhật lúc "+d.updated+" ngày "+fmt(d.date)+(d.ai?" · tóm tắt bởi AI":" · tóm tắt từ RSS của báo");
+  $("days").textContent="";
+  DAYS.forEach((x,i)=>$("days").appendChild(chip(fmt(x.date),i===cur,()=>{cur=i;topic="Tất cả";render()})));
+  const tps=["Tất cả",...new Set(d.items.map(i=>i.topic))];
+  $("topics").textContent="";
+  tps.forEach(t=>$("topics").appendChild(chip(t,t===topic,()=>{topic=t;render()})));
+  const card=el("div","card");
+  if(d.overview&&topic==="Tất cả")card.appendChild(el("p","overview",d.overview));
+  d.items.filter(i=>topic==="Tất cả"||i.topic===topic).forEach(i=>{
+    const r=el("div","item");
+    r.appendChild(el("div","tag",i.topic));
+    r.appendChild(el("h3",null,i.title));
+    r.appendChild(el("p",null,i.summary));
+    if(/^https:\/\//.test(i.url)){const a=el("a",null,"Đọc tiếp tại "+i.source);a.href=i.url;a.target="_blank";a.rel="noopener noreferrer";r.appendChild(a)}
+    card.appendChild(r);
+  });
+  out.appendChild(card);
+}
+
+fetch("news.json?"+Date.now()).then(r=>r.json()).then(j=>{
+  DAYS=j.days||[];
+  if(!DAYS.length)throw 0;
+  render();
+}).catch(()=>{$("out").innerHTML="";$("out").appendChild(el("p","msg","Chưa có bản tin. Hãy chạy workflow lần đầu (xem README)."))});
+</script>
+</body>
+</html>
