@@ -51,7 +51,10 @@ main{max-width:1020px;margin:0 auto;padding:36px 22px 72px}
 /* Các chuyên mục */
 .sec{margin-top:40px}
 .sec h2{display:flex;align-items:center;gap:16px;margin:0 0 6px;font:700 26px/1.2 var(--serif)}
-.sec h2::after{content:"";flex:1;height:1px;background:var(--rule)}
+.sec h2 .ln{flex:1;height:1px;background:var(--rule)}
+.cats{display:flex;flex-wrap:wrap;gap:4px 14px;font:400 13px/1.4 var(--sans);color:var(--mute)}
+.cats a{color:var(--ink);font-weight:500;text-underline-offset:3px}
+.cats a:hover,.cats a:focus-visible{color:var(--indigo)}
 .grid{display:grid;grid-template-columns:1fr;gap:0 40px}
 .item{padding:18px 0;border-top:1px solid var(--rule)}
 .sec h2+.grid .item:first-child{border-top:0}
@@ -59,7 +62,9 @@ main{max-width:1020px;margin:0 auto;padding:36px 22px 72px}
 .item h3 a{text-decoration:none;background:linear-gradient(var(--indigo),var(--indigo)) 0 100%/0 2px no-repeat}
 .item h3 a:hover,.item h3 a:focus-visible{background-size:100% 2px}
 .item p{margin:0 0 8px;max-width:38em;color:var(--ink);opacity:.86;font-size:17px}
-.src{font:500 13px/1 var(--sans);color:var(--mute)}
+.src{font:500 13.5px/1.3 var(--sans);color:var(--indigo);text-decoration:underline;text-underline-offset:3px}
+.src:hover{text-decoration-thickness:2px}
+.foot a{color:var(--ink);font-weight:500}
 @media (min-width:780px){
   .grid{grid-template-columns:1fr 1fr}
   .item.first{grid-column:1/-1}
@@ -97,12 +102,16 @@ main{max-width:1020px;margin:0 auto;padding:36px 22px 72px}
   </nav>
 
   <div id="out"></div>
-  <p class="foot">Tiêu đề và tóm tắt lấy từ VnExpress và Tuổi Trẻ. Bấm vào tiêu đề để đọc bài đầy đủ trên trang báo.</p>
+  <p class="foot">Tiêu đề và tóm tắt lấy từ <a href="https://vnexpress.net" target="_blank" rel="noopener noreferrer">VnExpress</a> và <a href="https://tuoitre.vn" target="_blank" rel="noopener noreferrer">Tuổi Trẻ</a>. Bấm vào tiêu đề hoặc “Đọc tiếp” để đọc bài đầy đủ trên trang báo.</p>
 </main>
 
 <script>
 const WD=["Chủ nhật","Thứ hai","Thứ ba","Thứ tư","Thứ năm","Thứ sáu","Thứ bảy"];
 const AB=["CN","T2","T3","T4","T5","T6","T7"];
+const SITES={
+  "VnExpress":{cats:{"Thời sự":"https://vnexpress.net/thoi-su","Thế giới":"https://vnexpress.net/the-gioi","Kinh tế":"https://vnexpress.net/kinh-doanh","Công nghệ":"https://vnexpress.net/so-hoa","Thể thao":"https://vnexpress.net/the-thao"}},
+  "Tuổi Trẻ":{cats:{"Thời sự":"https://tuoitre.vn/thoi-su.htm","Thế giới":"https://tuoitre.vn/the-gioi.htm","Kinh tế":"https://tuoitre.vn/kinh-doanh.htm","Công nghệ":"https://tuoitre.vn/nhip-song-so.htm","Thể thao":"https://tuoitre.vn/the-thao.htm"}}
+};
 let DAYS=[],cur=0,topic="Tất cả";
 const $=id=>document.getElementById(id);
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
@@ -137,7 +146,15 @@ function render(){
   const out=$("out");out.textContent="";
   tps.filter(t=>topic==="Tất cả"||t===topic).forEach(t=>{
     const sec=el("section","sec");
-    sec.appendChild(el("h2",null,t));
+    const h2=el("h2",null,t);
+    h2.appendChild(el("span","ln"));
+    const links=Object.entries(SITES).filter(([n,x])=>x.cats[t]);
+    if(links.length){
+      const c=el("span","cats");c.appendChild(el("span",null,"Xem thêm trên"));
+      links.forEach(([n,x])=>{const a=el("a",null,n);a.href=x.cats[t];a.target="_blank";a.rel="noopener noreferrer";c.appendChild(a)});
+      h2.appendChild(c);
+    }
+    sec.appendChild(h2);
     const g=el("div","grid");
     d.items.filter(i=>i.topic===t).forEach((i,n)=>{
       const a=el("article","item"+(n===0?" first":""));
@@ -145,7 +162,8 @@ function render(){
       if(/^https:\/\//.test(i.url)){const l=el("a",null,i.title);l.href=i.url;l.target="_blank";l.rel="noopener noreferrer";h.appendChild(l)}else h.textContent=i.title;
       a.appendChild(h);
       if(i.summary)a.appendChild(el("p",null,i.summary));
-      a.appendChild(el("span","src",i.source));
+      if(/^https:\/\//.test(i.url)){const l=el("a","src","Đọc tiếp trên "+i.source);l.href=i.url;l.target="_blank";l.rel="noopener noreferrer";a.appendChild(l)}
+      else a.appendChild(el("span","src",i.source));
       g.appendChild(a);
     });
     sec.appendChild(g);out.appendChild(sec);
