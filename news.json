@@ -1,6 +1,133 @@
 {
  "days": [
   {
+   "date": "2026-12-19",
+   "updated": "10:53",
+   "ai": false,
+   "overview": "",
+   "items": [
+    {
+     "source": "VnExpress",
+     "title": "Cháy dãy nhà ở Cần Thơ, tìm thấy một thi thể trong 5 người mất tích",
+     "url": "https://vnexpress.net/chay-day-nha-o-can-tho-tim-thay-mot-thi-the-trong-5-nguoi-mat-tich-5157815.html",
+     "summary": "Sáu căn nhà ở chợ Trung An, phường Trung Nhứt, bốc cháy dữ dội, năm người cùng gia đình mắc kẹt ở cửa hàng, trong đó một thi thể đã được tìm thấy, sáng 19/12.",
+     "topic": "Thời sự"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Người bệnh ung thư máu có thể sống hàng thập kỷ nhờ những phương pháp nào?",
+     "url": "https://tuoitre.vn/nguoi-benh-ung-thu-mau-co-the-song-hang-thap-ky-nho-nhung-phuong-phap-nao-100261219091958771.htm",
+     "summary": "Các phương pháp điều trị nhắm trúng đích, liệu pháp miễn dịch và ghép tế bào gốc đang mở thêm cơ hội lui bệnh, kéo dài thời gian sống cho người mắc ung thư máu.",
+     "topic": "Thời sự"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "Hà Nội, 80 năm từ mùa đông ấy: Những địa danh 'kể chuyện' lịch sử",
+     "url": "https://thanhnien.vn/ha-noi-80-nam-tu-mua-dong-ay-nhung-dia-danh-ke-chuyen-lich-su-185261219100420895.htm",
+     "summary": "80 năm sau thời khắc Chủ tịch Hồ Chí Minh viết 'Lời kêu gọi Toàn quốc kháng chiến', những chứng tích lịch sử ở Hà Nội vẫn được gìn giữ, tinh thần 'Quyết tử để Tổ quốc quyết sinh' vẫn được trao truyền.",
+     "topic": "Thời sự"
+    },
+    {
+     "source": "VnExpress",
+     "title": "Ngôi nhà bay bằng 609 quả bóng, tái hiện phim hoạt hình 'Up'",
+     "url": "https://vnexpress.net/ngoi-nha-bay-bang-609-qua-bong-tai-hien-phim-hoat-hinh-up-5157663.html",
+     "summary": "Ngôi nhà gắn 609 quả bóng bay chứa khí heli chở theo 4 người bay trên bầu trời miền nam California khoảng 8 giờ, trong màn tái hiện bộ phim hoạt hình Up.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Dòng người tiễn biệt đầu bếp gốc Hoa trong vụ hành hung chấn động New York",
+     "url": "https://tuoitre.vn/dong-nguoi-tien-biet-dau-bep-goc-hoa-trong-vu-hanh-hung-chan-dong-new-york-100261219075932498.htm",
+     "summary": "Dòng người mang theo những bông hoa trắng nối dài bên ngoài nhà tang lễ tiễn biệt ông Jacky Liang.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "Quốc hội Mỹ thông qua luật cấm ô tô Trung Quốc",
+     "url": "https://thanhnien.vn/quoc-hoi-my-thong-qua-luat-cam-o-to-trung-quoc-18526121909171056.htm",
+     "summary": "Lưỡng viện quốc hội Mỹ đã bỏ phiếu thông qua dự luật cấm ô tô Trung Quốc tại thị trường Mỹ trong ít nhất 15 năm và chờ Tổng thống Donald Trump ra quyết định.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "Dân Trí",
+     "title": "Tổng thống Ukraine hối thúc Mỹ tiếp tục hỗ trợ dù \"có thể mệt mỏi\"",
+     "url": "https://dantri.com.vn/the-gioi/tong-thong-ukraine-hoi-thuc-my-tiep-tuc-ho-tro-du-co-the-met-moi-20261219092923125.htm",
+     "summary": "(Dân trí) - Tổng thống Ukraine Volodymyr Zelensky cho biết ông sẽ tiếp tục thúc đẩy Mỹ hỗ trợ quốc phòng ngay cả khi các quan chức Mỹ đôi lúc cảm thấy mệt mỏi trước những yêu cầu của ông.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "VnExpress",
+     "title": "Sếp OpenAI: Doanh nghiệp Việt loay hoay khai thác AI",
+     "url": "https://vnexpress.net/sep-openai-doanh-nghiep-viet-loay-hoay-khai-thac-ai-5157540.html",
+     "summary": "Doanh nghiệp Việt cần chuyển từ đặt câu hỏi sang giao việc cho AI nếu muốn thu hẹp khoảng cách năng lực và tăng cạnh tranh, theo đại diện OpenAI.",
+     "topic": "Kinh tế"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Giá cả đầu ngày: Trứng gà, nấm rơm giá mềm, hoa Tết bắt đầu vào vụ",
+     "url": "https://tuoitre.vn/gia-ca-dau-ngay-trung-ga-nam-rom-gia-mem-hoa-tet-bat-dau-vao-vu-100261219095736844.htm",
+     "summary": "Trứng gà công nghiệp tại nhiều siêu thị, chợ lẻ TP.HCM chỉ còn 25.000-30.000 đồng/chục, nấm rơm giảm hơn 40% so với tháng trước, trong khi các nhà vườn An Giang cũng bắt đầu vào vụ hoa Tết.",
+     "topic": "Kinh tế"
+    },
+    {
+     "source": "Dân Trí",
+     "title": "Thêm một công ty đa cấp tại TPHCM chấm dứt hoạt động",
+     "url": "https://dantri.com.vn/kinh-doanh/them-mot-cong-ty-da-cap-tai-tphcm-cham-dut-hoat-dong-20261219093456090.htm",
+     "summary": "(Dân trí) - Công ty TNHH MTV Visi Việt Nam đề nghị giải tỏa số tiền ký quỹ với lý do đã chấm dứt bán hàng đa cấp và nộp hồ sơ thông báo tới Ủy ban Cạnh tranh Quốc gia.",
+     "topic": "Kinh tế"
+    },
+    {
+     "source": "VnExpress",
+     "title": "Tàu vũ trụ quan sát Trái Đất từ góc nhìn 'người ngoài hành tinh'",
+     "url": "https://vnexpress.net/tau-vu-tru-quan-sat-trai-dat-tu-goc-nhin-nguoi-ngoai-hanh-tinh-5157346.html",
+     "summary": "Tàu vũ trụ NASA quan sát Trái Đất từ khoảng cách hàng triệu km, phát hiện ánh sáng phản chiếu từ đại dương có khả năng được dùng để tìm những hành tinh có thể hỗ trợ sự sống.",
+     "topic": "Công nghệ"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "AI giải những bài toán hóc búa nhất được vinh danh là 'đột phá khoa học năm 2026'",
+     "url": "https://tuoitre.vn/ai-giai-nhung-bai-toan-hoc-bua-nhat-duoc-vinh-danh-la-dot-pha-khoa-hoc-nam-2026-100261218142526042.htm",
+     "summary": "Tạp chí Science chọn tác động của trí tuệ nhân tạo (AI) đối với toán học là Phát hiện đột phá của năm 2026, giữa làn sóng những lời giải do AI tạo ra cho các bài toán hóc búa.",
+     "topic": "Công nghệ"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "Cách đăng ký người phụ thuộc trên eTax Mobile để được giảm trừ gia cảnh năm 2026",
+     "url": "https://thanhnien.vn/cach-dang-ky-nguoi-phu-thuoc-tren-etax-mobile-de-duoc-giam-tru-gia-canh-nam-2026-1852612190958591.htm",
+     "summary": "Người nộp thuế cần đăng ký người phụ thuộc trước ngày 31.12 để được giảm trừ gia cảnh năm 2026, có thể làm ngay trên ứng dụng eTax Mobile.",
+     "topic": "Công nghệ"
+    },
+    {
+     "source": "VnExpress",
+     "title": "Thông điệp ngầm của Mourinho sau cái ôm chặt Endrick",
+     "url": "https://vnexpress.net/thong-diep-ngam-cua-mourinho-sau-cai-om-chat-endrick-5157790.html",
+     "summary": "Chưa đầy một ngày sau khi Endrick công khai đòi ra đi, HLV Jose Mourinho ôm chặt tiền đạo người Brazil trong bữa tiệc Giáng sinh của Real Madrid, như một cách thể hiện mong muốn giữ chân tài năng 20 tuổi.",
+     "topic": "Thể thao"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Sudan xin FIFA tặng suất đặc cách dự World Cup 2030 vì... lý do nhân đạo",
+     "url": "https://tuoitre.vn/sudan-xin-fifa-tang-suat-dac-cach-du-world-cup-2030-vi-ly-do-nhan-dao-100261219092527054.htm",
+     "summary": "Liên đoàn bóng đá Sudan (SFA) đã gửi đơn đến FIFA xin cho đội tuyển Sudan được suất đặc cách dự World Cup 2030 vì... lý do nhân đạo.",
+     "topic": "Thể thao"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "David Beckham ra quyết định về Messi, sắp gia hạn với Suarez",
+     "url": "https://thanhnien.vn/david-beckham-ra-quyet-dinh-ve-messi-sap-gia-han-voi-suarez-185261219100403169.htm",
+     "summary": "Báo Tây Ban Nha Diario AS tiết lộ, các chủ sở hữu của Inter Miami gồm Jorge Mas và David Beckham đã có quyết định về nhân sự của đội bóng trong năm 2027, với Messi vẫn ở lại CLB và sắp gia hạn với tiền đạo Suarez.",
+     "topic": "Thể thao"
+    },
+    {
+     "source": "Dân Trí",
+     "title": "Siêu máy tính dự đoán kết quả trận đấu giữa Man Utd và Arsenal",
+     "url": "https://dantri.com.vn/the-thao/sieu-may-tinh-du-doan-ket-qua-tran-dau-giua-man-utd-va-arsenal-20261219004701843.htm",
+     "summary": "(Dân trí) - Với chuỗi phong độ tệ hại mùa này, siêu máy tính Opta dự đoán Man Utd chỉ có khoảng 12,7% cơ hội giành chiến thắng trước Arsenal trên sân Emirates ở vòng 16 Premier League.",
+     "topic": "Thể thao"
+    }
+   ]
+  },
+  {
    "date": "2026-12-18",
    "updated": "23:04",
    "ai": false,
