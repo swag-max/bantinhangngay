@@ -1,6 +1,133 @@
 {
  "days": [
   {
+   "date": "2026-12-21",
+   "updated": "01:09",
+   "ai": false,
+   "overview": "",
+   "items": [
+    {
+     "source": "VnExpress",
+     "title": "Tìm thấy người đàn ông dưới gầm cầu sau 5 ngày mất tích",
+     "url": "https://vnexpress.net/tim-thay-nguoi-dan-ong-duoi-gam-cau-sau-5-ngay-mat-tich-5158174.html",
+     "summary": "Người đàn ông 48 tuổi được gia đình và nhóm cứu hộ tình nguyện tìm thấy bên bờ suối dưới gầm cầu, trong tình trạng kiệt sức, sau 5 ngày mất tích.",
+     "topic": "Thời sự"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Thời tiết hôm nay 21-12: Miền Bắc rét sâu dưới 5 độ C, miền Nam giảm nóng",
+     "url": "https://tuoitre.vn/thoi-tiet-hom-nay-21-12-mien-bac-ret-sau-duoi-5-do-c-mien-nam-giam-nong-100261220174709433.htm",
+     "summary": "Hôm nay 21-12, thời tiết Bắc Bộ tiếp tục chịu ảnh hưởng mạnh của không khí lạnh, nhiệt độ giảm sâu. Nam Bộ cũng hạ nhiệt đôi chút nhờ không khí lạnh khuếch tán yếu.",
+     "topic": "Thời sự"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "Mẫu Sơn xuống 0 độ C, hàng trăm người vượt rét lên núi săn băng",
+     "url": "https://thanhnien.vn/mau-son-xuong-0-do-c-hang-tram-nguoi-vuot-ret-len-nui-san-bang-185261220201607505.htm",
+     "summary": "Nhiệt độ tại Mẫu Sơn (Lạng Sơn) giảm xuống 0 độ C vào sáng 20.12, khiến nước đọng trên cành cây, ngọn cỏ đóng băng mỏng. Hàng trăm người từ nhiều địa phương tìm đến đây săn băng, có người vượt gần 200 km từ Hà Nội.",
+     "topic": "Thời sự"
+    },
+    {
+     "source": "VnExpress",
+     "title": "Ông già Noel lặn xuống bể cho cá mập ăn",
+     "url": "https://vnexpress.net/ong-gia-noel-lan-xuong-be-cho-ca-map-an-5158204.html",
+     "summary": "Nhân viên thủy cung tại Brazil thực hiện truyền thống dịp Giáng sinh là mặc trang phục ông già Noel rồi lặn xuống bể cho động vật ăn.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Thị trưởng thành trì của Ukraine ở Donetsk kêu gọi người dân rời thành phố",
+     "url": "https://tuoitre.vn/thi-truong-thanh-tri-cua-ukraine-o-donetsk-keu-goi-nguoi-dan-roi-thanh-pho-100261220230509837.htm",
+     "summary": "Thị trưởng thành phố tiền tuyến Sloviansk ra lời kêu gọi các gia đình có trẻ em còn bám trụ hãy tận dụng lệnh ngừng bắn Giáng sinh để di tản khỏi đây.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "Tân Thủ tướng Israel tuyên bố 'không đầu hàng' sau cuộc biểu tình phản đối chính phủ",
+     "url": "https://thanhnien.vn/tan-thu-tuong-israel-tuyen-bo-khong-dau-hang-sau-cuoc-bieu-tinh-phan-doi-chinh-phu-185261220211614491.htm",
+     "summary": "Thủ tướng Israel Gadi Eisenkot kêu gọi phe đối lập hành động có trách nhiệm, sau cuộc biểu tình phản đối chính phủ dẫn đến tình trạng bạo loạn.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "Dân Trí",
+     "title": "Iran đóng cửa tất cả cơ quan chính phủ trong 1 ngày để tiết kiệm năng lượng",
+     "url": "https://dantri.com.vn/the-gioi/iran-dong-cua-tat-ca-co-quan-chinh-phu-trong-1-ngay-de-tiet-kiem-nang-luong-20261220220705701.htm",
+     "summary": "(Dân trí) - Iran thông báo đóng cửa các cơ quan nhà nước trên toàn quốc trong ngày 22/12 nhằm tiết kiệm nhiên liệu, truyền thông nhà nước đưa tin.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "VnExpress",
+     "title": "Việt Nam muốn phát triển thêm sàn thương mại điện tử nội địa",
+     "url": "https://vnexpress.net/viet-nam-muon-phat-trien-them-san-thuong-mai-dien-tu-noi-dia-5158202.html",
+     "summary": "Bộ Công Thương đang làm việc với một số tập đoàn trong nước để phát triển thêm nền tảng thương mại điện tử đủ sức cạnh tranh trong 1-2 năm tới, theo Cục trưởng Thương mại điện tử.",
+     "topic": "Kinh tế"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Chủ tịch Quốc hội đề nghị xây dựng Đà Lạt thành đô thị di sản thông minh",
+     "url": "https://tuoitre.vn/chu-tich-quoc-hoi-de-nghi-xay-dung-da-lat-thanh-do-thi-di-san-thong-minh-100261220232933205.htm",
+     "summary": "Trong đêm khai mạc Festival Hoa Đà Lạt, Chủ tịch Quốc hội Trần Thanh Mẫn đề nghị Lâm Đồng xây dựng Đà Lạt thành đô thị di sản thông minh, điểm đến an toàn và hấp dẫn với du khách.",
+     "topic": "Kinh tế"
+    },
+    {
+     "source": "Dân Trí",
+     "title": "Jeff Bezos và 2 quỹ tỷ phú rót vốn cho starup hút CO2 của cựu bộ trưởng Mỹ",
+     "url": "https://dantri.com.vn/kinh-doanh/jeff-bezos-va-2-quy-ty-phu-rot-von-cho-starup-hut-co2-cua-cuu-bo-truong-my-20261220130001620.htm",
+     "summary": "(Dân trí) - Startup Catharos do nhà khoa học đoạt giải Nobel Steven Chu đồng sáng lập huy động 68 triệu USD, hướng tới giảm chi phí công nghệ thu giữ CO2 trực tiếp từ khí quyển.",
+     "topic": "Kinh tế"
+    },
+    {
+     "source": "VnExpress",
+     "title": "Nhà nghiên cứu Google từ chức, cảnh báo 'thảm họa AI'",
+     "url": "https://vnexpress.net/nha-nghien-cuu-google-tu-chuc-canh-bao-tham-hoa-ai-5158176.html",
+     "summary": "Neel Nanda, chuyên gia cấp cao tại Google, rời công ty và lên tiếng cảnh báo cuộc đua công nghệ quá nóng có thể dẫn đến sự cố nghiêm trọng như \"thảm họa Chernobyl của AI\".",
+     "topic": "Công nghệ"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Nhà nghiên cứu hàng đầu Google bất ngờ từ chức, cảnh báo thảm họa 'Chernobyl AI'",
+     "url": "https://tuoitre.vn/nha-nghien-cuu-hang-dau-google-bat-ngo-tu-chuc-canh-bao-tham-hoa-chernobyl-ai-100261219170702703.htm",
+     "summary": "Một nhà nghiên cứu cấp cao của Google DeepMind bất ngờ từ chức, cảnh báo AI đang phát triển quá nhanh và có thể gây ra một sự cố nghiêm trọng được ví như thảm họa Chernobyl.",
+     "topic": "Công nghệ"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "Microsoft khuyên người dùng cài lại Windows 11 để khắc phục lỗi cập nhật",
+     "url": "https://thanhnien.vn/microsoft-khuyen-nguoi-dung-cai-lai-windows-11-de-khac-phuc-loi-cap-nhat-185261219103953789.htm",
+     "summary": "Một số máy tính không thể cài bản vá bảo mật tháng 12, khiến Microsoft phải đề xuất giải pháp sửa chữa hệ thống khá bất thường.",
+     "topic": "Công nghệ"
+    },
+    {
+     "source": "VnExpress",
+     "title": "Từ cuộc chiến pizza đến sự đảo chiều giữa Arsenal và Man Utd",
+     "url": "https://vnexpress.net/tu-cuoc-chien-pizza-den-su-dao-chieu-giua-arsenal-va-man-utd-5158181.html",
+     "summary": "Từng khiến Arsenal ôm hận trong những cuộc đối đầu nảy lửa, Man Utd giờ có thể phải học cách đại kình địch tái thiết đội bóng để tìm đường trở lại đỉnh cao Ngoại hạng Anh.",
+     "topic": "Thể thao"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Tâng bóng qua đầu thủ môn, cầu thủ U13 Việt Nam ghi bàn hạ U13 Nhật Bản",
+     "url": "https://tuoitre.vn/tang-bong-qua-dau-thu-mon-cau-thu-u13-viet-nam-ghi-ban-ha-u13-nhat-ban-10026122023034002.htm",
+     "summary": "Đội các ngôi sao U13 Việt Nam đã thắng các ngôi sao U13 Nhật Bản trong cuộc so tài tại Giải thiếu niên quốc tế U13 Việt Nam & Nhật Bản lần 8-2026 tại Bình Dương.",
+     "topic": "Thể thao"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "MMA tạo sức hút lớn trong nước",
+     "url": "https://thanhnien.vn/mma-tao-suc-hut-lon-trong-nuoc-185261220210626181.htm",
+     "summary": "Môn võ thuật tổng hợp (MMA) ngày càng tạo sức hút tại VN, mở ra cơ hội phát triển, xây dựng lực lượng VĐV đỉnh cao.",
+     "topic": "Thể thao"
+    },
+    {
+     "source": "Dân Trí",
+     "title": "Thủ môn Cao Văn Bình xuất sắc, SL Nghệ An chia điểm với CLB Đồng Nai",
+     "url": "https://dantri.com.vn/the-thao/thu-mon-cao-van-binh-xuat-sac-sl-nghe-an-chia-diem-voi-clb-dong-nai-20261220210601577.htm",
+     "summary": "(Dân trí) - Thủ môn đội tuyển U23 Việt Nam là Cao Văn Bình chơi xuất sắc, giúp CLB SL Nghệ An chia điểm với tỷ số 1-1 trước CLB bóng đá TP Đồng Nai ở vòng 13 V-League tối 20/12.",
+     "topic": "Thể thao"
+    }
+   ]
+  },
+  {
    "date": "2026-12-20",
    "updated": "17:36",
    "ai": false,
