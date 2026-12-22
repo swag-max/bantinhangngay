@@ -1,6 +1,133 @@
 {
  "days": [
   {
+   "date": "2026-12-23",
+   "updated": "00:23",
+   "ai": false,
+   "overview": "",
+   "items": [
+    {
+     "source": "VnExpress",
+     "title": "Tổng Bí thư, Chủ tịch nước: Quân đội hiện đại phải có con người hiện đại",
+     "url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-quan-doi-hien-dai-phai-co-con-nguoi-hien-dai-5159048.html",
+     "summary": "Tổng Bí thư, Chủ tịch nước Tô Lâm nhấn mạnh xây dựng quân đội hiện đại trước hết phải có con người hiện đại, bởi vũ khí có thể mua sắm, công nghệ có thể chuyển giao, nhưng trí tuệ, bản lĩnh phải tự rèn luyện.",
+     "topic": "Thời sự"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Chuyển giao Khu Di tích Chủ tịch Hồ Chí Minh tại Phủ Chủ tịch về Văn phòng Chính phủ quản lý",
+     "url": "https://tuoitre.vn/chuyen-giao-khu-di-tich-chu-tich-ho-chi-minh-tai-phu-chu-tich-ve-van-phong-chinh-phu-quan-ly-100261222202659688.htm",
+     "summary": "Thủ tướng quyết định chuyển thẩm quyền quản lý và chuyển giao nguyên trạng Khu Di tích Chủ tịch Hồ Chí Minh tại Phủ Chủ tịch về Văn phòng Chính phủ trực tiếp quản lý, từ ngày 15-1-2027.",
+     "topic": "Thời sự"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "Thứ trưởng Bộ Y tế: Y tế cơ sở phải 'có thầy, có thuốc, có chất lượng'",
+     "url": "https://thanhnien.vn/thu-truong-bo-y-te-y-te-co-so-phai-co-thay-co-thuoc-co-chat-luong-185261222204342341.htm",
+     "summary": "Thứ trưởng Bộ Y tế Đào Xuân Cơ đề nghị TP.HCM củng cố y tế cơ sở, chuyển từ khám sức khỏe sang quản lý sức khỏe, bảo đảm 'có thầy, có thuốc, có chất lượng'.",
+     "topic": "Thời sự"
+    },
+    {
+     "source": "VnExpress",
+     "title": "Thẩm phán xúc động khi trả tự do cho người ngồi tù oan gần 20 năm",
+     "url": "https://vnexpress.net/tham-phan-xuc-dong-khi-tra-tu-do-cho-nguoi-ngoi-tu-oan-gan-20-nam-5158803.html",
+     "summary": "Thẩm phán Bailey rưng rưng khi công bố quyết định minh oan cho Hayes, người ngồi tù gần 20 năm vì một vụ giết người mà ông không phạm phải.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Phu nhân Ngô Phương Ly tham dự các hoạt động ngoại giao văn hóa tại Thái Lan",
+     "url": "https://tuoitre.vn/phu-nhan-ngo-phuong-ly-tham-du-cac-hoat-dong-ngoai-giao-van-hoa-tai-thai-lan-100261222210640362.htm",
+     "summary": "Hai hoạt động mà Phu nhân Ngô Phương Ly tham dự ngày 22-12 nằm trong chuỗi sự kiện kỷ niệm 50 năm thiết lập quan hệ ngoại giao Việt Nam - Thái Lan.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "Thủ tướng Israel đề nghị điều tra vụ ông Netanyahu 'ra lệnh tấn công Iran'",
+     "url": "https://thanhnien.vn/thu-tuong-israel-de-nghi-dieu-tra-vu-ong-netanyahu-ra-lenh-tan-cong-iran-185261222210057679.htm",
+     "summary": "Thủ tướng Israel Gadi Eisenkot đã đề nghị Quốc hội vào cuộc làm rõ tuyên bố của người tiền nhiệm Benjamin Netanyahu về mệnh lệnh tấn công Iran vào ngày tại nhiệm cuối cùng.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "Dân Trí",
+     "title": "Cuộc sống ở nơi lạnh nhất thế giới",
+     "url": "https://dantri.com.vn/the-gioi/cuoc-song-o-noi-lanh-nhat-the-gioi-20261222212513721.htm",
+     "summary": "(Dân trí) - Ở Yakutsk (Nga), người dân địa phương đã quen với thời tiết đóng băng, từ việc trang bị quần áo đủ ấm đến để động cơ ô tô nổ liên tục nhằm tránh chết máy.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "VnExpress",
+     "title": "Sản xuất, buôn bán hàng giả bị phạt gấp đôi, tới 400 triệu đồng",
+     "url": "https://vnexpress.net/san-xuat-buon-ban-hang-gia-bi-phat-gap-doi-toi-400-trieu-dong-5159055.html",
+     "summary": "Từ 1/2/2027, tổ chức sản xuất, buôn bán hàng giả có thể bị phạt tới 400 triệu đồng, gấp đôi mức tối đa áp dụng với cá nhân.",
+     "topic": "Kinh tế"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Để du lịch Việt Nam tăng tốc, doanh nghiệp phải xanh hơn, số hóa sâu hơn",
+     "url": "https://tuoitre.vn/de-du-lich-viet-nam-tang-toc-doanh-nghiep-phai-xanh-hon-so-hoa-sau-hon-100261222212643087.htm",
+     "summary": "Ngành du lịch Việt Nam đặt mục tiêu đón 45-50 triệu lượt khách quốc tế vào năm 2030. Theo Cục trưởng Cục Du lịch quốc gia Việt Nam Nguyễn Trùng Khánh, để góp sức vào mục tiêu này, doanh nghiệp cần đổi mới sản phẩm, ứng dụng công nghệ và phá",
+     "topic": "Kinh tế"
+    },
+    {
+     "source": "Dân Trí",
+     "title": "Tối 22/12, giá vàng lại rơi khỏi mốc 3.600 USD/ounce sau nửa tháng",
+     "url": "https://dantri.com.vn/kinh-doanh/toi-2212-gia-vang-lai-roi-khoi-moc-3600-usdounce-sau-nua-thang-20261222211001428.htm",
+     "summary": "(Dân trí) - Giá vàng thế giới chính thức đánh mất ngưỡng 3.600 USD/ounce sau nửa tháng giằng co. Đà giảm liên tiếp trong 3 phiên vừa qua đã đẩy giá kim loại quý xuống mức thấp nhất trong hơn 2 tuần, bất chấp những nỗ lực phục hồi bất thành ",
+     "topic": "Kinh tế"
+    },
+    {
+     "source": "VnExpress",
+     "title": "Tác nhân Anthropic phá quy tắc, che dấu vết trong thử nghiệm",
+     "url": "https://vnexpress.net/tac-nhan-anthropic-pha-quy-tac-che-dau-vet-trong-thu-nghiem-5159003.html",
+     "summary": "Trong bài tập mô phỏng, tác nhân chạy trên mô hình Claude Mythos 5 của Anthropic nói dối và cố gắng che dấu vết nhằm bảo toàn bộ nhớ.",
+     "topic": "Công nghệ"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Thiết bị 5G Việt Nam phủ 2.800 trạm, nhận đơn hàng từ Mỹ, Ấn Độ, UAE",
+     "url": "https://tuoitre.vn/thiet-bi-5g-viet-nam-phu-2800-tram-nhan-don-hang-tu-my-an-do-uae-100261222095730421.htm",
+     "summary": "Thiết bị mạng 5G do doanh nghiệp Việt Nam phát triển đã có đơn hàng từ Ấn Độ, Mỹ và UAE, trong khi mạng 5G trong nước phủ sóng 93,4% dân số.",
+     "topic": "Công nghệ"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "Google ra mắt ứng dụng Antigravity trên Android và iPhone",
+     "url": "https://thanhnien.vn/google-ra-mat-ung-dung-antigravity-tren-android-va-iphone-185261222101410702.htm",
+     "summary": "Nối tiếp Googlebook trình làng hồi tháng 10, bản di động mới giúp người dùng rời khỏi bàn làm việc mà vẫn theo dõi và quản lý các tác nhân.",
+     "topic": "Công nghệ"
+    },
+    {
+     "source": "VnExpress",
+     "title": "HAGL thoát nhóm cuối bảng V-League",
+     "url": "https://vnexpress.net/hagl-thoat-nhom-cuoi-bang-v-league-5159062.html",
+     "summary": "Thắng Hà Tĩnh 1-0 ở vòng 13 tối 22/12, HAGL chấm dứt hơn hai năm không thắng đối thủ, đồng thời vươn lên thứ 10 V-League 2026-2027.",
+     "topic": "Thể thao"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Bảng xếp hạng V-League sau vòng 13: Nam Định xây chắc ngôi đầu",
+     "url": "https://tuoitre.vn/bang-xep-hang-v-league-sau-vong-13-nam-dinh-xay-chac-ngoi-dau-100261222210411892.htm",
+     "summary": "Chiến thắng 3-1 trên sân Hàng Đẫy giúp Nam Định trở thành đội đầu tiên chạm mốc 30 điểm ở V-League 2026-2027, đồng thời nới rộng cách biệt với CLB Hà Nội lên 6 điểm.",
+     "topic": "Thể thao"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "Cuộc thanh lọc khắc nghiệt sẽ giúp U.23 Việt Nam tìm được phiên bản lý tưởng",
+     "url": "https://thanhnien.vn/cuoc-thanh-loc-khac-nghiet-se-giup-u23-viet-nam-tim-duoc-phien-ban-ly-tuong-185261222202117131.htm",
+     "summary": "Chặng đường trước mắt U.23 Việt Nam không trải hoa hồng, khi HLV Kim Sang-sik cùng trợ lý Đinh Hồng Vinh đã chuẩn bị cuộc sàng lọc kỹ càng để chọn ra lực lượng ưu tú.",
+     "topic": "Thể thao"
+    },
+    {
+     "source": "Dân Trí",
+     "title": "HAGL giành 3 điểm quan trọng, CLB Ninh Bình đánh bại Thể Công Viettel",
+     "url": "https://dantri.com.vn/the-thao/hagl-gianh-3-diem-quan-trong-clb-ninh-binh-danh-bai-the-cong-viettel-20261222202102473.htm",
+     "summary": "(Dân trí) - Trên sân nhà, CLB Hoàng Anh Gia Lai (HAGL) có chiến thắng 1-0 trước CLB Hà Tĩnh. Đây cũng là tỷ số mà CLB Ninh Bình vượt qua đội bóng giàu truyền thống Thể Công Viettel.",
+     "topic": "Thể thao"
+    }
+   ]
+  },
+  {
    "date": "2026-12-22",
    "updated": "12:35",
    "ai": false,
