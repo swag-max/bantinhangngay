@@ -2,85 +2,85 @@
  "days": [
   {
    "date": "2026-12-23",
-   "updated": "11:49",
+   "updated": "18:59",
    "ai": false,
    "overview": "",
    "items": [
     {
      "source": "VnExpress",
-     "title": "Đường sắt giảm giá vé 'sốc' chiều Bắc - Nam dịp Tết",
-     "url": "https://vnexpress.net/duong-sat-giam-gia-ve-soc-chieu-bac-nam-dip-tet-5159128.html",
-     "summary": "Vé tàu chiều Bắc - Nam trước Tết và Nam - Bắc sau Tết Đinh Mùi 2027 thấp hơn tới 80% so với chiều ngược lại, riêng chặng Hà Nội - TP HCM có giá từ 494.000 đồng.",
+     "title": "Cao tốc Cao Bồ - Mai Sơn cho chạy tối đa 100 km/h",
+     "url": "https://vnexpress.net/cao-toc-cao-bo-mai-son-cho-chay-toi-da-100-km-h-5159378.html",
+     "summary": "Từ 23/12, xe lưu thông trên cao tốc Cao Bồ - Mai Sơn sau mở rộng được chạy tối đa 100 km/h, tối thiểu 60-80 km/h tùy làn, trừ một số đoạn đặc thù.",
      "topic": "Thời sự"
     },
     {
      "source": "Tuổi Trẻ",
-     "title": "Chủ tịch UBND TP.HCM Lê Quốc Phong: Cán bộ mới nhanh chóng bắt nhịp sau khi sắp xếp bộ máy",
-     "url": "https://tuoitre.vn/chu-tich-ubnd-tphcm-le-quoc-phong-can-bo-moi-nhanh-chong-bat-nhip-sau-khi-sap-xep-bo-may-100261223092715702.htm",
-     "summary": "Chủ tịch UBND TP.HCM Lê Quốc Phong đề nghị các đơn vị được sắp xếp, công bố quyết định cán bộ mới nhanh chóng hoàn thiện cơ chế làm việc, duy trì liên tục các nhiệm vụ được giao, không để công việc gián đoạn.",
+     "title": "Hạ tầng chiến lược TP.HCM chào 2027 - Bài 2: Đường nối xa lộ Hà Nội - vành đai 3 TP.HCM rút ngắn 9km, tiết kiệm 310 tỉ đồng/năm",
+     "url": "https://tuoitre.vn/tphcm-khoi-cong-loat-ha-tang-chien-luoc-chao-2027-bai-2-duong-noi-xa-lo-ha-noi-vanh-dai-3-tphcm-rut-ngan-9km-tiet-kiem-310-ti-dong-nam-100261218193307571.htm",
+     "summary": "Tiếp tục tuyến bài \"Hạ tầng chiến lược TP.HCM chào 2027', Tuổi Trẻ sẽ phân tích những lợi ích trực tiếp khi có nhánh nối đường xa lộ Hà Nội đến nút giao Gò Công trên vành đai 3 TP.HCM.",
      "topic": "Thời sự"
     },
     {
      "source": "Thanh Niên",
-     "title": "Thanh Hóa: Gấp rút trả đủ tiền thưởng cho Chiến sĩ thi đua cơ sở",
-     "url": "https://thanhnien.vn/thanh-hoa-gap-rut-tra-du-tien-thuong-cho-chien-si-thi-dua-co-so-185261223082832065.htm",
-     "summary": "Sau khi Báo Thanh Niên phản ánh, các xã Biện Thượng, Vĩnh Lộc và Tây Đô (Thanh Hóa) đã trả tiền thưởng còn thiếu cho những người đạt danh hiệu Chiến sĩ thi đua cơ sở.",
+     "title": "Tròn 6 tháng, quy tập 1.313 hài cốt liệt sĩ tại công viên Lê Thị Riêng",
+     "url": "https://thanhnien.vn/tron-6-thang-quy-tap-1313-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-185261223175246779.htm",
+     "summary": "Tròn 6 tháng kể từ ngày bắt đầu đào tìm, lực lượng chức năng đã quy tập 1.313 hài cốt liệt sĩ tại công viên Lê Thị Riêng, trong đó 390 trường hợp có di vật.",
      "topic": "Thời sự"
     },
     {
      "source": "VnExpress",
-     "title": "Ông Trump: Netanyahu tìm cách phá hoại chính phủ mới của Israel",
-     "url": "https://vnexpress.net/ong-trump-netanyahu-tim-cach-pha-hoai-chinh-phu-moi-cua-israel-5159110.html",
-     "summary": "Ông Trump cho rằng ông Netanyahu đang tìm cách phá hoại chính quyền mới tại Israel, trước thông tin cựu thủ tướng kêu gọi biểu tình chống chính phủ.",
+     "title": "Mỹ 'hạ sát sĩ quan tình báo Iran' ở Iraq, Tehran dọa trả thù",
+     "url": "https://vnexpress.net/my-ha-sat-si-quan-tinh-bao-iran-o-iraq-tehran-doa-tra-thu-5159397.html",
+     "summary": "Mỹ bị nghi tập kích ôtô tại Iraq, khiến chỉ huy dân quân địa phương và 3 người Iran thiệt mạng, động thái khiến Tehran tuyên bố sẽ đáp trả.",
      "topic": "Thế giới"
     },
     {
      "source": "Tuổi Trẻ",
-     "title": "SpaceX lập kỳ tích thu hồi thành công cả hai tầng tên lửa Starship sau khi phóng",
-     "url": "https://tuoitre.vn/spacex-lap-ky-tich-thu-hoi-thanh-cong-ca-hai-tang-ten-lua-starship-sau-khi-phong-100261223102248457.htm",
-     "summary": "Lần đầu tiên, SpaceX thu hồi thành công cả hai tầng Starship, tiến gần hơn tới tham vọng tái sử dụng tên lửa.",
+     "title": "Ngành thép Ukraine tê liệt, quê nhà Tổng thống Zelensky có nguy cơ mất 50.000 việc làm",
+     "url": "https://tuoitre.vn/nganh-thep-ukraine-te-liet-que-nha-tong-thong-zelensky-co-nguy-co-mat-50000-viec-lam-100261223145438268.htm",
+     "summary": "Thành phố Kryvyi Rih, quê hương của Tổng thống Zelensky, đứng trước nguy cơ đình trệ kinh tế trước sức ép chiến sự.",
      "topic": "Thế giới"
     },
     {
      "source": "Thanh Niên",
-     "title": "Thông tin cá nhân của 35.000 nhà báo tại Pháp bị tin tặc đánh cắp",
-     "url": "https://thanhnien.vn/thong-tin-ca-nhan-cua-35000-nha-bao-tai-phap-bi-tin-tac-danh-cap-185261223100403823.htm",
-     "summary": "Ủy ban cấp thẻ nhà báo chuyên nghiệp Pháp (CCIJP) xác nhận dữ liệu cá nhân của khoảng 35.000 nhà báo đăng ký tại nước này đã bị đánh cắp sau một vụ tấn công mạng.",
+     "title": "Một quan chức Bavet bị bắt vì nghi cho nhóm lừa đảo trực tuyến thuê biệt thự",
+     "url": "https://thanhnien.vn/mot-quan-chuc-bavet-bi-bat-vi-nghi-cho-nhom-lua-dao-truc-tuyen-thue-biet-thu-185261223154608875.htm",
+     "summary": "Cơ quan chức năng Campuchia bắt giữ một quan chức thành phố Bavet và chồng, liên quan nghi vấn cho tội phạm lừa đảo trực tuyến thuê một căn biệt thự.",
      "topic": "Thế giới"
     },
     {
      "source": "Dân Trí",
-     "title": "Moscow cảnh báo cứng rắn kịch bản NATO cô lập lãnh thổ Nga",
-     "url": "https://dantri.com.vn/the-gioi/moscow-canh-bao-cung-ran-kich-ban-nato-co-lap-lanh-tho-nga-20261223110329832.htm",
-     "summary": "(Dân trí) - Nga phản ứng cứng rắn sau khi truyền thông Ba Lan vạch ra kịch bản về khả năng NATO kiểm soát quân sự đối với vùng lãnh thổ Kaliningrad.",
+     "title": "Ukraine xây dựng \"hạm đội muỗi” bằng xuồng không người lái",
+     "url": "https://dantri.com.vn/the-gioi/ukraine-xay-dung-ham-doi-muoi-bang-xuong-khong-nguoi-lai-20261223150847761.htm",
+     "summary": "(Dân trí) - Ukraine đang phát triển các biên đội xuồng không người lái được trang bị radar - hay còn gọi là \"hạm đội muỗi\" - nhằm tăng cường lưới phòng không và bảo vệ vận tải thương mại trên biển Đen.",
      "topic": "Thế giới"
     },
     {
      "source": "VnExpress",
-     "title": "CEO Coinbase: Thời kỳ đầu cơ token tiền số đã kết thúc",
-     "url": "https://vnexpress.net/ceo-coinbase-thoi-ky-dau-co-token-tien-so-da-ket-thuc-5159179.html",
-     "summary": "Brian Armstrong cho rằng phần lớn token chỉ là thứ \"ồn ào và đầu cơ\", còn tiền số đang chuyển sang các sản phẩm tài chính có nhu cầu thực.",
+     "title": "Đề nghị đóng nhanh mã số thuế cho người không còn nợ",
+     "url": "https://vnexpress.net/de-nghi-dong-nhanh-ma-so-thue-cho-nguoi-khong-con-no-5159406.html",
+     "summary": "Hội Tư vấn thuế đề xuất miễn phạt, lệ phí môn bài và đóng nhanh mã số thuế cho hộ kinh doanh, doanh nghiệp không còn nợ thuế, doanh thu.",
      "topic": "Kinh tế"
     },
     {
      "source": "Tuổi Trẻ",
-     "title": "Giá cả đầu ngày: Thị trường củ kiệu vào mùa Tết, giá bán lẻ lên 70.000 đồng/kg",
-     "url": "https://tuoitre.vn/gia-ca-dau-ngay-thi-truong-cu-kieu-vao-mua-tet-gia-ban-le-len-70000-dong-kg-100261223100420524.htm",
-     "summary": "Củ kiệu tươi bắt đầu vào mùa Tết, được bày bán nhộn nhịp tại các chợ truyền thống ở TP.HCM và miền Tây. Giá bán lẻ hiện dao động 50.000 - 70.000 đồng/kg, tăng 20.000 - 30.000 đồng/kg so với tháng trước tại một số địa phương.",
+     "title": "Vietjet mở bán vé từ 635.000 đồng/chiều mừng 15 năm hoạt động",
+     "url": "https://tuoitre.vn/vietjet-mo-ban-ve-tu-635000-dong-chieu-mung-15-nam-hoat-dong-100261223182102872.htm",
+     "summary": "Nhân kỷ niệm 15 năm chuyến bay đầu tiên, Vietjet triển khai chương trình ưu đãi trong ba ngày, với vé Eco từ 0 đồng, tương đương 635.000 đồng/chiều đã gồm thuế, phí và giảm 15% giá vé Deluxe.",
      "topic": "Kinh tế"
     },
     {
      "source": "Dân Trí",
-     "title": "Dư nợ tín dụng đạt 21,49 triệu tỷ đồng, tăng vượt mục tiêu cả năm",
-     "url": "https://dantri.com.vn/kinh-doanh/du-no-tin-dung-dat-2149-trieu-ty-dong-tang-vuot-muc-tieu-ca-nam-20261223105450799.htm",
-     "summary": "(Dân trí) - Đến ngày 21/12, dư nợ tín dụng toàn nền kinh tế đạt 21,49 triệu tỷ đồng, tăng 15,5% so với cuối năm 2025, cao hơn mức tăng trưởng khoảng 15% dự kiến cho cả năm.",
+     "title": "Gia Lai trước bài toán biến tiềm năng thành động lực tăng trưởng",
+     "url": "https://dantri.com.vn/kinh-doanh/gia-lai-truoc-bai-toan-bien-tiem-nang-thanh-dong-luc-tang-truong-20261223155227079.htm",
+     "summary": "(Dân trí) - Việc đăng cai các sự kiện quốc tế, công bố hàng trăm dự án đầu tư và triển khai những chính sách đột phá đang mở ra kỳ vọng về một giai đoạn phát triển mới cho Gia Lai.",
      "topic": "Kinh tế"
     },
     {
      "source": "VnExpress",
-     "title": "8 dấu ấn khoa học công nghệ Việt Nam 2026",
-     "url": "https://vnexpress.net/8-dau-an-khoa-hoc-cong-nghe-viet-nam-2026-5158208.html",
-     "summary": "Việt Nam tiến thêm những bước mới trong làm chủ công nghệ chiến lược, nâng vị thế trên bản đồ đổi mới sáng tạo, đưa tốc độ Internet vào top 10 thế giới, đánh dấu một năm nhiều chuyển động về khoa học công nghệ.",
+     "title": "Hành trình gần một thập kỷ SpaceX chinh phục cú bắt kép Starship",
+     "url": "https://vnexpress.net/hanh-trinh-gan-mot-thap-ky-spacex-chinh-phuc-cu-bat-kep-starship-5159295.html",
+     "summary": "Quá trình phát triển siêu tên lửa Starship trải qua nhiều thăng trầm với loạt thất bại và những cải tiến đột phá trước khi giấc mơ thu hồi trọn vẹn hai tầng thành hiện thực.",
      "topic": "Công nghệ"
     },
     {
@@ -92,37 +92,37 @@
     },
     {
      "source": "Thanh Niên",
-     "title": "Chip Exynos 2700 mới ra mắt của Samsung mạnh cỡ nào?",
-     "url": "https://thanhnien.vn/chip-exynos-2700-moi-ra-mat-cua-samsung-manh-co-nao-185261223111633057.htm",
-     "summary": "Chip xử lý Exynos 2700 dựa trên tiến trình 2 nm thế hệ thứ hai của Samsung hứa hẹn cải thiện hiệu suất năng lượng, hỗ trợ công nghệ đồ họa và tản nhiệt mới.",
+     "title": "Tân lãnh đạo Samsung công bố chiến lược phát triển thiết bị Galaxy",
+     "url": "https://thanhnien.vn/tan-lanh-dao-samsung-cong-bo-chien-luoc-phat-trien-thiet-bi-galaxy-185261222183135803.htm",
+     "summary": "Tân lãnh đạo Samsung muốn tập trung vào người dùng Galaxy hiện tại, đồng thời tìm cách khiến việc nâng cấp điện thoại hấp dẫn hơn.",
      "topic": "Công nghệ"
     },
     {
      "source": "VnExpress",
-     "title": "Man Utd cân nhắc chiêu mộ Ivan Toney",
-     "url": "https://vnexpress.net/man-utd-can-nhac-chieu-mo-ivan-toney-5159087.html",
-     "summary": "Man Utd đưa Ivan Toney, tiền đạo đang dẫn đầu danh sách ghi bàn tại giải VĐQG Arab Saudi, vào danh sách mục tiêu chuyển nhượng tháng 1/2027.",
+     "title": "Lazio và chiếc vương miện vô hình",
+     "url": "https://vnexpress.net/lazio-va-chiec-vuong-mien-vo-hinh-5159322.html",
+     "summary": "Hạ Inter 2-1 ngay tại San Siro để đoạt Siêu Cup Italy, Lazio của Gennaro Gattuso giành danh hiệu đầu tiên sau đúng 7 năm, và có thêm lý do để tin vào một điều mà chưa ai trong đội dám gọi tên.",
      "topic": "Thể thao"
     },
     {
      "source": "Tuổi Trẻ",
-     "title": "Chưa từng thấy trong lịch sử bóng chuyền, cầu thủ bị thẻ đỏ vì... kéo áo đối thủ",
-     "url": "https://tuoitre.vn/chua-tung-thay-trong-lich-su-bong-chuyen-cau-thu-bi-the-do-vi-keo-ao-doi-thu-100261223093735733.htm",
-     "summary": "Dick Kooy của đội Istanbul Gençlik trở thành cầu thủ bóng chuyền đầu tiên trong lịch sử nhận thẻ đỏ vì kéo áo đối thủ trong một trận đấu với Fenerbahce Medicana.",
+     "title": "Thomas Muller nối gót Messi sở hữu bộ 3 chức vô địch ít người có",
+     "url": "https://tuoitre.vn/thomas-muller-noi-got-messi-so-huu-bo-3-chuc-vo-dich-it-nguoi-co-100261220091416258.htm",
+     "summary": "Một năm sau khi thua Inter Miami của Lionel Messi ở chung kết MLS Cup, Thomas Muller trở thành cầu thủ thứ ba trong lịch sử vô địch cả World Cup, Champions League và MLS Cup.",
      "topic": "Thể thao"
     },
     {
      "source": "Thanh Niên",
-     "title": "Thái Sơn Nam TP.HCM thắng kịch tính, Phong Phú Hà Nam cũng giành trọn 3 điểm",
-     "url": "https://thanhnien.vn/thai-son-nam-tphcm-thang-kich-tinh-phong-phu-ha-nam-cung-gianh-tron-3-diem-18526122311205047.htm",
-     "summary": "Chiều 22.12, lượt trận thứ 6 giải futsal nữ VĐQG 2026 tiếp tục diễn ra với hai cuộc đối đầu đáng chú ý. Thái Sơn Nam TP.HCM giành chiến thắng 3-2 trước TP.HCM, trong khi Phong Phú Hà Nam vượt qua Hà Nội để có thêm 3 điểm.",
+     "title": "Lịch thi đấu vòng loại phía bắc TNSV THACO CUP 2027 mới nhất",
+     "url": "https://thanhnien.vn/lich-thi-dau-vong-loai-phia-bac-tnsv-thaco-cup-2027-moi-nhat-185261223171804568.htm",
+     "summary": "Vòng loại phía bắc giải bóng đá Thanh Niên sinh viên Việt Nam lần V - 2027 cúp THACO (TNSV THACO CUP 2027) diễn ra từ ngày 14.1 đến 22.1.2027 tại sân vận động Hoàng Liệt (Hà Nội).",
      "topic": "Thể thao"
     },
     {
      "source": "Dân Trí",
-     "title": "Ngôi sao Brazil nhận xét thẳng thắn về cuộc sống ở Việt Nam",
-     "url": "https://dantri.com.vn/the-thao/ngoi-sao-brazil-nhan-xet-thang-than-ve-cuoc-song-o-viet-nam-20261223105628362.htm",
-     "summary": "(Dân trí) - Chia sẻ trên trang Globo Esporte (Brazil), cầu thủ Daniel dos Santos đã thừa nhận bất ngờ với cuộc sống ở Việt Nam.",
+     "title": "Cựu Chủ tịch LĐBĐ Tây Ban Nha thua kiện sau nụ hôn gây chấn động World Cup",
+     "url": "https://dantri.com.vn/the-thao/cuu-chu-tich-ldbd-tay-ban-nha-thua-kien-sau-nu-hon-gay-chan-dong-world-cup-20261223143559557.htm",
+     "summary": "(Dân trí) - Tòa án Tối cao Tây Ban Nha giữ nguyên phán quyết đối với cựu Chủ tịch Liên đoàn bóng đá (LĐBĐ) Tây Ban Nha Luis Rubiales vì hành vi hôn Jenni Hermoso tại lễ trao chức vô địch World Cup nữ 2023.",
      "topic": "Thể thao"
     }
    ]
