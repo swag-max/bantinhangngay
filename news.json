@@ -1,6 +1,133 @@
 {
  "days": [
   {
+   "date": "2026-12-26",
+   "updated": "02:34",
+   "ai": false,
+   "overview": "",
+   "items": [
+    {
+     "source": "VnExpress",
+     "title": "Rào chắn đoạn quốc lộ 1A một năm để xây nút giao Olympic",
+     "url": "https://vnexpress.net/rao-chan-doan-quoc-lo-1a-mot-nam-de-xay-nut-giao-olympic-5160359.html",
+     "summary": "Hơn 1 km quốc lộ 1A qua hai xã Hồng Vân và Thượng Phúc sẽ được rào chắn từ ngày 26/12 để thi công nút giao Olympic, các phương tiện đi theo đường tránh.",
+     "topic": "Thời sự"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Chính thức tạm ngưng áp dụng biện pháp tạm hoãn xuất cảnh với kiều bào, người nợ thuế",
+     "url": "https://tuoitre.vn/chinh-thuc-go-vuong-tam-hoan-xuat-canh-cho-kieu-bao-nguoi-no-thue-100261225231647934.htm",
+     "summary": "Kiều bào nợ thuế gốc dưới 50 triệu đồng thuộc diện được gỡ tạm hoãn xuất cảnh đến hết tháng 6-2028. Ngay cả trường hợp nợ thuế gốc từ 50 triệu đồng trở lên cũng được tạm ngưng áp dụng biện pháp này trong 180 ngày để rà soát nghĩa vụ thuế.",
+     "topic": "Thời sự"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "Chính thức tạm dừng áp dụng biện pháp tạm hoãn xuất cảnh do nợ thuế từ 25.12",
+     "url": "https://thanhnien.vn/chinh-thuc-tam-dung-ap-dung-bien-phap-tam-hoan-xuat-canh-do-no-thue-tu-2512-18526122410394231.htm",
+     "summary": "Từ 25.12.2026 đến hết tháng 6.2028, cơ quan quản lý thuế tạm ngưng áp dụng biện pháp tạm hoãn xuất cảnh với nhiều trường hợp, trong đó có cá nhân là người Việt Nam xuất cảnh để định cư ở nước ngoài.",
+     "topic": "Thời sự"
+    },
+    {
+     "source": "VnExpress",
+     "title": "Ông Trump nêu lý do yêu thích phim 'Ở nhà một mình 2'",
+     "url": "https://vnexpress.net/ong-trump-neu-ly-do-yeu-thich-phim-o-nha-mot-minh-2-5160335.html",
+     "summary": "Khi được hỏi về bộ phim phải xem dịp Giáng sinh, ông Trump chọn \"Ở nhà một mình 2\" vì ông có vai diễn trong đó, thay vì phần thứ nhất mà bà Melania yêu thích.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Thảm kịch ngày Giáng sinh: 19 người chết vì chen nhau nhận đồ từ thiện",
+     "url": "https://tuoitre.vn/tham-kich-ngay-giang-sinh-19-nguoi-chet-vi-chen-nhau-nhan-do-tu-thien-100261225234741563.htm",
+     "summary": "19 người đã thiệt mạng trong vụ giẫm đạp ở Nigeria, sau khi có tin đồn về chương trình phát gạo miễn phí dịp Giáng sinh.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "Lời cảnh tỉnh của Giáo hoàng Leo XIV trong dịp Giáng sinh",
+     "url": "https://thanhnien.vn/loi-canh-tinh-cua-giao-hoang-leo-xiv-trong-dip-giang-sinh-185261225191856639.htm",
+     "summary": "Trong thông điệp Giáng sinh, Giáo hoàng Leo XIV kêu gọi cộng đồng quốc tế 'thức tỉnh' trước những rủi ro từ trí tuệ nhân tạo (AI) và nỗi đau mà các cuộc xung đột đang gây ra cho con người.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "Dân Trí",
+     "title": "Iran cảnh báo tấn công loạt mục tiêu chiến lược của Mỹ",
+     "url": "https://dantri.com.vn/the-gioi/iran-canh-bao-tan-cong-loat-muc-tieu-chien-luoc-cua-my-20261225215839089.htm",
+     "summary": "(Dân trí) - Iran cảnh báo nhắm mục tiêu vào cơ sở hạ tầng trí tuệ nhân tạo (AI) của Mỹ nếu xung đột tái diễn.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "VnExpress",
+     "title": "Dự luật siết bán chip Mỹ sang Trung Quốc quy định những gì?",
+     "url": "https://vnexpress.net/du-luat-siet-ban-chip-my-sang-trung-quoc-quy-dinh-nhung-gi-5160268.html",
+     "summary": "Dự luật mới của Mỹ yêu cầu chặt hơn về việc theo dấu chip, 'chưng cất' AI và sự hợp tác từ các đồng minh.",
+     "topic": "Kinh tế"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Chính thức tạm ngưng áp dụng biện pháp tạm hoãn xuất cảnh với kiều bào, người nợ thuế",
+     "url": "https://tuoitre.vn/chinh-thuc-go-vuong-tam-hoan-xuat-canh-cho-kieu-bao-nguoi-no-thue-100261225231647934.htm",
+     "summary": "Kiều bào nợ thuế gốc dưới 50 triệu đồng thuộc diện được gỡ tạm hoãn xuất cảnh đến hết tháng 6-2028. Ngay cả trường hợp nợ thuế gốc từ 50 triệu đồng trở lên cũng được tạm ngưng áp dụng biện pháp này trong 180 ngày để rà soát nghĩa vụ thuế.",
+     "topic": "Kinh tế"
+    },
+    {
+     "source": "Dân Trí",
+     "title": "Cục Thuế yêu cầu khẩn trương gỡ tạm hoãn xuất cảnh cho các trường hợp đủ điều kiện",
+     "url": "https://dantri.com.vn/kinh-doanh/cuc-thue-yeu-cau-khan-truong-go-tam-hoan-xuat-canh-cho-cac-truong-hop-du-dieu-kien-20261225230623354.htm",
+     "summary": "(Dân trí) - Triển khai Nghị quyết 51, Cục Thuế yêu cầu các đơn vị rà soát dữ liệu, xác định đúng đối tượng, ngưỡng nợ và trường hợp loại trừ, đồng thời không được đặt thêm điều kiện, thủ tục ngoài quy định.",
+     "topic": "Kinh tế"
+    },
+    {
+     "source": "VnExpress",
+     "title": "Tàu Voyager 1 'hồi sinh' nhờ giải pháp từ 45 năm trước",
+     "url": "https://vnexpress.net/tau-voyager-1-hoi-sinh-nho-giai-phap-tu-45-nam-truoc-5160171.html",
+     "summary": "Voyager 1, tàu vũ trụ bay xa Trái Đất nhất của NASA, khôi phục truyền dữ liệu khoa học về Trái Đất sau hơn một tháng bị gián đoạn.",
+     "topic": "Công nghệ"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Mã độc tự chuyển tiền, doanh nghiệp Nga thiệt hại hàng tỉ ruble",
+     "url": "https://tuoitre.vn/ma-doc-tu-chuyen-tien-doanh-nghiep-nga-thiet-hai-hang-ti-ruble-100261224223858867.htm",
+     "summary": "Mã độc xâm nhập máy tính kế toán, âm thầm thay đổi thông tin người nhận hoặc tự lập lệnh chuyển tiền, khiến doanh nghiệp Nga mất hàng trăm triệu ruble mỗi tuần.",
+     "topic": "Công nghệ"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "5 tính năng mới có trên Android dịp cuối năm",
+     "url": "https://thanhnien.vn/5-tinh-nang-moi-co-tren-android-dip-cuoi-nam-185261225115420222.htm",
+     "summary": "Gói nâng cấp Android Drop bổ sung loạt công cụ chia sẻ, kết nối gia đình và giải trí cho mùa lễ hội cuối năm.",
+     "topic": "Công nghệ"
+    },
+    {
+     "source": "VnExpress",
+     "title": "Người chưa từng đá bóng chuyên nghiệp đang khuynh đảo Bundesliga",
+     "url": "https://vnexpress.net/nguoi-chua-tung-da-bong-chuyen-nghiep-dang-khuynh-dao-bundesliga-5160368.html",
+     "summary": "Chưa từng đá ở cấp đội một, nhưng Carles Martinez đang khiến người Đức liên tưởng tới Xabi Alonso và Pep Guardiola khi đưa Leverkusen lên đỉnh Bundesliga.",
+     "topic": "Thể thao"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "HLV Polking: 'Đình Bắc là người xứng đáng giành Quả bóng vàng nhất'",
+     "url": "https://tuoitre.vn/hlv-polking-dinh-bac-la-nguoi-xung-dang-gianh-qua-bong-vang-nhat-100261225220931518.htm",
+     "summary": "HLV trưởng Alexandre Polking ủng hộ cậu học trò cưng Nguyễn Đình Bắc trong cuộc đua giành danh hiệu Quả bóng vàng Việt Nam 2026.",
+     "topic": "Thể thao"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "Ngoại hạng Anh trước 'khúc cua tử thần'",
+     "url": "https://thanhnien.vn/ngoai-hang-anh-truoc-khuc-cua-tu-than-18526122521321147.htm",
+     "summary": "Bắt đầu từ hôm nay 26.12, bóng đá Anh sẽ bước vào giai đoạn đặc biệt nhất hằng năm: vừa tưng bừng trong bầu không khí lễ hội, vừa khốc liệt với những kết quả khó lường, với 4 vòng đấu liên tiếp gói gọn trong 13 ngày.",
+     "topic": "Thể thao"
+    },
+    {
+     "source": "Dân Trí",
+     "title": "Sân vận động Mỹ Đình đổi tên thành sân Thể Công Viettel",
+     "url": "https://dantri.com.vn/the-thao/san-van-dong-my-dinh-doi-ten-thanh-san-the-cong-viettel-20261225223041702.htm",
+     "summary": "(Dân trí) - Sau khi được chuyển giao về Bộ Quốc phòng, sân vận động Mỹ Đình và khu liên hợp thể thao quốc gia Mỹ Đình chuẩn bị được đổi tên.",
+     "topic": "Thể thao"
+    }
+   ]
+  },
+  {
    "date": "2026-12-25",
    "updated": "18:56",
    "ai": false,
@@ -744,133 +871,6 @@
      "title": "Đội tuyển Việt Nam vượt qua Nhật Bản và Iran, ghi bàn nhiều nhất châu Á",
      "url": "https://dantri.com.vn/the-thao/doi-tuyen-viet-nam-vuot-qua-nhat-ban-va-iran-ghi-ban-nhieu-nhat-chau-a-20261220133623766.htm",
      "summary": "(Dân trí) - Theo thống kê, đội tuyển Việt Nam là đội bóng ghi nhiều bàn thắng nhất châu Á trong năm 2026. Điều đáng chú ý, các đội bóng rất mạnh như Hàn Quốc và Uzbekistan nằm ngoài top 10.",
-     "topic": "Thể thao"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "updated": "17:28",
-   "ai": false,
-   "overview": "",
-   "items": [
-    {
-     "source": "VnExpress",
-     "title": "Đường vành đai uốn lượn qua rừng thông Đà Lạt hoàn thành",
-     "url": "https://vnexpress.net/duong-vanh-dai-uon-luon-qua-rung-thong-ho-tuyen-lam-da-lat-5157910.html",
-     "summary": "Đường vành đai dài 7,5 km, vốn đầu tư 870 tỷ đồng, men theo đồi thông quanh hồ Tuyền Lâm đến làng hoa Vạn Thành, giúp giảm áp lực giao thông cho trung tâm Đà Lạt.",
-     "topic": "Thời sự"
-    },
-    {
-     "source": "Tuổi Trẻ",
-     "title": "Sắc trắng hoa sở gọi du khách đến miền biên cương đất mỏ",
-     "url": "https://tuoitre.vn/sac-trang-hoa-so-goi-du-khach-den-mien-bien-cuong-dat-mo-100261219151949923.htm",
-     "summary": "Giữa mùa đông, những cánh rừng sở bung nở hoa trắng tinh khôi, tạo nên điểm hẹn văn hóa, du lịch đặc sắc tại miền biên cương của xã Lục Hồn, TP Quảng Ninh.",
-     "topic": "Thời sự"
-    },
-    {
-     "source": "Thanh Niên",
-     "title": "Vụ cháy nhà ở Cần Thơ: Người con dâu đang mang thai, con gái vừa du học về thì tử nạn",
-     "url": "https://thanhnien.vn/vu-chay-nha-o-can-tho-nguoi-con-dau-dang-mang-thai-con-gai-vua-du-hoc-ve-thi-tu-nan-185261219152723578.htm",
-     "summary": "Trong số 5 nạn nhân thiệt mạng trong vụ cháy nhà ở Cần Thơ có người con dâu đang mang thai và người con gái vừa đi du học Hàn Quốc về.",
-     "topic": "Thời sự"
-    },
-    {
-     "source": "VnExpress",
-     "title": "Trung tá Mỹ bị bắt sau khi 'viết thư cho Nga xin làm gián điệp'",
-     "url": "https://vnexpress.net/trung-ta-my-bi-bat-sau-khi-viet-thu-cho-nga-xin-lam-gian-diep-5157966.html",
-     "summary": "Trung tá lục quân Tyner bị bắt sau khi gửi thư qua bưu điện Anh để xin làm đặc vụ tình báo cho Nga, theo báo Mỹ.",
-     "topic": "Thế giới"
-    },
-    {
-     "source": "Tuổi Trẻ",
-     "title": "'Hố tử thần' khổng lồ xuất hiện giữa lòng New York",
-     "url": "https://tuoitre.vn/ho-tu-than-khong-lo-xuat-hien-giua-long-new-york-100261219153215111.htm",
-     "summary": "Sự cố vỡ đường ống nước tại Brooklyn tạo hố sụt lớn, khiến một tòa nhà bị xô lệch và 30 người phải sơ tán.",
-     "topic": "Thế giới"
-    },
-    {
-     "source": "Thanh Niên",
-     "title": "Campuchia sắp tịch thu hàng tỉ USD liên quan các đường dây lừa đảo trực tuyến",
-     "url": "https://thanhnien.vn/campuchia-sap-tich-thu-hang-ti-usd-lien-quan-cac-duong-day-lua-dao-truc-tuyen-185261219164527253.htm",
-     "summary": "Campuchia đang xúc tiến xét xử nhiều đường dây lừa đảo trực tuyến lớn và dự kiến tịch thu nhiều tài sản giá trị lớn có liên quan.",
-     "topic": "Thế giới"
-    },
-    {
-     "source": "Dân Trí",
-     "title": "Nvidia tiết lộ thêm về lý do phục chức cho CEO Jensen Huang",
-     "url": "https://dantri.com.vn/the-gioi/nvidia-tiet-lo-them-ve-ly-do-phuc-chuc-cho-ceo-jensen-huang-20261219155455298.htm",
-     "summary": "(Dân trí) - Hội đồng quản trị của Nvidia không còn lựa chọn nào khác ngoài việc phục chức cho ông Jensen Huang làm CEO.",
-     "topic": "Thế giới"
-    },
-    {
-     "source": "VnExpress",
-     "title": "Từng bị ngó lơ, thương hiệu nội nay được săn đón ở Trung Quốc",
-     "url": "https://vnexpress.net/tung-bi-ngo-lo-thuong-hieu-noi-nay-duoc-san-don-o-trung-quoc-5157924.html",
-     "summary": "Khi người Trung Quốc thay đổi thói quen chi tiêu, các trung tâm thương mại nước này cũng săn đón thương hiệu nội để thu hút khách mua.",
-     "topic": "Kinh tế"
-    },
-    {
-     "source": "Tuổi Trẻ",
-     "title": "Khởi công nhà máy điện gió gần 1.400 tỉ đồng ở Quảng Trị, cam kết phát điện trước tháng 8-2027",
-     "url": "https://tuoitre.vn/khoi-cong-nha-may-dien-gio-gan-1400-ti-dong-o-quang-tri-cam-ket-phat-dien-truoc-thang-8-2027-100261219140327098.htm",
-     "summary": "Ngày 19-12, Nhà máy điện gió SCI Hướng Việt có vốn hơn 1.389 tỉ đồng được khởi công ở xã Hướng Phùng, Quảng Trị.",
-     "topic": "Kinh tế"
-    },
-    {
-     "source": "Dân Trí",
-     "title": "Món \"khoái khẩu\" đuông dừa bị cấm, vẫn được rao bán tràn lan chợ mạng",
-     "url": "https://dantri.com.vn/kinh-doanh/mon-khoai-khau-duong-dua-bi-cam-van-duoc-rao-ban-tran-lan-cho-mang-20261219154837608.htm",
-     "summary": "(Dân trí) - Đuông dừa được rao bán công khai với giá từ 10.000-15.000 đồng/con, dù ngành nông nghiệp đã nghiêm cấm nhân nuôi và phát tán.",
-     "topic": "Kinh tế"
-    },
-    {
-     "source": "VnExpress",
-     "title": "Loạt thiết bị Apple ra mắt nửa đầu 2027",
-     "url": "https://vnexpress.net/loat-thiet-bi-apple-ra-mat-nua-dau-2027-5155122.html",
-     "summary": "Apple dự kiến ra mắt 8 sản phẩm mới nửa đầu 2027, trong đó có iPhone 18, iPhone Air 2, MacBook và iPad thế hệ mới.",
-     "topic": "Công nghệ"
-    },
-    {
-     "source": "Tuổi Trẻ",
-     "title": "Đông đảo người dùng nhìn lại một năm giải trí cùng FPT Playback 2026",
-     "url": "https://tuoitre.vn/dong-dao-nguoi-dung-nhin-lai-mot-nam-giai-tri-cung-fpt-playback-2026-100261219095800084.htm",
-     "summary": "Chỉ sau hơn ba ngày ra mắt, tính năng FPT Playback 2026 đã thu hút đông đảo lượt người dùng FPT Play 'recap' hành trình giải trí một năm qua và đón nhận cơ hội trúng nhiều phần quà giá trị.",
-     "topic": "Công nghệ"
-    },
-    {
-     "source": "Thanh Niên",
-     "title": "Samsung để lộ dấu hiệu đầu tiên về Galaxy S27 FE",
-     "url": "https://thanhnien.vn/samsung-de-lo-dau-hieu-dau-tien-ve-galaxy-s27-fe-185261219112254965.htm",
-     "summary": "Hồ sơ hải quan vừa hé lộ mã hiệu mới của Samsung, làm dấy lên đồn đoán về sự xuất hiện của Galaxy S27 FE.",
-     "topic": "Công nghệ"
-    },
-    {
-     "source": "VnExpress",
-     "title": "Svitolina - Monfils: Từ chuyện tình đẹp đến cuộc ly hôn ồn ào của làng quần vợt",
-     "url": "https://vnexpress.net/svitolina-monfils-tu-chuyen-tinh-dep-den-cuoc-ly-hon-on-ao-cua-lang-quan-vot-5157538.html",
-     "summary": "Từng được ngưỡng mộ bởi chuyện tình đẹp và sự đồng hành trong sự nghiệp, Elina Svitolina và Gael Monfils trở thành tâm điểm tranh cãi khi nữ tay vợt Ukraine công khai những góc khuất của cuộc hôn nhân kéo dài hơn 5 năm.",
-     "topic": "Thể thao"
-    },
-    {
-     "source": "Tuổi Trẻ",
-     "title": "Võ sĩ gốc Việt nối dài chiến tích bất bại ấn tượng trên võ đài MMA đỉnh cao",
-     "url": "https://tuoitre.vn/vo-si-goc-viet-noi-dai-chien-tich-bat-bai-an-tuong-tren-vo-dai-mma-dinh-cao-100261219143210625.htm",
-     "summary": "Sáng 19-12, võ sĩ gốc Việt Đỗ Việt Anh đánh bại Antonio Cesar (Brazil) tại sự kiện MMA ONE Fight Night 50, qua đó tiến gần đến cơ hội tranh đai vô địch thế giới.",
-     "topic": "Thể thao"
-    },
-    {
-     "source": "Thanh Niên",
-     "title": "Vụ nữ sinh bị phạt squat 250 cái: Tiêu cơ vân khi vận động quá sức nguy hiểm đến cỡ nào?",
-     "url": "https://thanhnien.vn/vu-nu-sinh-bi-phat-squat-250-cai-tieu-co-van-khi-van-dong-qua-suc-nguy-hiem-den-co-nao-185261219153554892.htm",
-     "summary": "Bị giáo viên phạt squat 250 cái, một nữ sinh 13 tuổi phải nhập viện vì tiêu cơ vân cấp, tình trạng xuất hiện khi vận động quá sức.",
-     "topic": "Thể thao"
-    },
-    {
-     "source": "Dân Trí",
-     "title": "Báo Ấn Độ ấn tượng với sân vận động lớn nhất thế giới ở Việt Nam",
-     "url": "https://dantri.com.vn/the-thao/bao-an-do-an-tuong-voi-san-van-dong-lon-nhat-the-gioi-o-viet-nam-20261219125536046.htm",
-     "summary": "(Dân trí) - Nhiều tờ báo Ấn Độ đã ấn tượng với sân VinFast ở Việt Nam. Công trình này sẽ vượt qua sân Narendra Modi của Ấn Độ để trở thành sân vận động lớn nhất thế giới.",
      "topic": "Thể thao"
     }
    ]
