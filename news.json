@@ -1,6 +1,133 @@
 {
  "days": [
   {
+   "date": "2026-12-27",
+   "updated": "01:38",
+   "ai": false,
+   "overview": "",
+   "items": [
+    {
+     "source": "VnExpress",
+     "title": "Cá sấu 25 kg xuất hiện trong khu dân cư ở Đồng Tháp",
+     "url": "https://vnexpress.net/ca-sau-25-kg-xuat-hien-trong-khu-dan-cu-o-dong-thap-5160582.html",
+     "summary": "Cá sấu dài 1,5 m, nặng 25 kg bị người dân xã Mỹ An Hưng bắt giữ khi bò lên bờ sông Mương Kinh, nghi sổng chuồng từ nơi khác.",
+     "topic": "Thời sự"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Thời tiết hôm nay 27-12: Bắc Bộ rét dưới 3 độ C, Nam Bộ sáng sớm se lạnh",
+     "url": "https://tuoitre.vn/thoi-tiet-hom-nay-27-12-bac-bo-ret-duoi-3-do-c-nam-bo-sang-som-se-lanh-1002612261646537.htm",
+     "summary": "Hôm nay 27-12, thời tiết Bắc Bộ rét đậm rét hại, nhiệt độ có nơi xuống dưới 3 độ C, trong khi đó nắng nóng ở Nam Bộ cũng tạm giảm, nhiệt độ sáng sớm giảm mạnh, có lúc se lạnh.",
+     "topic": "Thời sự"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "Bộ Ngoại giao ra công điện về phổ biến chính sách gỡ vướng thuế tới kiều bào",
+     "url": "https://thanhnien.vn/bo-ngoai-giao-ra-cong-dien-ve-pho-bien-chinh-sach-go-vuong-thue-toi-kieu-bao-185261226212220417.htm",
+     "summary": "Thực hiện chỉ đạo của Thủ tướng Lê Minh Hưng sau khi Chính phủ ban hành Nghị quyết số 51/2026 tháo gỡ vướng mắc về tạm hoãn xuất cảnh do nghĩa vụ thuế, Bộ Ngoại giao đã có công điện yêu cầu các cơ quan đại diện Việt Nam ở nước ngoài khẩn tr",
+     "topic": "Thời sự"
+    },
+    {
+     "source": "VnExpress",
+     "title": "Thủ tướng: Khẩn trương tháo gỡ vướng mắc về thuế để kiều bào hồi hương đón Tết",
+     "url": "https://vnexpress.net/thu-tuong-khan-truong-thao-go-vuong-mac-ve-thue-de-kieu-bao-hoi-huong-don-tet-5160589.html",
+     "summary": "Thủ tướng Lê Minh Hưng yêu cầu các cơ quan liên quan khẩn trương tuyên truyền thông tin, tháo gỡ vướng mắc về thuế để kiều bào yên tâm về nước đón Tết.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Thủ tướng Lê Minh Hưng: Khẩn trương tháo gỡ vướng mắc về thuế để kiều bào yên tâm về nước đón Tết",
+     "url": "https://tuoitre.vn/thu-tuong-le-minh-hung-khan-truong-thao-go-vuong-mac-ve-thue-de-kieu-bao-yen-tam-ve-nuoc-don-tet-100261226223447866.htm",
+     "summary": "Tối 26-12, thực hiện chỉ đạo của Thủ tướng Lê Minh Hưng, Bộ Ngoại giao đã có công điện chỉ đạo các cơ quan đại diện Việt Nam khẩn trương phổ biến rộng rãi nội dung nghị quyết tháo gỡ những khó khăn về thuế, để kiều bào yên tâm về quê đón Tế",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "Ông Netanyahu kêu gọi đợt biểu tình mới chống chính phủ Israel",
+     "url": "https://thanhnien.vn/ong-netanyahu-keu-goi-dot-bieu-tinh-moi-chong-chinh-phu-israel-185261226202708792.htm",
+     "summary": "Một tuần sau khi biểu tình biến thành bạo lực, cựu Thủ tướng Israel Benjamin Netanyahu lại kêu gọi tổ chức một cuộc biểu tình mới chống chính phủ Israel.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "Dân Trí",
+     "title": "Indonesia phản bác tin đồn sắp nhận bàn giao S-400 từ Thổ Nhĩ Kỳ",
+     "url": "https://dantri.com.vn/the-gioi/indonesia-phan-bac-tin-don-sap-nhan-ban-giao-s-400-tu-tho-nhi-ky-20261226202348542.htm",
+     "summary": "(Dân trí) - Indonesia ngày 26/12 tuyên bố không có kế hoạch mua các hệ thống phòng không S-400 do Nga sản xuất từ Thổ Nhĩ Kỳ, bác bỏ tin đồn cho rằng việc chuyển giao sắp diễn ra.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "VnExpress",
+     "title": "Kim cương nhân tạo Trung Quốc bóp nghẹt thị trường toàn cầu",
+     "url": "https://vnexpress.net/kim-cuong-nhan-tao-trung-quoc-bop-nghet-thi-truong-toan-cau-5160593.html",
+     "summary": "Các công ty Trung Quốc ồ ạt sản xuất kim cương nhân tạo giá rẻ, làm lung lay ngành hàng xa xỉ vốn dựa vào sự khan hiếm.",
+     "topic": "Kinh tế"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Chợ Bến Thành thiếu chỗ đậu xe, phường tìm phương án tháo gỡ",
+     "url": "https://tuoitre.vn/cho-ben-thanh-thieu-cho-dau-xe-phuong-tim-phuong-an-thao-go-10026122621022926.htm",
+     "summary": "Phường Bến Thành dù diện tích nhỏ nhưng số lượng doanh nghiệp, hộ kinh doanh đóng trên địa bàn khá lớn, với 5.433 doanh nghiệp và 7.228 hộ kinh doanh, tính đến cuối tháng 11-2026.",
+     "topic": "Kinh tế"
+    },
+    {
+     "source": "Dân Trí",
+     "title": "Hút thuốc, tự ý mở cửa máy bay bị phạt bao nhiêu theo quy định mới?",
+     "url": "https://dantri.com.vn/kinh-doanh/hut-thuoc-tu-y-mo-cua-may-bay-bi-phat-bao-nhieu-theo-quy-dinh-moi-20261226205027936.htm",
+     "summary": "(Dân trí) - Từ ngày 15/2/2027, hành vi hút thuốc lá trên máy bay có mức phạt tới 10 triệu đồng. Trong khi đó, nhân viên hàng không có nồng độ cồn khi làm nhiệm vụ bị phạt tới 20 triệu đồng.",
+     "topic": "Kinh tế"
+    },
+    {
+     "source": "VnExpress",
+     "title": "AI đảo lộn cuộc chơi của giới săn lỗi bảo mật",
+     "url": "https://vnexpress.net/ai-dao-lon-cuoc-choi-cua-gioi-san-loi-bao-mat-5159029.html",
+     "summary": "Cơn \"đại hồng thủy\" lỗ hổng do AI tạo ra đang đẩy cả thợ săn tiền thưởng lẫn đội ngũ bảo trì phần mềm vào vòng xoáy áp lực mới.",
+     "topic": "Công nghệ"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Năm 2027, một người có thể vận hành cả doanh nghiệp nhờ AI?",
+     "url": "https://tuoitre.vn/nam-2027-mot-nguoi-co-the-van-hanh-ca-doanh-nghiep-nho-ai-100261226173243274.htm",
+     "summary": "Năm 2027 được dự báo sẽ chứng kiến sự phát triển mạnh mẽ của mô hình doanh nghiệp một người (One-Person Company - OPC) nhờ sự hỗ trợ của AI.",
+     "topic": "Công nghệ"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "Điện thoại hiện đại liệu còn cần đến ốp lưng?",
+     "url": "https://thanhnien.vn/dien-thoai-hien-dai-lieu-con-can-den-op-lung-185261226164006853.htm",
+     "summary": "Điện thoại hiện đại có khả năng chống chịu tốt hơn trước, nhưng liệu những cải tiến này đã đủ để người dùng tự tin bỏ ốp lưng?",
+     "topic": "Công nghệ"
+    },
+    {
+     "source": "VnExpress",
+     "title": "Diện mạo của Real sáu tháng dưới thời Mourinho",
+     "url": "https://vnexpress.net/dien-mao-cua-real-sau-thang-duoi-thoi-mourinho-5159826.html",
+     "summary": "Jose Mourinho giúp Real Madrid cải thiện lối chơi, ổn định phòng thay đồ và phát huy năng lực của nhiều ngôi sao, nhưng vẫn gặp trở ngại lớn mang tên Barca.",
+     "topic": "Thể thao"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Lại Lý Huynh gây thất vọng, Việt Nam vẫn có 1 kỳ thủ tỏa sáng ở cúp Phương Trang",
+     "url": "https://tuoitre.vn/lai-ly-huynh-gay-that-vong-viet-nam-van-co-1-ky-thu-toa-sang-o-cup-phuong-trang-100261226193511398.htm",
+     "summary": "Dù bất bại sau 7 ván đấu, nhà vô địch cờ tướng thế giới Lại Lý Huynh vẫn không thể giành vé vào bán kết Giải cờ tướng quốc tế Cúp Phương Trang 2026, diễn ra tại Đà Nẵng.",
+     "topic": "Thể thao"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "Đình Bắc sáng cửa giành Quả bóng vàng Việt Nam 2026",
+     "url": "https://thanhnien.vn/dinh-bac-sang-cua-gianh-qua-bong-vang-viet-nam-2026-185261226192455062.htm",
+     "summary": "Chân sút Đình Bắc là ứng viên số một cho danh hiệu Quả bóng vàng VN với thành tích toàn diện và vượt trội hiếm ai sánh bằng.",
+     "topic": "Thể thao"
+    },
+    {
+     "source": "Dân Trí",
+     "title": "Xuân Trường ghi bàn, CLB Đồng Nai bất ngờ thắng đậm CLB Công an TPHCM",
+     "url": "https://dantri.com.vn/the-thao/xuan-truong-ghi-ban-clb-dong-nai-bat-ngo-thang-dam-clb-cong-an-tphcm-20261226213830657.htm",
+     "summary": "(Dân trí) - Dù được chơi trên sân nhà nhưng CLB Công an TPHCM bất ngờ nhận thất bại cách biệt 0-3 trước CLB Đồng Nai. Tiền vệ Xuân Trường ghi dấu ấn với một bàn thắng trên sân Thống Nhất.",
+     "topic": "Thể thao"
+    }
+   ]
+  },
+  {
    "date": "2026-12-26",
    "updated": "18:27",
    "ai": false,
@@ -744,133 +871,6 @@
      "title": "Hai võ sĩ ra đòn “lưỡng bại câu thương”, cùng ngã xuống như phim hành động",
      "url": "https://dantri.com.vn/the-thao/hai-vo-si-ra-don-luong-bai-cau-thuong-cung-nga-xuong-nhu-phim-hanh-dong-20261221160225586.htm",
      "summary": "(Dân trí) - Hai võ sĩ quyền anh Ash Small và Tim Healy đã ra đòn trúng đối thủ và cùng ngã xuống sàn đấu, giống như bộ phim nổi tiếng Rocky II.",
-     "topic": "Thể thao"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-20",
-   "updated": "17:36",
-   "ai": false,
-   "overview": "",
-   "items": [
-    {
-     "source": "VnExpress",
-     "title": "Khởi công cao tốc Bắc Kạn - Cao Bằng",
-     "url": "https://vnexpress.net/khoi-cong-cao-toc-bac-kan-cao-bang-5158125.html",
-     "summary": "Cao tốc Bắc Kạn - Cao Bằng dài 82 km, quy mô 4 làn xe, tổng vốn đầu tư 29.300 tỷ đồng, được khởi công sáng 20/12, dự kiến hoàn thành năm 2029.",
-     "topic": "Thời sự"
-    },
-    {
-     "source": "Tuổi Trẻ",
-     "title": "Hơn 10 triệu lượt xem, chia sẻ các sản phẩm truyền thông phòng chống ma túy",
-     "url": "https://tuoitre.vn/hon-10-trieu-luot-xem-chia-se-cac-san-pham-truyen-thong-phong-chong-ma-tuy-100261220160612493.htm",
-     "summary": "Cuộc thi sáng tạo sản phẩm truyền thông phòng chống ma túy tại TP.HCM thu hút hơn 250 tác phẩm, ghi nhận hơn 10 triệu lượt xem và chia sẻ.",
-     "topic": "Thời sự"
-    },
-    {
-     "source": "Thanh Niên",
-     "title": "Công an An Giang tạm giữ hình sự cậu ruột hiếp dâm cháu gái",
-     "url": "https://thanhnien.vn/cong-an-an-giang-tam-giu-hinh-su-cau-ruot-hiep-dam-chau-gai-18526122015584764.htm",
-     "summary": "Lợi dụng lúc cháu gái 15 tuổi đến nhà mình để lấy đồ ăn, Nguyễn Văn Luông (31 tuổi, ở xã Hòa Điền, tỉnh An Giang) ép vô phòng để thực hiện hành vi hiếp dâm.",
-     "topic": "Thời sự"
-    },
-    {
-     "source": "VnExpress",
-     "title": "Thiếu niên tai tiếng khuấy đảo chính trường Pháp",
-     "url": "https://vnexpress.net/thieu-nien-tai-tieng-khuay-dao-chinh-truong-phap-5158153.html",
-     "summary": "Thiếu niên từng gây tranh cãi vì dùng súng nước bắn người qua đường đang trở thành tâm điểm chú ý khi khẳng định được ông Macron mời thực tập ở Điện Elysee.",
-     "topic": "Thế giới"
-    },
-    {
-     "source": "Tuổi Trẻ",
-     "title": "NATO kêu gọi các tập đoàn công nghệ lớn chuẩn bị cho chiến tranh",
-     "url": "https://tuoitre.vn/nato-keu-goi-cac-tap-doan-cong-nghe-lon-chuan-bi-cho-chien-tranh-100261220161647963.htm",
-     "summary": "NATO đang trao đổi với Microsoft và nhiều tập đoàn công nghệ về phương án duy trì hoạt động nếu chiến tranh nổ ra.",
-     "topic": "Thế giới"
-    },
-    {
-     "source": "Thanh Niên",
-     "title": "Thợ lặn quân đội Ấn Độ gia nhập chiến dịch giải cứu thợ mỏ dưới hầm sâu",
-     "url": "https://thanhnien.vn/tho-lan-quan-doi-an-do-gia-nhap-chien-dich-giai-cuu-tho-mo-duoi-ham-sau-185261220145041314.htm",
-     "summary": "Các thợ lặn quân đội Ấn Độ hôm nay cùng với lực lượng cứu hộ tìm kiếm những thợ mỏ bị mắc kẹt sau vụ nổ cách đây 1 tuần khiến 50 người chết tại một mỏ than ở Asansol (bang Tây Bengal, Ấn Độ).",
-     "topic": "Thế giới"
-    },
-    {
-     "source": "Dân Trí",
-     "title": "Nga cáo buộc Ukraine phóng hơn 200 UAV, tên lửa vào cầu Crimea",
-     "url": "https://dantri.com.vn/the-gioi/nga-cao-buoc-ukraine-phong-hon-200-uav-ten-lua-vao-cau-crimea-20261220153435847.htm",
-     "summary": "(Dân trí) - Đêm 19, rạng sáng 20/12, Ukraine tiếp tục tập kích vào cầu Crimea, làm gián đoạn hoạt động lưu thông.",
-     "topic": "Thế giới"
-    },
-    {
-     "source": "VnExpress",
-     "title": "Vài trăm nghìn đồng một kg bột bánh canh dừa sáp",
-     "url": "https://vnexpress.net/vai-tram-nghin-dong-mot-kg-bot-banh-canh-dua-sap-5158113.html",
-     "summary": "Bột bánh canh dừa sáp được nhiều cửa hàng bán giá 180.000-300.000 đồng một kg, đắt gấp 4-12 lần loại thông thường, sau cơn sốt mạng xã hội từ tháng 9.",
-     "topic": "Kinh tế"
-    },
-    {
-     "source": "Tuổi Trẻ",
-     "title": "Bí thư phường livestream bán tôm hùm, đưa đặc sản địa phương lên sóng",
-     "url": "https://tuoitre.vn/bi-thu-phuong-livestream-ban-tom-hum-dua-dac-san-dia-phuong-len-song-10026122014011305.htm",
-     "summary": "Không chỉ lãnh đạo phường Xuân Đài, Đắk Lắk trực tiếp lên sóng giới thiệu, bán tôm hùm giúp người dân, địa phương này còn tổ chức hướng dẫn các hộ kinh doanh cách livestream, ứng dụng AI để quảng bá đặc sản địa phương, mở rộng thị trường ti",
-     "topic": "Kinh tế"
-    },
-    {
-     "source": "Dân Trí",
-     "title": "Hãng tăng tàu bay, vé Tết TPHCM - Vinh hơn 6 triệu đồng/chiều",
-     "url": "https://dantri.com.vn/kinh-doanh/hang-tang-tau-bay-ve-tet-tphcm-vinh-hon-6-trieu-dongchieu-20261220115342649.htm",
-     "summary": "(Dân trí) - Sau nhiều ngày hết vé, chặng TPHCM đi Vinh, Thanh Hóa đã có thêm chỗ vào cao điểm Tết. Các hãng đang dồn dập bổ sung tàu bay, tăng nguồn cung nhưng giá vé còn lại vẫn ở mức 5-6,1 triệu đồng/chiều.",
-     "topic": "Kinh tế"
-    },
-    {
-     "source": "VnExpress",
-     "title": "Nhân sự công nghệ chật vật mưu sinh sau mất việc",
-     "url": "https://vnexpress.net/nhan-su-cong-nghe-chat-vat-muu-sinh-sau-mat-viec-5157718.html",
-     "summary": "Làn sóng sa thải buộc nhiều nhân viên công nghệ lựa chọn hướng đi khác, như mở startup hoặc theo đuổi đam mê riêng, nhưng con đường không dễ dàng.",
-     "topic": "Công nghệ"
-    },
-    {
-     "source": "Tuổi Trẻ",
-     "title": "Nhà nghiên cứu hàng đầu Google bất ngờ từ chức, cảnh báo thảm họa 'Chernobyl AI'",
-     "url": "https://tuoitre.vn/nha-nghien-cuu-hang-dau-google-bat-ngo-tu-chuc-canh-bao-tham-hoa-chernobyl-ai-100261219170702703.htm",
-     "summary": "Một nhà nghiên cứu cấp cao của Google DeepMind bất ngờ từ chức, cảnh báo AI đang phát triển quá nhanh và có thể gây ra một sự cố nghiêm trọng được ví như thảm họa Chernobyl.",
-     "topic": "Công nghệ"
-    },
-    {
-     "source": "Thanh Niên",
-     "title": "Microsoft khuyên người dùng cài lại Windows 11 để khắc phục lỗi cập nhật",
-     "url": "https://thanhnien.vn/microsoft-khuyen-nguoi-dung-cai-lai-windows-11-de-khac-phuc-loi-cap-nhat-185261219103953789.htm",
-     "summary": "Một số máy tính không thể cài bản vá bảo mật tháng 12, khiến Microsoft phải đề xuất giải pháp sửa chữa hệ thống khá bất thường.",
-     "topic": "Công nghệ"
-    },
-    {
-     "source": "VnExpress",
-     "title": "Hơn 30.000 khán giả đội mưa xem trận bóng đá hạng Sáu Pháp",
-     "url": "https://vnexpress.net/hon-30-000-khan-gia-doi-mua-xem-tran-bong-da-hang-sau-phap-5158164.html",
-     "summary": "Dù đã rớt xuống giải hạng Sáu, Bordeaux vẫn thu hút 30.310 khán giả đến sân cổ vũ trận thắng Croisés Bayonne 3-0 tối 19/12, lập kỷ lục bóng đá nghiệp dư Pháp.",
-     "topic": "Thể thao"
-    },
-    {
-     "source": "Tuổi Trẻ",
-     "title": "Vượt cả Nhật Bản, Việt Nam trở thành đội tuyển châu Á ghi nhiều bàn nhất trong năm",
-     "url": "https://tuoitre.vn/vuot-ca-nhat-ban-viet-nam-tro-thanh-doi-tuyen-chau-a-ghi-nhieu-ban-nhat-trong-nam-10026122013234945.htm",
-     "summary": "Đội tuyển Việt Nam vượt qua Thái Lan, Nhật Bản, Iran và hàng loạt cường quốc bóng đá khác để dẫn đầu châu Á về số bàn thắng ghi được trong năm 2026.",
-     "topic": "Thể thao"
-    },
-    {
-     "source": "Thanh Niên",
-     "title": "Bóng đá trẻ Việt Nam đạt 'KPI ổn định' hàng đầu Đông Nam Á: Sẽ rực rỡ năm 2027?",
-     "url": "https://thanhnien.vn/bong-da-tre-viet-nam-dat-kpi-on-dinh-hang-dau-dong-nam-a-se-ruc-ro-nam-2027-185261219001015136.htm",
-     "summary": "Trong năm 2026, các đội tuyển trẻ Việt Nam giành được nhiều thành tích ấn tượng. Chúng ta tiếp tục kỳ vọng vào những thành tích mới trong năm 2027, khi các đội tuyển trẻ có những giải quốc tế quan trọng.",
-     "topic": "Thể thao"
-    },
-    {
-     "source": "Dân Trí",
-     "title": "Đội tuyển Việt Nam vượt qua Nhật Bản và Iran, ghi bàn nhiều nhất châu Á",
-     "url": "https://dantri.com.vn/the-thao/doi-tuyen-viet-nam-vuot-qua-nhat-ban-va-iran-ghi-ban-nhieu-nhat-chau-a-20261220133623766.htm",
-     "summary": "(Dân trí) - Theo thống kê, đội tuyển Việt Nam là đội bóng ghi nhiều bàn thắng nhất châu Á trong năm 2026. Điều đáng chú ý, các đội bóng rất mạnh như Hàn Quốc và Uzbekistan nằm ngoài top 10.",
      "topic": "Thể thao"
     }
    ]
