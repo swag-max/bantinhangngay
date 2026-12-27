@@ -2,85 +2,85 @@
  "days": [
   {
    "date": "2026-12-27",
-   "updated": "01:38",
+   "updated": "11:21",
    "ai": false,
    "overview": "",
    "items": [
     {
      "source": "VnExpress",
-     "title": "Cá sấu 25 kg xuất hiện trong khu dân cư ở Đồng Tháp",
-     "url": "https://vnexpress.net/ca-sau-25-kg-xuat-hien-trong-khu-dan-cu-o-dong-thap-5160582.html",
-     "summary": "Cá sấu dài 1,5 m, nặng 25 kg bị người dân xã Mỹ An Hưng bắt giữ khi bò lên bờ sông Mương Kinh, nghi sổng chuồng từ nơi khác.",
+     "title": "Hà Nội xuống 9 độ, TP HCM giảm còn 22 độ C",
+     "url": "https://vnexpress.net/ha-noi-xuong-9-do-tp-hcm-giam-con-22-do-c-5160634.html",
+     "summary": "Nhiệt độ thấp nhất sáng 27/12 tại Mẫu Sơn (Lạng Sơn) xuống 2 độ, nhiều trạm vùng núi phía Bắc dưới 5 độ, Hà Nội thấp nhất 9,2 độ.",
      "topic": "Thời sự"
     },
     {
      "source": "Tuổi Trẻ",
-     "title": "Thời tiết hôm nay 27-12: Bắc Bộ rét dưới 3 độ C, Nam Bộ sáng sớm se lạnh",
-     "url": "https://tuoitre.vn/thoi-tiet-hom-nay-27-12-bac-bo-ret-duoi-3-do-c-nam-bo-sang-som-se-lanh-1002612261646537.htm",
-     "summary": "Hôm nay 27-12, thời tiết Bắc Bộ rét đậm rét hại, nhiệt độ có nơi xuống dưới 3 độ C, trong khi đó nắng nóng ở Nam Bộ cũng tạm giảm, nhiệt độ sáng sớm giảm mạnh, có lúc se lạnh.",
+     "title": "Ô tô chạy thẳng về Cần Giờ từ 15-1: Quy mô nút giao Rừng Sác ra sao?",
+     "url": "https://tuoitre.vn/o-to-chay-thang-ve-can-gio-tu-15-1-quy-mo-nut-giao-rung-sac-ra-sao-100261227090115231.htm",
+     "summary": "Nút giao Rừng Sác nối cao tốc Bến Lức - Long Thành là nút giao liên vùng, có ý nghĩa đặc biệt quan trọng trong việc kết nối khu vực Cần Giờ với các địa phương ở Đông và Tây Nam Bộ.",
      "topic": "Thời sự"
     },
     {
      "source": "Thanh Niên",
-     "title": "Bộ Ngoại giao ra công điện về phổ biến chính sách gỡ vướng thuế tới kiều bào",
-     "url": "https://thanhnien.vn/bo-ngoai-giao-ra-cong-dien-ve-pho-bien-chinh-sach-go-vuong-thue-toi-kieu-bao-185261226212220417.htm",
-     "summary": "Thực hiện chỉ đạo của Thủ tướng Lê Minh Hưng sau khi Chính phủ ban hành Nghị quyết số 51/2026 tháo gỡ vướng mắc về tạm hoãn xuất cảnh do nghĩa vụ thuế, Bộ Ngoại giao đã có công điện yêu cầu các cơ quan đại diện Việt Nam ở nước ngoài khẩn tr",
+     "title": "Cháy quán nhậu mới khai trương 1 tuần ở Hóc Môn, TP.HCM",
+     "url": "https://thanhnien.vn/chay-quan-nhau-moi-khai-truong-1-tuan-o-hoc-mon-tphcm-185261227105253054.htm",
+     "summary": "Vụ cháy quán nhậu xảy ra trên đường Song Hành - quốc lộ 22 (xã Hóc Môn, TP.HCM) vào sáng 27.12 khiến nhiều vật dụng, bàn ghế bị thiêu rụi.",
      "topic": "Thời sự"
     },
     {
      "source": "VnExpress",
-     "title": "Thủ tướng: Khẩn trương tháo gỡ vướng mắc về thuế để kiều bào hồi hương đón Tết",
-     "url": "https://vnexpress.net/thu-tuong-khan-truong-thao-go-vuong-mac-ve-thue-de-kieu-bao-hoi-huong-don-tet-5160589.html",
-     "summary": "Thủ tướng Lê Minh Hưng yêu cầu các cơ quan liên quan khẩn trương tuyên truyền thông tin, tháo gỡ vướng mắc về thuế để kiều bào yên tâm về nước đón Tết.",
+     "title": "'UAV Nga' xâm nhập vùng trời, lao xuống lãnh thổ quốc gia NATO",
+     "url": "https://vnexpress.net/uav-nga-xam-nhap-vung-troi-lao-xuong-lanh-tho-quoc-gia-nato-5160630.html",
+     "summary": "Quân đội Ba Lan thông báo UAV Nga bay vào không phận trong khoảng hai phút rưỡi rồi rơi xuống khu vực gần biên giới Ukraine.",
      "topic": "Thế giới"
     },
     {
      "source": "Tuổi Trẻ",
-     "title": "Thủ tướng Lê Minh Hưng: Khẩn trương tháo gỡ vướng mắc về thuế để kiều bào yên tâm về nước đón Tết",
-     "url": "https://tuoitre.vn/thu-tuong-le-minh-hung-khan-truong-thao-go-vuong-mac-ve-thue-de-kieu-bao-yen-tam-ve-nuoc-don-tet-100261226223447866.htm",
-     "summary": "Tối 26-12, thực hiện chỉ đạo của Thủ tướng Lê Minh Hưng, Bộ Ngoại giao đã có công điện chỉ đạo các cơ quan đại diện Việt Nam khẩn trương phổ biến rộng rãi nội dung nghị quyết tháo gỡ những khó khăn về thuế, để kiều bào yên tâm về quê đón Tế",
+     "title": "Nga bất ngờ tạm ngừng toàn bộ chuyến bay đến và đi từ Matxcơva",
+     "url": "https://tuoitre.vn/nga-bat-ngo-tam-ngung-toan-bo-chuyen-bay-den-va-di-tu-matxcova-100261227083955997.htm",
+     "summary": "Rạng sáng 27-12, Nga đồng loạt tạm ngừng hoạt động cất, hạ cánh tại bốn sân bay phục vụ thủ đô Matxcơva vì lý do an toàn bay.",
      "topic": "Thế giới"
     },
     {
      "source": "Thanh Niên",
-     "title": "Ông Netanyahu kêu gọi đợt biểu tình mới chống chính phủ Israel",
-     "url": "https://thanhnien.vn/ong-netanyahu-keu-goi-dot-bieu-tinh-moi-chong-chinh-phu-israel-185261226202708792.htm",
-     "summary": "Một tuần sau khi biểu tình biến thành bạo lực, cựu Thủ tướng Israel Benjamin Netanyahu lại kêu gọi tổ chức một cuộc biểu tình mới chống chính phủ Israel.",
+     "title": "Trực thăng đồng xu nhưng tải trọng gấp 4 lần trọng lượng",
+     "url": "https://thanhnien.vn/truc-thang-dong-xu-nhung-tai-trong-gap-4-lan-trong-luong-185261227092144262.htm",
+     "summary": "Các nhà khoa học Mỹ đã chế tạo một trực thăng nhỏ như đồng xu và nhẹ như chiếc kẹp giấy, sẵn sàng cất cánh trong chưa đầy một năm nữa.",
      "topic": "Thế giới"
     },
     {
      "source": "Dân Trí",
-     "title": "Indonesia phản bác tin đồn sắp nhận bàn giao S-400 từ Thổ Nhĩ Kỳ",
-     "url": "https://dantri.com.vn/the-gioi/indonesia-phan-bac-tin-don-sap-nhan-ban-giao-s-400-tu-tho-nhi-ky-20261226202348542.htm",
-     "summary": "(Dân trí) - Indonesia ngày 26/12 tuyên bố không có kế hoạch mua các hệ thống phòng không S-400 do Nga sản xuất từ Thổ Nhĩ Kỳ, bác bỏ tin đồn cho rằng việc chuyển giao sắp diễn ra.",
+     "title": "Biểu tình ủng hộ ông Netanyahu lan rộng, Thủ tướng Israel tuyên bố cứng rắn",
+     "url": "https://dantri.com.vn/the-gioi/bieu-tinh-ung-ho-ong-netanyahu-lan-rong-thu-tuong-israel-tuyen-bo-cung-ran-20261227094625676.htm",
+     "summary": "(Dân trí) - Các cuộc biểu tình lan rộng tại Israel, buộc tân Thủ tướng Gadi Eisenkot phải đưa ra tuyên bố cứng rắn.",
      "topic": "Thế giới"
     },
     {
      "source": "VnExpress",
-     "title": "Kim cương nhân tạo Trung Quốc bóp nghẹt thị trường toàn cầu",
-     "url": "https://vnexpress.net/kim-cuong-nhan-tao-trung-quoc-bop-nghet-thi-truong-toan-cau-5160593.html",
-     "summary": "Các công ty Trung Quốc ồ ạt sản xuất kim cương nhân tạo giá rẻ, làm lung lay ngành hàng xa xỉ vốn dựa vào sự khan hiếm.",
+     "title": "Hơn 140 cổ phiếu có tỷ suất cổ tức cao hơn lãi tiết kiệm",
+     "url": "https://vnexpress.net/hon-140-co-phieu-co-ty-suat-co-tuc-cao-hon-lai-tiet-kiem-5160473.html",
+     "summary": "Hơn 140 cổ phiếu trả cổ tức cao hơn lãi suất tiết kiệm 12 tháng, nhưng chỉ 47 mã vừa rẻ vừa tăng trưởng.",
      "topic": "Kinh tế"
     },
     {
      "source": "Tuổi Trẻ",
-     "title": "Chợ Bến Thành thiếu chỗ đậu xe, phường tìm phương án tháo gỡ",
-     "url": "https://tuoitre.vn/cho-ben-thanh-thieu-cho-dau-xe-phuong-tim-phuong-an-thao-go-10026122621022926.htm",
-     "summary": "Phường Bến Thành dù diện tích nhỏ nhưng số lượng doanh nghiệp, hộ kinh doanh đóng trên địa bàn khá lớn, với 5.433 doanh nghiệp và 7.228 hộ kinh doanh, tính đến cuối tháng 11-2026.",
+     "title": "Tin tức sáng 27-12: Một doanh nghiệp bất động sản chi hơn 11.000 tỉ đồng mua lại trái phiếu trước hạn",
+     "url": "https://tuoitre.vn/tin-tuc-sang-27-12-mot-doanh-nghiep-bat-dong-san-chi-hon-11000-ti-dong-mua-lai-trai-phieu-truoc-han-100261226164044347.htm",
+     "summary": "Một số tin tức đáng chú ý: Viconship muốn mua 49% cổ phần một doanh nghiệp tại Hải Phòng; TP.HCM củng cố mạng lưới chăm sóc mắt ngay từ tuyến cơ sở; UBND TP.HCM chỉ đạo tăng cường an toàn lao động...",
      "topic": "Kinh tế"
     },
     {
      "source": "Dân Trí",
-     "title": "Hút thuốc, tự ý mở cửa máy bay bị phạt bao nhiêu theo quy định mới?",
-     "url": "https://dantri.com.vn/kinh-doanh/hut-thuoc-tu-y-mo-cua-may-bay-bi-phat-bao-nhieu-theo-quy-dinh-moi-20261226205027936.htm",
-     "summary": "(Dân trí) - Từ ngày 15/2/2027, hành vi hút thuốc lá trên máy bay có mức phạt tới 10 triệu đồng. Trong khi đó, nhân viên hàng không có nồng độ cồn khi làm nhiệm vụ bị phạt tới 20 triệu đồng.",
+     "title": "Danh sách 10 gia tộc giàu nhất thế giới hiện nay",
+     "url": "https://dantri.com.vn/kinh-doanh/danh-sach-10-gia-toc-giau-nhat-the-gioi-hien-nay-20261227085433318.htm",
+     "summary": "(Dân trí) - Theo Bloomberg, 20 gia tộc giàu nhất nắm 2.620 tỷ USD với 9 trên 10 cái tên từ năm 2023 vẫn trụ hạng. Riêng nhà Walton tăng 62,7 tỷ USD, còn gia tộc Hermès giảm 74,9 tỷ USD sau một năm.",
      "topic": "Kinh tế"
     },
     {
      "source": "VnExpress",
-     "title": "AI đảo lộn cuộc chơi của giới săn lỗi bảo mật",
-     "url": "https://vnexpress.net/ai-dao-lon-cuoc-choi-cua-gioi-san-loi-bao-mat-5159029.html",
-     "summary": "Cơn \"đại hồng thủy\" lỗ hổng do AI tạo ra đang đẩy cả thợ săn tiền thưởng lẫn đội ngũ bảo trì phần mềm vào vòng xoáy áp lực mới.",
+     "title": "Công viên Trung Quốc dùng hàng trăm robot phục vụ khách",
+     "url": "https://vnexpress.net/cong-vien-trung-quoc-dung-hang-tram-robot-phuc-vu-khach-5160607.html",
+     "summary": "Hơn 600 robot được đưa vào phục vụ khách tại một khu nghỉ dưỡng ở Trung Quốc, trong đó 101 robot có thể tham gia biểu diễn đồng bộ mỗi ngày.",
      "topic": "Công nghệ"
     },
     {
@@ -92,37 +92,37 @@
     },
     {
      "source": "Thanh Niên",
-     "title": "Điện thoại hiện đại liệu còn cần đến ốp lưng?",
-     "url": "https://thanhnien.vn/dien-thoai-hien-dai-lieu-con-can-den-op-lung-185261226164006853.htm",
-     "summary": "Điện thoại hiện đại có khả năng chống chịu tốt hơn trước, nhưng liệu những cải tiến này đã đủ để người dùng tự tin bỏ ốp lưng?",
+     "title": "10 sự kiện khuấy động cộng đồng game thủ năm 2026",
+     "url": "https://thanhnien.vn/10-su-kien-khuay-dong-cong-dong-game-thu-nam-2026-185261225154310968.htm",
+     "summary": "Từ những kỷ lục của GTA 6 đến các bê bối thể thao điện tử, năm 2026 chứng kiến nhiều biến động của ngành công nghiệp trò chơi điện tử.",
      "topic": "Công nghệ"
     },
     {
      "source": "VnExpress",
-     "title": "Diện mạo của Real sáu tháng dưới thời Mourinho",
-     "url": "https://vnexpress.net/dien-mao-cua-real-sau-thang-duoi-thoi-mourinho-5159826.html",
-     "summary": "Jose Mourinho giúp Real Madrid cải thiện lối chơi, ổn định phòng thay đồ và phát huy năng lực của nhiều ngôi sao, nhưng vẫn gặp trở ngại lớn mang tên Barca.",
+     "title": "Lối thoát hiểm mở ra trước mắt Man Utd",
+     "url": "https://vnexpress.net/loi-thoat-hiem-mo-ra-truoc-mat-man-utd-5160446.html",
+     "summary": "Việc Fulham thua Brighton 0-4 và Ipswich bị Brentford cầm hòa 0-0 ở vòng 17 Ngoại hạng Anh mở đường cho Man Utd thoát nhóm xuống hạng nếu thắng Nottingham Forest tối 27/12.",
      "topic": "Thể thao"
     },
     {
      "source": "Tuổi Trẻ",
-     "title": "Lại Lý Huynh gây thất vọng, Việt Nam vẫn có 1 kỳ thủ tỏa sáng ở cúp Phương Trang",
-     "url": "https://tuoitre.vn/lai-ly-huynh-gay-that-vong-viet-nam-van-co-1-ky-thu-toa-sang-o-cup-phuong-trang-100261226193511398.htm",
-     "summary": "Dù bất bại sau 7 ván đấu, nhà vô địch cờ tướng thế giới Lại Lý Huynh vẫn không thể giành vé vào bán kết Giải cờ tướng quốc tế Cúp Phương Trang 2026, diễn ra tại Đà Nẵng.",
+     "title": "Thủ môn bắt gọn quả phạt đền, nhưng lại để rơi bóng vào lưới sau 'nụ hôn' từ đồng đội",
+     "url": "https://tuoitre.vn/thu-mon-bat-gon-qua-phat-den-nhung-lai-de-roi-bong-vao-luoi-sau-nu-hon-tu-dong-doi-100261227063520964.htm",
+     "summary": "Sân cỏ châu Á vừa chứng kiến khoảnh khắc kỳ lạ và hài hước khó tin, khi nữ thủ môn Iran cản phá thành công quả phạt đền của đối thủ, nhưng sau đó cô lại đánh rơi bóng vào lưới sau khi nhận 'nụ hôn' từ đồng đội.",
      "topic": "Thể thao"
     },
     {
      "source": "Thanh Niên",
-     "title": "Đình Bắc sáng cửa giành Quả bóng vàng Việt Nam 2026",
-     "url": "https://thanhnien.vn/dinh-bac-sang-cua-gianh-qua-bong-vang-viet-nam-2026-185261226192455062.htm",
-     "summary": "Chân sút Đình Bắc là ứng viên số một cho danh hiệu Quả bóng vàng VN với thành tích toàn diện và vượt trội hiếm ai sánh bằng.",
+     "title": "M.U gây sốc, đẩy Rashford ra đi trong canh bạc mua sắm 200 triệu bảng",
+     "url": "https://thanhnien.vn/mu-gay-soc-day-rashford-ra-di-trong-canh-bac-mua-sam-200-trieu-bang-185261227081233817.htm",
+     "summary": "Các nhà báo, chuyên gia thông tin chuyển nhượng David Ornstein và Fabrizio Romano, đều xác nhận M.U đang đàm phán chuyển nhượng hoặc cho mượn có điều khoản mua đứt tiền đạo Rashford sang Bayern Munich.",
      "topic": "Thể thao"
     },
     {
      "source": "Dân Trí",
-     "title": "Xuân Trường ghi bàn, CLB Đồng Nai bất ngờ thắng đậm CLB Công an TPHCM",
-     "url": "https://dantri.com.vn/the-thao/xuan-truong-ghi-ban-clb-dong-nai-bat-ngo-thang-dam-clb-cong-an-tphcm-20261226213830657.htm",
-     "summary": "(Dân trí) - Dù được chơi trên sân nhà nhưng CLB Công an TPHCM bất ngờ nhận thất bại cách biệt 0-3 trước CLB Đồng Nai. Tiền vệ Xuân Trường ghi dấu ấn với một bàn thắng trên sân Thống Nhất.",
+     "title": "Bayern Munich muốn chiêu mộ ngôi sao Man Utd để thay thế Harry Kane",
+     "url": "https://dantri.com.vn/the-thao/bayern-munich-muon-chieu-mo-ngoi-sao-man-utd-de-thay-the-harry-kane-20261227073101903.htm",
+     "summary": "(Dân trí) - Theo truyền thông Anh, tiền đạo Marcus Rashford rất muốn rời Man Utd ngay trong tháng 1/2027 khi đội chủ sân Old Trafford đang chật vật trong cuộc chiến trụ hạng mùa này.",
      "topic": "Thể thao"
     }
    ]
