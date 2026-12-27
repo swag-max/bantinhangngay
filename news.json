@@ -1,6 +1,133 @@
 {
  "days": [
   {
+   "date": "2026-12-28",
+   "updated": "01:43",
+   "ai": false,
+   "overview": "",
+   "items": [
+    {
+     "source": "VnExpress",
+     "title": "Người chủ động nghỉ việc khó quay lại thị trường",
+     "url": "https://vnexpress.net/nguoi-chu-dong-nghi-viec-kho-quay-lai-thi-truong-5160740.html",
+     "summary": "Chỉ 29% người chủ động nghỉ việc tìm được công việc mới, một nửa vẫn đang tiếp tục tìm công việc đúng chuyên môn dù doanh nghiệp vẫn đẩy mạnh tuyển dụng.",
+     "topic": "Thời sự"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Bộ Chính trị kết luận mới về vị trí việc làm và phương án biên chế",
+     "url": "https://tuoitre.vn/bo-chinh-tri-ket-luan-moi-ve-vi-tri-viec-lam-va-phuong-an-bien-che-100261227203151871.htm",
+     "summary": "Bộ Chính trị yêu cầu đến năm 2031, thực hiện mục tiêu giảm khoảng 10% biên chế của toàn hệ thống chính trị so với biên chế được cấp có thẩm quyền giao năm 2026.",
+     "topic": "Thời sự"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "Đề xuất tiếp tục làm rõ trách nhiệm cán bộ vụ 'tòa nhà đẹp nhất Cà Mau'",
+     "url": "https://thanhnien.vn/de-xuat-tiep-tuc-lam-ro-trach-nhiem-can-bo-vu-toa-nha-dep-nhat-ca-mau-18526122715420748.htm",
+     "summary": "Sở Nội vụ tỉnh Cà Mau đang tham mưu xem xét trách nhiệm cán bộ liên quan đến vụ xây dựng 'tòa nhà đẹp nhất Cà Mau'.",
+     "topic": "Thời sự"
+    },
+    {
+     "source": "VnExpress",
+     "title": "Rào cản với quyền lực của phe Dân chủ khi kiểm soát quốc hội",
+     "url": "https://vnexpress.net/rao-can-voi-quyen-luc-cua-phe-dan-chu-khi-kiem-soat-quoc-hoi-5158252.html",
+     "summary": "Đảng Dân chủ sắp kiểm soát lưỡng viện quốc hội Mỹ, nhưng đối mặt nhiều thách thức khi thực hiện các cam kết tranh cử do rào cản từ phe Cộng hòa và Tổng thống Trump.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Người Paris bùi ngùi chia tay thương xá BHV 170 năm tuổi",
+     "url": "https://tuoitre.vn/nguoi-paris-bui-ngui-chia-tay-thuong-xa-bhv-170-nam-tuoi-100261227232850753.htm",
+     "summary": "Thương xá BHV, địa điểm mua sắm nổi tiếng nằm ngay sát Tòa thị chính Paris, kết thúc hành trình sau 170 năm, để lại nhiều nuối tiếc trong lòng người dân Pháp.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "Tranh chấp công ty gia đình của đế chế khoai tây chiên hàng đầu thế giới",
+     "url": "https://thanhnien.vn/tranh-chap-cong-ty-gia-dinh-cua-de-che-khoai-tay-chien-hang-dau-the-gioi-185261227171907986.htm",
+     "summary": "Tập đoàn McCain Foods Group đang vướng vào một cuộc tranh chấp pháp lý do một người con gái khởi xướng vì bà này muốn rút khỏi công việc kinh doanh của gia đình, theo tờ The New York Times.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "Dân Trí",
+     "title": "Tàu chở dầu bị tấn công, bốc cháy ngoài khơi Ả rập Xê út",
+     "url": "https://dantri.com.vn/the-gioi/tau-cho-dau-bi-tan-cong-boc-chay-ngoai-khoi-a-rap-xe-ut-20261227175940474.htm",
+     "summary": "(Dân trí) - Một tàu chở năng lượng đã bị vật thể chưa xác định tấn công cách thành phố Jubail của Ả rập Xê út 128km về phía đông bắc, Cơ quan Điều phối Thương mại Hàng hải Anh (UKMTO) cho biết.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "VnExpress",
+     "title": "Hacker dùng AI thao túng lệnh chuyển tiền tại 50 công ty thanh toán Trung Quốc",
+     "url": "https://vnexpress.net/hacker-dung-ai-thao-tung-lenh-chuyen-tien-tai-50-cong-ty-thanh-toan-trung-quoc-5160741.html",
+     "summary": "Thay vì đột nhập trực tiếp vào ngân hàng, các hacker nhắm vào hơn 50 tổ chức gửi lệnh thanh toán tới hệ thống nhà băng tại Trung Quốc.",
+     "topic": "Kinh tế"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Người Paris bùi ngùi chia tay thương xá BHV 170 năm tuổi",
+     "url": "https://tuoitre.vn/nguoi-paris-bui-ngui-chia-tay-thuong-xa-bhv-170-nam-tuoi-100261227232850753.htm",
+     "summary": "Thương xá BHV, địa điểm mua sắm nổi tiếng nằm ngay sát Tòa thị chính Paris, kết thúc hành trình sau 170 năm, để lại nhiều nuối tiếc trong lòng người dân Pháp.",
+     "topic": "Kinh tế"
+    },
+    {
+     "source": "Dân Trí",
+     "title": "Gần 6 tháng sau vụ buôn lậu kim cương, P-Lab bất ngờ thay Chủ tịch công ty",
+     "url": "https://dantri.com.vn/kinh-doanh/gan-6-thang-sau-vu-buon-lau-kim-cuong-p-lab-bat-ngo-thay-chu-tich-cong-ty-20261227205437115.htm",
+     "summary": "(Dân trí) - Gần 6 tháng sau vụ án buôn lậu kim cương, P-Lab - công ty giám định do PNJ sở hữu 100% - bất ngờ đổi Chủ tịch. Đáng chú ý, trong khi công ty PNJ giảm mạnh nhân sự, P-Lab lại tăng người.",
+     "topic": "Kinh tế"
+    },
+    {
+     "source": "VnExpress",
+     "title": "Bí mật vật liệu xây dựng từ máu động vật thời cổ đại",
+     "url": "https://vnexpress.net/bi-mat-vat-lieu-xay-dung-tu-mau-dong-vat-thoi-co-dai-5160758.html",
+     "summary": "Các nhà khoa học phát hiện việc bổ sung một lượng nhỏ máu động vật vào vữa có thể làm giảm đáng kể khả năng hút nước, đồng thời mở ra hướng phát triển vật liệu tự phục hồi.",
+     "topic": "Công nghệ"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "SpaceX nhận bằng sáng chế dùng tia laser giảm nghẽn mạng 4G",
+     "url": "https://tuoitre.vn/spacex-nhan-bang-sang-che-dung-tia-laser-giam-nghen-mang-4g-100261227134810753.htm",
+     "summary": "SpaceX được Mỹ cấp bằng sáng chế dùng tia laser truyền dữ liệu di động giữa các vệ tinh Starlink.",
+     "topic": "Công nghệ"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "iPhone 20 Pro sắp hồi sinh xu hướng thiết kế gây tranh cãi?",
+     "url": "https://thanhnien.vn/iphone-20-pro-sap-hoi-sinh-xu-huong-thiet-ke-gay-tranh-cai-185261227183710363.htm",
+     "summary": "Apple được cho là sẽ trang bị màn hình cong bốn cạnh cho iPhone 20 Pro, hồi sinh thiết kế từng phổ biến trên Android.",
+     "topic": "Công nghệ"
+    },
+    {
+     "source": "VnExpress",
+     "title": "Bàn phản lưới 'lạ lùng nhất' ở Anh",
+     "url": "https://vnexpress.net/ban-phan-luoi-la-lung-nhat-o-anh-5160672.html",
+     "summary": "Thủ môn và hậu vệ Cambridge United mắc liên tiếp những sai lầm khó tin, và thủng lưới trong trận thua Notts County 0-2 ở League One (hạng Ba Anh).",
+     "topic": "Thể thao"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Ngoại binh Ukraine đưa bóng chuyền nữ TP.HCM trở lại sân chơi cao nhất",
+     "url": "https://tuoitre.vn/ngoai-binh-ukraine-dua-bong-chuyen-nu-tphcm-tro-lai-san-choi-cao-nhat-100261227221536073.htm",
+     "summary": "Tối 27-12, đội nữ TP.HCM vượt qua Bắc Ninh ở chung kết Giải bóng chuyền hạng A quốc gia để lên ngôi vô địch, đồng thời giành suất thăng hạng duy nhất.",
+     "topic": "Thể thao"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "Ai đang nắm 'sinh mệnh' đội tuyển Việt Nam?",
+     "url": "https://thanhnien.vn/ai-dang-nam-sinh-menh-doi-tuyen-viet-nam-185261227203253673.htm",
+     "summary": "Với 100% số tuyển thủ đang đá trong nước, V-League là đấu trường duy nhất để phát hiện và nhào nặn nhân tài cho đội tuyển Việt Nam.",
+     "topic": "Thể thao"
+    },
+    {
+     "source": "Dân Trí",
+     "title": "Man Utd đánh bại Nottingham Forest, thoát khỏi khu vực xuống hạng",
+     "url": "https://dantri.com.vn/the-thao/man-utd-danh-bai-nottingham-forest-thoat-khoi-khu-vuc-xuong-hang-20261228005159500.htm",
+     "summary": "(Dân trí) - Man Utd đánh bại Nottingham Forest 2-0 trên sân Old Trafford, qua đó chấm dứt chuỗi trận thất vọng và vươn lên khỏi nhóm ba đội cuối bảng tại Ngoại hạng Anh.",
+     "topic": "Thể thao"
+    }
+   ]
+  },
+  {
    "date": "2026-12-27",
    "updated": "18:36",
    "ai": false,
@@ -758,119 +885,6 @@
      "title": "Campuchia vượt qua bóng đá Việt Nam, Thái Lan trên bảng xếp hạng châu Á",
      "url": "https://dantri.com.vn/the-thao/campuchia-vuot-qua-bong-da-viet-nam-thai-lan-tren-bang-xep-hang-chau-a-20261222111729430.htm",
      "summary": "(Dân trí) - Theo cập nhật mới nhất của trang Footy Rankings, bóng đá Campuchia đứng thứ 9 châu Á trên bảng xếp hạng cấp CLB, xếp trên hai nền bóng đá mạnh là Việt Nam và Thái Lan.",
-     "topic": "Thể thao"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-21",
-   "updated": "19:36",
-   "ai": false,
-   "overview": "",
-   "items": [
-    {
-     "source": "VnExpress",
-     "title": "Người đàn ông kẹt 5 ngày dưới gầm cầu: 'Kêu cứu nhưng không ai nghe'",
-     "url": "https://vnexpress.net/nguoi-dan-ong-ket-5-ngay-duoi-gam-cau-keu-cuu-nhung-khong-ai-nghe-5158418.html",
-     "summary": "Bị gãy tay, nứt xương chậu sau cú ngã từ thành cầu, ông Trinh, 48 tuổi, kể đã cố lết đến bờ suối lấy nước uống, nhổ cỏ dại ăn để cầm cự.",
-     "topic": "Thời sự"
-    },
-    {
-     "source": "Tuổi Trẻ",
-     "title": "Bệnh nhân xúc động nghe ca sĩ hát về người lính tại Bệnh viện Quân y 175",
-     "url": "https://tuoitre.vn/benh-nhan-xuc-dong-nghe-ca-si-hat-ve-nguoi-linh-tai-benh-vien-quan-y-175-10026122117344587.htm",
-     "summary": "Những ca khúc về người lính do ca sĩ Nhật Kim Anh cùng các nghệ sĩ thể hiện tại Bệnh viện Quân y 175 chiều 21-12 khiến nhiều người bệnh xúc động. Giữa những ngày nằm viện, tiếng hát mang đến niềm vui, tiếp thêm sức mạnh cho người bệnh trong",
-     "topic": "Thời sự"
-    },
-    {
-     "source": "Thanh Niên",
-     "title": "Chung cư ở Cần Thơ xuống cấp nhưng kế hoạch sửa vướng mắc suốt 5 năm",
-     "url": "https://thanhnien.vn/chung-cu-o-can-tho-xuong-cap-nhung-ke-hoach-sua-vuong-mac-suot-5-nam-185261221182635409.htm",
-     "summary": "Theo cử tri, chung cư Ngô Hữu Hạnh (Cần Thơ) đã có kế hoạch cải tạo từ 5 năm trước nhưng đến nay vẫn còn vướng mắc, trong khi công trình xuống cấp nặng nề và có nguy cơ mất an toàn.",
-     "topic": "Thời sự"
-    },
-    {
-     "source": "Tuổi Trẻ",
-     "title": "Thượng viện Mỹ phê chuẩn hơn 100 đề cử của Tổng thống Trump, không có ông Hùng Cao",
-     "url": "https://tuoitre.vn/thuong-vien-my-phe-chuan-hon-100-de-cu-cua-tong-thong-trump-khong-co-ong-hung-cao-10026122116464441.htm",
-     "summary": "Ông Hùng Cao, người được Tổng thống Trump đề cử vào vị trí Bộ trưởng Hải quân, không nằm trong danh sách các nhân sự vừa được Thượng viện Mỹ phê chuẩn.",
-     "topic": "Thế giới"
-    },
-    {
-     "source": "Thanh Niên",
-     "title": "Úc đẩy nhanh sản xuất tên lửa tầm xa",
-     "url": "https://thanhnien.vn/uc-day-nhanh-san-xuat-ten-lua-tam-xa-185261221155853864.htm",
-     "summary": "Úc ngày 21.12 tuyên bố đẩy nhanh kế hoạch sản xuất tên lửa tầm xa, nhằm tăng cường năng lực quốc phòng, bổ sung kho dự trữ quân sự và đáp ứng nhu cầu của các đối tác quốc tế.",
-     "topic": "Thế giới"
-    },
-    {
-     "source": "Dân Trí",
-     "title": "Israel tăng cường bảo vệ Bộ trưởng An ninh Nội địa sau những đe dọa ám sát",
-     "url": "https://dantri.com.vn/the-gioi/israel-tang-cuong-bao-ve-bo-truong-an-ninh-noi-dia-sau-nhung-de-doa-am-sat-20261221185129264.htm",
-     "summary": "(Dân trí) - Israel nâng mức độ bảo vệ đối với Bộ trưởng An ninh Nội địa Yair Golan lên mức cao nhất sau khi xuất hiện thêm những lời đe dọa ám sát nhằm vào ông.",
-     "topic": "Thế giới"
-    },
-    {
-     "source": "VnExpress",
-     "title": "Thủ tướng kể chuyện đàm phán thương mại với Mỹ lúc nửa đêm",
-     "url": "https://vnexpress.net/thu-tuong-ke-chuyen-dam-phan-thuong-mai-voi-my-luc-nua-dem-5158607.html",
-     "summary": "Có thời điểm, đoàn Việt Nam đàm phán thương mại với Mỹ kéo dài đến nửa đêm và gọi về đề nghị Thủ tướng cho ý kiến trong một giờ để kịp phiên tiếp theo.",
-     "topic": "Kinh tế"
-    },
-    {
-     "source": "Tuổi Trẻ",
-     "title": "Thủ tướng Lê Minh Hưng: Tiếp tục xúc tiến để sớm ký kết Hiệp định thương mại đối ứng, công bằng",
-     "url": "https://tuoitre.vn/thu-tuong-le-minh-hung-tiep-tuc-xuc-tien-de-som-ky-ket-hiep-dinh-thuong-mai-doi-ung-cong-bang-100261221172244881.htm",
-     "summary": "Thủ tướng Lê Minh Hưng nhấn mạnh việc tiếp tục triển khai các công việc để sớm ký kết Hiệp định Thương mại đối ứng, công bằng và cân bằng Việt Nam - Hoa Kỳ (ART) và đàm phán thuế cho một số ngành hàng nhằm tăng sức cạnh tranh.",
-     "topic": "Kinh tế"
-    },
-    {
-     "source": "Dân Trí",
-     "title": "Thủ tướng Lê Minh Hưng kể về áp lực đàm phán thuế đối ứng với Hoa Kỳ",
-     "url": "https://dantri.com.vn/kinh-doanh/thu-tuong-le-minh-hung-ke-ve-ap-luc-dam-phan-thue-doi-ung-voi-hoa-ky-20261221180402854.htm",
-     "summary": "(Dân trí) - Thủ tướng Chính phủ chia sẻ về những khó khăn, nỗ lực trong 7 vòng đàm phán thuế đối ứng với Hoa Kỳ, từ mục tiêu kết thúc đàm phán đến những quyết định khẩn trương trong đêm.",
-     "topic": "Kinh tế"
-    },
-    {
-     "source": "Tuổi Trẻ",
-     "title": "Mỹ muốn cài 'công tắc tự khóa' vào chip AI, Nvidia và chuyên gia cảnh báo",
-     "url": "https://tuoitre.vn/my-muon-cai-cong-tac-tu-khoa-vao-chip-ai-nvidia-va-chuyen-gia-canh-bao-100261221133221477.htm",
-     "summary": "Mỹ muốn trang bị tính năng tự khóa cho chip AI, nhưng Nvidia và nhiều chuyên gia cảnh báo nguy cơ tin tặc lợi dụng để tấn công.",
-     "topic": "Công nghệ"
-    },
-    {
-     "source": "Thanh Niên",
-     "title": "Vấn đề với điện thoại Samsung và Google dù được cam kết cập nhật 7 năm",
-     "url": "https://thanhnien.vn/van-de-voi-dien-thoai-samsung-va-google-du-duoc-cam-ket-cap-nhat-7-nam-18526122100183214.htm",
-     "summary": "Samsung và Google cam kết cập nhật Android 7 năm, nhưng tuổi thọ pin cùng thiết kế khó sửa chữa có thể cản trở mục tiêu này.",
-     "topic": "Công nghệ"
-    },
-    {
-     "source": "VnExpress",
-     "title": "LĐBĐ Ấn Độ nợ hàng triệu USD vì mời Brazil đá giao hữu",
-     "url": "https://vnexpress.net/ldbd-an-do-no-hang-trieu-usd-vi-moi-brazil-da-giao-huu-5158506.html",
-     "summary": "Liên đoàn Bóng đá Ấn Độ (AIFF) lâm vào cảnh nợ nần sau ba trận giao hữu với Brazil, Uruguay và Panama, thậm chí đối mặt nguy cơ bị kiện lên FIFA.",
-     "topic": "Thể thao"
-    },
-    {
-     "source": "Tuổi Trẻ",
-     "title": "Thành tích ấn tượng của Đầu Khương Duy tại giải cờ Indonesia",
-     "url": "https://tuoitre.vn/thanh-tich-an-tuong-cua-dau-khuong-duy-tai-giai-co-indonesia-10026122109191491.htm",
-     "summary": "Tối 21-12, tài năng trẻ Đầu Khương Duy vừa khép lại hành trình tại Giải The 3rd Indonesian GM Tournament 2026 với kết quả đầy tích cực.",
-     "topic": "Thể thao"
-    },
-    {
-     "source": "Thanh Niên",
-     "title": "Thái Lan chuẩn bị vòng loại World Cup 2030, xác nhận tránh được đội tuyển Việt Nam",
-     "url": "https://thanhnien.vn/thai-lan-chuan-bi-vong-loai-world-cup-2030-xac-nhan-tranh-duoc-doi-tuyen-viet-nam-185261221122615574.htm",
-     "summary": "Ngày 21.12, Liên đoàn Bóng đá Thái Lan (FAT) công bố lịch thi đấu năm 2027 của đội tuyển nước này, trong đó có vòng loại World Cup 2030 được xác nhận không gặp đội tuyển Việt Nam.",
-     "topic": "Thể thao"
-    },
-    {
-     "source": "Dân Trí",
-     "title": "Hai võ sĩ ra đòn “lưỡng bại câu thương”, cùng ngã xuống như phim hành động",
-     "url": "https://dantri.com.vn/the-thao/hai-vo-si-ra-don-luong-bai-cau-thuong-cung-nga-xuong-nhu-phim-hanh-dong-20261221160225586.htm",
-     "summary": "(Dân trí) - Hai võ sĩ quyền anh Ash Small và Tim Healy đã ra đòn trúng đối thủ và cùng ngã xuống sàn đấu, giống như bộ phim nổi tiếng Rocky II.",
      "topic": "Thể thao"
     }
    ]
