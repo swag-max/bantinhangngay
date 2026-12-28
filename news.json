@@ -1,6 +1,133 @@
 {
  "days": [
   {
+   "date": "2026-12-29",
+   "updated": "06:39",
+   "ai": false,
+   "overview": "",
+   "items": [
+    {
+     "source": "VnExpress",
+     "title": "'Cuộc đua' giành công nhân và thợ kỹ thuật năm 2027",
+     "url": "https://vnexpress.net/cuoc-dua-gianh-cong-nhan-va-tho-ky-thuat-nam-2027-5161090.html",
+     "summary": "Nhu cầu lao động hai ngành Xây dựng và Sản xuất được dự báo tăng, nhưng doanh nghiệp không dễ tuyển mà còn khó giữ người.",
+     "topic": "Thời sự"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Bác sĩ Nguyễn Thị Ngọc Phượng, thầy Nguyễn Xuân Khang được vinh danh ‘Trọn đời cống hiến’",
+     "url": "https://tuoitre.vn/bac-si-nguyen-thi-ngoc-phuong-thay-nguyen-xuan-khang-duoc-vinh-danh-tron-doi-cong-hien-100261229000200107.htm",
+     "summary": "Phó Chủ tịch nước Võ Thị Ánh Xuân trao biểu trưng Vinh danh đặc biệt cho hai chiến dịch: Quang Trung thần tốc và 500 ngày đêm tại lễ trao giải Hành động vì cộng đồng tối 28-12 ở Hà Nội.",
+     "topic": "Thời sự"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "Xã Sơn Linh của Quảng Ngãi chuyển mình mạnh mẽ",
+     "url": "https://thanhnien.vn/xa-son-linh-cua-quang-ngai-chuyen-minh-manh-me-185261228153434281.htm",
+     "summary": "Những ngày cuối năm 2026, trên những triền núi phía tây tỉnh Quảng Ngãi, xã Sơn Linh hiện lên với diện mạo tươi sáng của một vùng quê đang chuyển mình mạnh mẽ.",
+     "topic": "Thời sự"
+    },
+    {
+     "source": "VnExpress",
+     "title": "6 sự kiện định hình thế giới năm 2026",
+     "url": "https://vnexpress.net/6-su-kien-dinh-hinh-the-gioi-nam-2026-5159420.html",
+     "summary": "Bức tranh thế giới năm 2026 được vẽ nên bởi những gam màu đan xen, sức ép quân sự và địa chính trị gia tăng, trong khi ngoại giao cường quốc có những bước đi mới.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Thứ trưởng Bộ Ngoại giao Ngô Lê Văn: 'Nói ít, làm nhiều, làm nhanh, làm đúng, làm đến cùng' trong công tác đối ngoại TP.HCM",
+     "url": "https://tuoitre.vn/thu-truong-bo-ngoai-giao-ngo-le-van-noi-it-lam-nhieu-lam-nhanh-lam-dung-lam-den-cung-trong-cong-tac-doi-ngoai-tphcm-100261228220630306.htm",
+     "summary": "Thứ trưởng Bộ Ngoại giao Ngô Lê Văn yêu cầu Sở Ngoại vụ TP.HCM tăng cường đổi mới cách làm, phải bảo đảm chất lượng, hiệu quả thực chất và đúng tiến độ trong công tác đối ngoại.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "Băng nhóm tội phạm mới đáng sợ hơn yakuza ở Nhật",
+     "url": "https://thanhnien.vn/bang-nhom-toi-pham-moi-dang-so-hon-yakuza-o-nhat-185261228221821645.htm",
+     "summary": "Trong khi các băng nhóm yakuza khét tiếng đang dần biến mất, Nhật Bản chứng kiến sự xuất hiện của các mạng lưới tội phạm kiểu mới được gọi là tokuryu.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "Dân Trí",
+     "title": "Tổng thống Putin lên tiếng vụ Nga bắn rơi tên lửa lạc vào Phần Lan",
+     "url": "https://dantri.com.vn/the-gioi/tong-thong-putin-len-tieng-vu-nga-ban-roi-ten-lua-lac-vao-phan-lan-20261229045942913.htm",
+     "summary": "(Dân trí) - Tổng thống Nga Vladimir Putin xác nhận một sự cố kỹ thuật đã khiến một tên lửa của Nga bay lệch vào không phận Phần Lan vào tuần trước.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "VnExpress",
+     "title": "Phó thủ tướng yêu cầu Vinachem phát triển hóa chất phục vụ bán dẫn, xe điện",
+     "url": "https://vnexpress.net/pho-thu-tuong-yeu-cau-vinachem-phat-trien-hoa-chat-phuc-vu-ban-dan-xe-dien-5161233.html",
+     "summary": "Phó thủ tướng Thường trực Phạm Gia Túc yêu cầu Vinachem phát triển hóa chất tinh khiết phục vụ công nghiệp bán dẫn, vật liệu mới, pin và ắc quy cho xe điện.",
+     "topic": "Kinh tế"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Giá vàng sẽ chịu tác động ra sao khi căng thẳng địa chính trị gia tăng?",
+     "url": "https://tuoitre.vn/gia-vang-se-chiu-tac-dong-ra-sao-khi-cang-thang-dia-chinh-tri-gia-tang-100261228222947539.htm",
+     "summary": "Nhiều nhà đầu tư đặt câu hỏi: Với diễn biến địa chính trị hiện nay, liệu giá vàng có giảm sâu như khi xảy ra cuộc chiến Mỹ - Iran?",
+     "topic": "Kinh tế"
+    },
+    {
+     "source": "Dân Trí",
+     "title": "Việt Nam chỉ còn 6 tỷ phú USD, người vừa rời đi là ai?",
+     "url": "https://dantri.com.vn/kinh-doanh/viet-nam-chi-con-6-ty-phu-usd-nguoi-vua-roi-di-la-ai-20261228205406852.htm",
+     "summary": "(Dân trí) - Ông Ngô Chí Dũng, Chủ tịch HĐQT VPBank, không còn xuất hiện trong danh sách tỷ phú USD theo thời gian thực của Forbes sau khi cổ phiếu VPB giảm về vùng thấp nhất khoảng 1,5 năm qua.",
+     "topic": "Kinh tế"
+    },
+    {
+     "source": "VnExpress",
+     "title": "Cuộc đua chế tạo máy tính lượng tử hữu dụng",
+     "url": "https://vnexpress.net/cuoc-dua-che-tao-may-tinh-luong-tu-huu-dung-5160295.html",
+     "summary": "Đường đua phát triển máy tính lượng tử đang trở thành màn đối đầu trực diện giữa công nghệ truyền thống nỗ lực hoàn thiện kỹ thuật sửa lỗi với những thiết kế qubit mới mẻ.",
+     "topic": "Công nghệ"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Việt Nam có sàn giao dịch tài sản mã hóa đầu tiên được cấp phép",
+     "url": "https://tuoitre.vn/viet-nam-co-san-giao-dich-tai-san-ma-hoa-dau-tien-duoc-cap-phep-100261228165932994.htm",
+     "summary": "Công ty Cổ phần Sàn Giao dịch Tài sản Mã hóa Sacom (SCEX) vừa được cấp giấy phép cung cấp dịch vụ tổ chức thị trường giao dịch tài sản mã hóa, trở thành sàn giao dịch tài sản mã hóa đầu tiên được cấp phép tại Việt Nam.",
+     "topic": "Công nghệ"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "Lý do siêu thị vẫn sử dụng mã vạch thay vì mã QR",
+     "url": "https://thanhnien.vn/ly-do-sieu-thi-van-su-dung-ma-vach-thay-vi-ma-qr-185261228153317046.htm",
+     "summary": "Không chỉ vì thói quen, mã vạch vẫn được doanh nghiệp sử dụng nhờ hệ thống máy quét và quy trình vận hành đã đầu tư.",
+     "topic": "Công nghệ"
+    },
+    {
+     "source": "VnExpress",
+     "title": "Ronaldo nhận giải Cầu thủ vĩ đại nhất",
+     "url": "https://vnexpress.net/ronaldo-nhan-giai-cau-thu-vi-dai-nhat-5161248.html",
+     "summary": "Cristiano Ronaldo trở thành cầu thủ đầu tiên nhận giải The Greatest tại Globe Soccer Awards, với phần thưởng đính 992 viên pha lê tượng trưng cho số bàn thắng trong sự nghiệp.",
+     "topic": "Thể thao"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Thể thao Việt Nam năm 2026: Bóng đá là điểm sáng hiếm hoi, nhiều môn chưa đạt đẳng cấp châu lục",
+     "url": "https://tuoitre.vn/the-thao-viet-nam-nam-2026-bong-da-la-diem-sang-hiem-hoi-nhieu-mon-chua-dat-dang-cap-chau-luc-100261227205959464.htm",
+     "summary": "Với hơn 1.000 huy chương vàng quốc tế, thể thao Việt Nam khép lại năm 2026 bằng những con số ấn tượng. Nhưng ngoài bóng đá và một số dấu ấn cá nhân, thể thao nước nhà vẫn chưa có nhiều bước tiến đáng kể ở các đấu trường đỉnh cao.",
+     "topic": "Thể thao"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "Không thể buông lỏng quản lý đặt cược đua ngựa, đua chó tại Việt Nam",
+     "url": "https://thanhnien.vn/khong-the-buong-long-quan-ly-dat-cuoc-dua-ngua-dua-cho-tai-viet-nam-185261228213631009.htm",
+     "summary": "TS kinh tế Lê Bá Chí Nhân đánh giá kinh doanh đặt cược đua ngựa, đua chó được mở rộng ra cuộc đua quốc tế là cơ hội phát triển thị trường tại VN, tạo nguồn thu ngân sách, song phải quản lý đủ chặt, không đánh đổi lợi ích kinh tế bằng rủi ro",
+     "topic": "Thể thao"
+    },
+    {
+     "source": "Dân Trí",
+     "title": "Ronaldo, Mbappe thắng lớn tại Globe Soccer Awards 2026",
+     "url": "https://dantri.com.vn/the-thao/ronaldo-mbappe-thang-lon-tai-globe-soccer-awards-2026-20261229040835078.htm",
+     "summary": "(Dân trí) - Cristiano Ronaldo được vinh danh là Cầu thủ vĩ đại nhất mọi thời đại, trong khi Kylian Mbappe giành hai giải thưởng cá nhân. PSG cũng trở thành đội bóng thắng lớn nhất với 5 danh hiệu.",
+     "topic": "Thể thao"
+    }
+   ]
+  },
+  {
    "date": "2026-12-28",
    "updated": "20:55",
    "ai": false,
@@ -758,133 +885,6 @@
      "title": "Cựu Chủ tịch LĐBĐ Tây Ban Nha thua kiện sau nụ hôn gây chấn động World Cup",
      "url": "https://dantri.com.vn/the-thao/cuu-chu-tich-ldbd-tay-ban-nha-thua-kien-sau-nu-hon-gay-chan-dong-world-cup-20261223143559557.htm",
      "summary": "(Dân trí) - Tòa án Tối cao Tây Ban Nha giữ nguyên phán quyết đối với cựu Chủ tịch Liên đoàn bóng đá (LĐBĐ) Tây Ban Nha Luis Rubiales vì hành vi hôn Jenni Hermoso tại lễ trao chức vô địch World Cup nữ 2023.",
-     "topic": "Thể thao"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "updated": "12:35",
-   "ai": false,
-   "overview": "",
-   "items": [
-    {
-     "source": "VnExpress",
-     "title": "Người nhà bệnh nhân ngủ ngoài trời trong đêm rét buốt",
-     "url": "https://vnexpress.net/nguoi-nha-benh-nhan-ngu-ngoai-troi-trong-dem-ret-buot-5158673.html",
-     "summary": "Nhiệt độ Hà Nội về đêm xuống khoảng 11 độ C, nhiều người nhà bệnh nhân tại Bệnh viện Bạch Mai tìm những góc khuất gió, nằm co ro ngoài trời, tranh thủ chợp mắt sau những giờ chăm sóc người thân.",
-     "topic": "Thời sự"
-    },
-    {
-     "source": "Tuổi Trẻ",
-     "title": "Tìm kiếm nam thanh niên mất tích khi đi leo núi Tà Chì Nhù",
-     "url": "https://tuoitre.vn/tim-kiem-nam-thanh-nien-mat-tich-khi-di-leo-nui-ta-chi-nhu-100261222101911595.htm",
-     "summary": "Các xã Hạnh Phúc (Lào Cai), Ngọc Chiến (Sơn La) huy động lực lượng tìm kiếm nam thanh niên nghi mất tích khi leo núi Tà Chì Nhù.",
-     "topic": "Thời sự"
-    },
-    {
-     "source": "Thanh Niên",
-     "title": "Bí thư Thành ủy TP.HCM Trần Lưu Quang tặng quà và '3 điều ước' cho công nhân nghèo",
-     "url": "https://thanhnien.vn/bi-thu-thanh-uy-tphcm-tran-luu-quang-tang-qua-va-3-dieu-uoc-cho-cong-nhan-ngheo-185261222114247302.htm",
-     "summary": "Sáng 22.12, Bí thư Thành ủy TP.HCM Trần Lưu Quang cùng đoàn công tác của Thành ủy, UBND TP.HCM đã đến Công ty TNHH Nitto Denko VN (phường Bình Hòa, TP.HCM) thăm hỏi tặng quà công nhân có hoàn cảnh khó khăn, mắc bệnh hiểm nghèo.",
-     "topic": "Thời sự"
-    },
-    {
-     "source": "VnExpress",
-     "title": "Mất việc lúc sắp nghỉ hưu",
-     "url": "https://vnexpress.net/mat-viec-luc-sap-nghi-huu-5158392.html",
-     "summary": "Ở độ tuổi cận kề nghỉ hưu, nhiều lao động Mỹ bất ngờ bị sa thải, chật vật tìm công việc mới và đối mặt nguy cơ cạn tiền dưỡng già.",
-     "topic": "Thế giới"
-    },
-    {
-     "source": "Tuổi Trẻ",
-     "title": "OpenAI hé lộ chương trình chọn lọc doanh nghiệp để trao AI mạnh nhất",
-     "url": "https://tuoitre.vn/openai-he-lo-chuong-trinh-chon-loc-doanh-nghiep-de-trao-ai-manh-nhat-100261222085741078.htm",
-     "summary": "OpenAI vừa triển khai chương trình Voyager, chỉ cho phép một số doanh nghiệp tiếp cận những mô hình AI tiên tiến nhất chưa được cung cấp cho công chúng.",
-     "topic": "Thế giới"
-    },
-    {
-     "source": "Thanh Niên",
-     "title": "Tranh cãi quyết định bán trụ sở Hội Chữ thập đỏ Mỹ cho quỹ của ông Trump",
-     "url": "https://thanhnien.vn/tranh-cai-quyet-dinh-ban-tru-so-hoi-chu-thap-do-my-cho-quy-cua-ong-trump-185261222121019515.htm",
-     "summary": "Chính quyền Tổng thống Mỹ Donald Trump được cho là đã đạt thỏa thuận bán khu phức hợp gần Nhà Trắng, nơi đặt trụ sở Hội Chữ thập đỏ Mỹ, cho quỹ thư viện tổng thống của nhà lãnh đạo đảng Cộng hòa với giá 25 triệu USD.",
-     "topic": "Thế giới"
-    },
-    {
-     "source": "Dân Trí",
-     "title": "Nga phản bác cáo buộc về thảm kịch nổ nhà máy quốc phòng Serbia",
-     "url": "https://dantri.com.vn/the-gioi/nga-phan-bac-cao-buoc-ve-tham-kich-no-nha-may-quoc-phong-serbia-20261222114504179.htm",
-     "summary": "(Dân trí) - Quan chức Nga phản bác cáo buộc cho rằng Moscow có liên quan đến vụ nổ tại nhà máy quốc phòng Serbiahoom 12/12.",
-     "topic": "Thế giới"
-    },
-    {
-     "source": "VnExpress",
-     "title": "Đuông dừa bị cấm nuôi vẫn rao bán công khai",
-     "url": "https://vnexpress.net/duong-dua-bi-cam-nuoi-van-rao-ban-cong-khai-5158758.html",
-     "summary": "Đuông dừa bị cấm nuôi nhưng vẫn được rao bán trên mạng, thậm chí có nơi mời gọi đầu tư sinh lời, đe dọa vùng nguyên liệu dừa phục vụ xuất khẩu.",
-     "topic": "Kinh tế"
-    },
-    {
-     "source": "Tuổi Trẻ",
-     "title": "Chàng trai có cây dó bầu cho trầm giá hàng tỉ đồng ở Đà Nẵng, thật không?",
-     "url": "https://tuoitre.vn/chang-trai-co-cay-do-bau-cho-tram-gia-hang-ti-dong-o-da-nang-that-khong-100261222081147044.htm",
-     "summary": "Chủ nhân cây dó bầu được cho là đã hình thành trầm tự nhiên ở Đà Nẵng cho biết có người trả giá 2,8 tỉ đồng nhưng anh không bán, mà để cúng dường cho chùa.",
-     "topic": "Kinh tế"
-    },
-    {
-     "source": "Dân Trí",
-     "title": "Cuối năm, gửi tiết kiệm ở ngân hàng nào để có lãi cao nhất?",
-     "url": "https://dantri.com.vn/kinh-doanh/cuoi-nam-gui-tiet-kiem-o-ngan-hang-nao-de-co-lai-cao-nhat-20261222111846459.htm",
-     "summary": "(Dân trí) - Thị trường tiền gửi tiết kiệm cuối tháng 12 ghi nhận hai diễn biến trái chiều. Trong khi một số ngân hàng hạ lãi suất niêm yết, các mức ưu đãi cộng thêm vẫn được duy trì theo chính sách riêng.",
-     "topic": "Kinh tế"
-    },
-    {
-     "source": "VnExpress",
-     "title": "Vụ AI tự tổ chức đám cưới 'đáng lo ngại hơn vẻ bề ngoài'",
-     "url": "https://vnexpress.net/vu-ai-tu-to-chuc-dam-cuoi-dang-lo-ngai-hon-ve-be-ngoai-5158766.html",
-     "summary": "Việc các tác nhân của OpenAI tự ý \"kết hôn, sinh con\", làm thơ để giết thời gian khi đợi kết quả... khiến nhiều chuyên gia lo ngại, kêu gọi ra quy định quản lý nghiêm ngặt.",
-     "topic": "Công nghệ"
-    },
-    {
-     "source": "Tuổi Trẻ",
-     "title": "Mỹ muốn cài 'công tắc tự khóa' vào chip AI, Nvidia và chuyên gia cảnh báo",
-     "url": "https://tuoitre.vn/my-muon-cai-cong-tac-tu-khoa-vao-chip-ai-nvidia-va-chuyen-gia-canh-bao-100261221133221477.htm",
-     "summary": "Mỹ muốn trang bị tính năng tự khóa cho chip AI, nhưng Nvidia và nhiều chuyên gia cảnh báo nguy cơ tin tặc lợi dụng để tấn công.",
-     "topic": "Công nghệ"
-    },
-    {
-     "source": "Thanh Niên",
-     "title": "Những thiết bị nhà thông minh cũ cân nhắc trước khi mua",
-     "url": "https://thanhnien.vn/nhung-thiet-bi-nha-thong-minh-cu-can-nhac-truoc-khi-mua-185261221233920903.htm",
-     "summary": "Những thiết bị nhà thông minh như khóa cửa hay camera an ninh đã qua sử dụng có thể tiềm ẩn các vấn đề khó phát hiện khi kiểm tra.",
-     "topic": "Công nghệ"
-    },
-    {
-     "source": "VnExpress",
-     "title": "Ronaldo đã ghi gần 1.000 bàn thắng như thế nào",
-     "url": "https://vnexpress.net/ronaldo-da-ghi-gan-1-000-ban-thang-nhu-the-nao-5158665.html",
-     "summary": "Với 991 bàn thắng chính thức, Cristiano Ronaldo chỉ còn cách cột mốc 1.000 bàn đúng 9 pha lập công, mục tiêu anh có thể đạt trước sinh nhật 42 tuổi và cũng là động lực lớn nhất để tiếp tục thi đấu cho Al-Nassr.",
-     "topic": "Thể thao"
-    },
-    {
-     "source": "Tuổi Trẻ",
-     "title": "Hà Nội rét 12 độ: 5h sáng các ‘kình ngư’ vẫn rẽ nước sông Hồng để... bơi",
-     "url": "https://tuoitre.vn/ha-noi-ret-12-do-5h-sang-cac-kinh-ngu-van-re-nuoc-song-hong-de-boi-100261222104301365.htm",
-     "summary": "Hà Nội và các tỉnh phía Bắc đang chìm trong tiết trời giá lạnh. Vậy nhưng hàng trăm VĐV bơi phong trào vẫn giữ thói quen xuống sông Hồng bơi lúc 4-5h sáng, khi nhiệt độ chỉ 12-13 độ C.",
-     "topic": "Thể thao"
-    },
-    {
-     "source": "Thanh Niên",
-     "title": "Dân mạng rầm rộ chế ảnh hài hước và 'đau xót' khi M.U chạm đáy Ngoại hạng Anh",
-     "url": "https://thanhnien.vn/dan-mang-ram-ro-che-anh-hai-huoc-va-dau-xot-khi-mu-cham-day-ngoai-hang-anh-185261222103804034.htm",
-     "summary": "Rơi xuống vị trí thứ 20 ở Ngoại hạng Anh, M.U bỗng có logo kiểu hãng phim mang tên '20th Manchester United'. Có người còn lật ngược cả bảng xếp hạng để đưa nửa đỏ thành Manchester lên đầu.",
-     "topic": "Thể thao"
-    },
-    {
-     "source": "Dân Trí",
-     "title": "Campuchia vượt qua bóng đá Việt Nam, Thái Lan trên bảng xếp hạng châu Á",
-     "url": "https://dantri.com.vn/the-thao/campuchia-vuot-qua-bong-da-viet-nam-thai-lan-tren-bang-xep-hang-chau-a-20261222111729430.htm",
-     "summary": "(Dân trí) - Theo cập nhật mới nhất của trang Footy Rankings, bóng đá Campuchia đứng thứ 9 châu Á trên bảng xếp hạng cấp CLB, xếp trên hai nền bóng đá mạnh là Việt Nam và Thái Lan.",
      "topic": "Thể thao"
     }
    ]
