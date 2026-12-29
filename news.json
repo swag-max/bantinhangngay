@@ -1,6 +1,133 @@
 {
  "days": [
   {
+   "date": "2026-12-30",
+   "updated": "00:43",
+   "ai": false,
+   "overview": "",
+   "items": [
+    {
+     "source": "VnExpress",
+     "title": "Tàu hơi nước 66 tuổi trước ngày đón khách trở lại",
+     "url": "https://vnexpress.net/tau-hoi-nuoc-66-tuoi-truoc-ngay-don-khach-tro-lai-5161396.html",
+     "summary": "Sau thời gian chạy thử trên tuyến đường sắt 120 năm tuổi qua đèo Hải Vân, đoàn tàu hơi nước Revolution Express dự kiến đón khách trở lại vào đầu năm 2027.",
+     "topic": "Thời sự"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Phó Chủ tịch Hội Nhà báo Việt Nam Trần Trọng Dũng tiếp tục dẫn dắt Hội Hữu nghị Việt Nam - Hà Lan TP.HCM",
+     "url": "https://tuoitre.vn/pho-chu-tich-hoi-nha-bao-viet-nam-tran-trong-dung-tiep-tuc-dan-dat-hoi-huu-nghi-viet-nam-ha-lan-tphcm-100261229210337273.htm",
+     "summary": "Đại hội đại biểu Hội Hữu nghị Việt Nam - Hà Lan TP.HCM lần thứ I (nhiệm kỳ 2026-2031) đã bầu ông Trần Trọng Dũng tiếp tục giữ chức Chủ tịch Hội, đồng thời đề ra nhiều định hướng mở rộng giao lưu, hợp tác giữa Nhân dân hai nước.",
+     "topic": "Thời sự"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "Công đoàn TP.HCM thắp nến, dâng hoa tri ân liệt sĩ tại công viên Lê Thị Riêng",
+     "url": "https://thanhnien.vn/cong-doan-tphcm-thap-nen-dang-hoa-tri-an-liet-si-tai-cong-vien-le-thi-rieng-185261229203309674.htm",
+     "summary": "Trong lễ thắp nến tri ân tối 29.12, cán bộ, đoàn viên Công đoàn TP.HCM dâng từng nhành hoa cúc trắng tại công viên Lê Thị Riêng, nơi đã quy tập 1.333 hài cốt liệt sĩ.",
+     "topic": "Thời sự"
+    },
+    {
+     "source": "VnExpress",
+     "title": "Tổng thống Nga điện đàm với Chủ tịch Cuba",
+     "url": "https://vnexpress.net/tong-thong-nga-dien-dam-voi-chu-tich-cuba-5161605.html",
+     "summary": "Nga thông báo Tổng thống Putin đã điện đàm với Chủ tịch Cuba Miguel Diaz-Canel, bày tỏ sự đoàn kết với nước này sau cuộc tập kích của Mỹ.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Thêm một đồng minh châu Âu đắn đo chuyện viện trợ quân sự cho Ukraine",
+     "url": "https://tuoitre.vn/them-mot-dong-minh-chau-au-dan-do-chuyen-vien-tro-quan-su-cho-ukraine-100261229221223447.htm",
+     "summary": "Ý sẽ tiếp tục viện trợ Ukraine trong năm 2027, song sẽ tạm hoãn việc cung cấp vũ khí.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "Rộn ràng lễ hội 'gấu nhảy múa' đón năm mới tại Romania",
+     "url": "https://thanhnien.vn/ron-rang-le-hoi-gau-nhay-mua-don-nam-moi-tai-romania-185261229211634802.htm",
+     "summary": "Những ngày cuối tháng 12, nhiều người dân tại Romania khoác da gấu xuống phố nhảy múa trong tiếng trống rộn rã, tái hiện nghi lễ cổ xưa cầu chúc may mắn trước thềm năm mới.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "Dân Trí",
+     "title": "Trung Quốc phát hiện mỏ vàng trữ lượng 27,4 tấn",
+     "url": "https://dantri.com.vn/the-gioi/trung-quoc-phat-hien-mo-vang-tru-luong-274-tan-20261229221607357.htm",
+     "summary": "(Dân trí) - Trung Quốc xác nhận phát hiện lượng vàng quy mô đáng kể tại khu tự trị Tân Cương, trong nỗ lực đẩy mạnh thăm dò khoáng sản của quốc gia này.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "VnExpress",
+     "title": "Bà Mai Kiều Liên rời ghế CEO Vinamilk",
+     "url": "https://vnexpress.net/ba-mai-kieu-lien-roi-ghe-ceo-vinamilk-5161603.html",
+     "summary": "Từ một kỹ sư sản xuất tại nhà máy sữa Trường Thọ, bà Mai Kiều Liên trở thành người điều hành Vinamilk suốt hơn 34 năm, trước khi xin từ nhiệm từ tháng 1/2027.",
+     "topic": "Kinh tế"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Bà Mai Kiều Liên nộp đơn từ nhiệm chức Tổng giám đốc, Thành viên HĐQT Vinamilk",
+     "url": "https://tuoitre.vn/ba-mai-kieu-lien-nop-don-tu-nhiem-chuc-tong-giam-doc-thanh-vien-hdqt-vinamilk-100261229220845382.htm",
+     "summary": "Bà Mai Kiều Liên vừa có đơn từ nhiệm tư cách thành viên HĐQT và chức danh Tổng giám đốc Vinamilk.",
+     "topic": "Kinh tế"
+    },
+    {
+     "source": "Dân Trí",
+     "title": "Bà Mai Kiều Liên sẽ từ nhiệm chức Tổng giám đốc, thành viên HĐQT Vinamilk",
+     "url": "https://dantri.com.vn/kinh-doanh/ba-mai-kieu-lien-se-tu-nhiem-chuc-tong-giam-doc-thanh-vien-hdqt-vinamilk-20261229223407823.htm",
+     "summary": "(Dân trí) - Vinamilk (VNM) vừa công bố tài liệu họp cổ đông bất thường tháng 1/2027, trong đó có đơn từ nhiệm của bà Mai Kiều Liên khỏi chức Tổng giám đốc, thành viên HĐQT công ty.",
+     "topic": "Kinh tế"
+    },
+    {
+     "source": "VnExpress",
+     "title": "Hai sinh viên hack thành công ăng-ten Starlink",
+     "url": "https://vnexpress.net/hai-sinh-vien-hack-thanh-cong-ang-ten-starlink-5161534.html",
+     "summary": "Hai sinh viên Áo phát hiện lỗ hổng bảo mật trong ăng-ten tín hiệu vệ tinh Starlink của SpaceX, giành quyền kiểm soát mà không cần tiếp cận trực tiếp.",
+     "topic": "Công nghệ"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Nhiều ngân hàng Bỉ đóng website, app vì lo tấn công mạng",
+     "url": "https://tuoitre.vn/nhieu-ngan-hang-bi-dong-website-app-vi-lo-tan-cong-mang-100261229102037821.htm",
+     "summary": "Nhiều ngân hàng Bỉ tạm dừng website, ứng dụng và thanh toán tức thời sau hàng loạt sự cố an ninh mạng nhằm vào doanh nghiệp, cơ quan công quyền.",
+     "topic": "Công nghệ"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "3 điều cần kiểm tra trước khi mua điện thoại Samsung mới",
+     "url": "https://thanhnien.vn/3-dieu-can-kiem-tra-truoc-khi-mua-dien-thoai-samsung-moi-185261227102215288.htm",
+     "summary": "Trước khi mua điện thoại Samsung mới, người dùng cần cân nhắc RAM, bộ nhớ trong và camera để tránh lựa chọn không phù hợp.",
+     "topic": "Công nghệ"
+    },
+    {
+     "source": "VnExpress",
+     "title": "Ronaldo kêu gọi chấm dứt chiến tranh",
+     "url": "https://vnexpress.net/ronaldo-keu-goi-cham-dut-chien-tranh-5161594.html",
+     "summary": "Nhận giải thưởng tôn vinh sự nghiệp The Greatest ở Globe Soccer Awards tối 28/12, Cristiano Ronaldo dành những lời cuối trên sân khấu để kêu gọi hòa bình.",
+     "topic": "Thể thao"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "HLV Kim Sang Sik dự kiến ký hợp đồng 3 năm với VFF trong tháng 1-2027",
+     "url": "https://tuoitre.vn/hlv-kim-sang-sik-du-kien-ky-hop-dong-3-nam-voi-vff-trong-thang-1-2027-100261229195601721.htm",
+     "summary": "Liên đoàn Bóng đá Việt Nam dự kiến sẽ ký hợp đồng mới với HLV Kim Sang Sik ngay trước khi Đại hội VFF khóa X (nhiệm kỳ 2027-2031) diễn ra vào ngày 26-1-2027.",
+     "topic": "Thể thao"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "Đội tuyển Việt Nam cần 'quân xanh' đẳng cấp cho giấc mơ châu Á",
+     "url": "https://thanhnien.vn/doi-tuyen-viet-nam-can-quan-xanh-dang-cap-cho-giac-mo-chau-a-185261229201648266.htm",
+     "summary": "Thành bại của đội tuyển VN trong năm 2027 phụ thuộc vào kế hoạch chuẩn bị, nơi thầy trò HLV Kim Sang-sik cần đá giao hữu với đối thủ đẳng cấp để nâng cao trình độ.",
+     "topic": "Thể thao"
+    },
+    {
+     "source": "Dân Trí",
+     "title": "Chủ tịch UEFA ấn tượng với hai sân vận động tầm cỡ thế giới ở Việt Nam",
+     "url": "https://dantri.com.vn/the-thao/chu-tich-uefa-an-tuong-voi-hai-san-van-dong-tam-co-the-gioi-o-viet-nam-20261229210803584.htm",
+     "summary": "(Dân trí) - Chủ tịch Liên đoàn bóng đá châu Âu (UEFA) Aleksander Ceferin bày tỏ sự ấn tượng trước hai dự án sân vận động quy mô lớn tại Việt Nam.",
+     "topic": "Thể thao"
+    }
+   ]
+  },
+  {
    "date": "2026-12-29",
    "updated": "12:56",
    "ai": false,
@@ -758,133 +885,6 @@
      "title": "Cầu thủ U16 ghi bàn từ khoảng cách 40m hiếm thấy ở sân chơi trẻ Việt Nam",
      "url": "https://dantri.com.vn/the-thao/cau-thu-u16-ghi-ban-tu-khoang-cach-40m-hiem-thay-o-san-choi-tre-viet-nam-20261224134206975.htm",
      "summary": "(Dân trí) - Một bàn thắng được ghi từ khoảng cách lên đến 40m xuất hiện ở giải lứa tuổi U16 quốc gia gây chú ý. Đây là pha ghi bàn hiếm thấy ở các giải đấu trẻ Việt Nam.",
-     "topic": "Thể thao"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "updated": "18:59",
-   "ai": false,
-   "overview": "",
-   "items": [
-    {
-     "source": "VnExpress",
-     "title": "Cao tốc Cao Bồ - Mai Sơn cho chạy tối đa 100 km/h",
-     "url": "https://vnexpress.net/cao-toc-cao-bo-mai-son-cho-chay-toi-da-100-km-h-5159378.html",
-     "summary": "Từ 23/12, xe lưu thông trên cao tốc Cao Bồ - Mai Sơn sau mở rộng được chạy tối đa 100 km/h, tối thiểu 60-80 km/h tùy làn, trừ một số đoạn đặc thù.",
-     "topic": "Thời sự"
-    },
-    {
-     "source": "Tuổi Trẻ",
-     "title": "Hạ tầng chiến lược TP.HCM chào 2027 - Bài 2: Đường nối xa lộ Hà Nội - vành đai 3 TP.HCM rút ngắn 9km, tiết kiệm 310 tỉ đồng/năm",
-     "url": "https://tuoitre.vn/tphcm-khoi-cong-loat-ha-tang-chien-luoc-chao-2027-bai-2-duong-noi-xa-lo-ha-noi-vanh-dai-3-tphcm-rut-ngan-9km-tiet-kiem-310-ti-dong-nam-100261218193307571.htm",
-     "summary": "Tiếp tục tuyến bài \"Hạ tầng chiến lược TP.HCM chào 2027', Tuổi Trẻ sẽ phân tích những lợi ích trực tiếp khi có nhánh nối đường xa lộ Hà Nội đến nút giao Gò Công trên vành đai 3 TP.HCM.",
-     "topic": "Thời sự"
-    },
-    {
-     "source": "Thanh Niên",
-     "title": "Tròn 6 tháng, quy tập 1.313 hài cốt liệt sĩ tại công viên Lê Thị Riêng",
-     "url": "https://thanhnien.vn/tron-6-thang-quy-tap-1313-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-185261223175246779.htm",
-     "summary": "Tròn 6 tháng kể từ ngày bắt đầu đào tìm, lực lượng chức năng đã quy tập 1.313 hài cốt liệt sĩ tại công viên Lê Thị Riêng, trong đó 390 trường hợp có di vật.",
-     "topic": "Thời sự"
-    },
-    {
-     "source": "VnExpress",
-     "title": "Mỹ 'hạ sát sĩ quan tình báo Iran' ở Iraq, Tehran dọa trả thù",
-     "url": "https://vnexpress.net/my-ha-sat-si-quan-tinh-bao-iran-o-iraq-tehran-doa-tra-thu-5159397.html",
-     "summary": "Mỹ bị nghi tập kích ôtô tại Iraq, khiến chỉ huy dân quân địa phương và 3 người Iran thiệt mạng, động thái khiến Tehran tuyên bố sẽ đáp trả.",
-     "topic": "Thế giới"
-    },
-    {
-     "source": "Tuổi Trẻ",
-     "title": "Ngành thép Ukraine tê liệt, quê nhà Tổng thống Zelensky có nguy cơ mất 50.000 việc làm",
-     "url": "https://tuoitre.vn/nganh-thep-ukraine-te-liet-que-nha-tong-thong-zelensky-co-nguy-co-mat-50000-viec-lam-100261223145438268.htm",
-     "summary": "Thành phố Kryvyi Rih, quê hương của Tổng thống Zelensky, đứng trước nguy cơ đình trệ kinh tế trước sức ép chiến sự.",
-     "topic": "Thế giới"
-    },
-    {
-     "source": "Thanh Niên",
-     "title": "Một quan chức Bavet bị bắt vì nghi cho nhóm lừa đảo trực tuyến thuê biệt thự",
-     "url": "https://thanhnien.vn/mot-quan-chuc-bavet-bi-bat-vi-nghi-cho-nhom-lua-dao-truc-tuyen-thue-biet-thu-185261223154608875.htm",
-     "summary": "Cơ quan chức năng Campuchia bắt giữ một quan chức thành phố Bavet và chồng, liên quan nghi vấn cho tội phạm lừa đảo trực tuyến thuê một căn biệt thự.",
-     "topic": "Thế giới"
-    },
-    {
-     "source": "Dân Trí",
-     "title": "Ukraine xây dựng \"hạm đội muỗi” bằng xuồng không người lái",
-     "url": "https://dantri.com.vn/the-gioi/ukraine-xay-dung-ham-doi-muoi-bang-xuong-khong-nguoi-lai-20261223150847761.htm",
-     "summary": "(Dân trí) - Ukraine đang phát triển các biên đội xuồng không người lái được trang bị radar - hay còn gọi là \"hạm đội muỗi\" - nhằm tăng cường lưới phòng không và bảo vệ vận tải thương mại trên biển Đen.",
-     "topic": "Thế giới"
-    },
-    {
-     "source": "VnExpress",
-     "title": "Đề nghị đóng nhanh mã số thuế cho người không còn nợ",
-     "url": "https://vnexpress.net/de-nghi-dong-nhanh-ma-so-thue-cho-nguoi-khong-con-no-5159406.html",
-     "summary": "Hội Tư vấn thuế đề xuất miễn phạt, lệ phí môn bài và đóng nhanh mã số thuế cho hộ kinh doanh, doanh nghiệp không còn nợ thuế, doanh thu.",
-     "topic": "Kinh tế"
-    },
-    {
-     "source": "Tuổi Trẻ",
-     "title": "Vietjet mở bán vé từ 635.000 đồng/chiều mừng 15 năm hoạt động",
-     "url": "https://tuoitre.vn/vietjet-mo-ban-ve-tu-635000-dong-chieu-mung-15-nam-hoat-dong-100261223182102872.htm",
-     "summary": "Nhân kỷ niệm 15 năm chuyến bay đầu tiên, Vietjet triển khai chương trình ưu đãi trong ba ngày, với vé Eco từ 0 đồng, tương đương 635.000 đồng/chiều đã gồm thuế, phí và giảm 15% giá vé Deluxe.",
-     "topic": "Kinh tế"
-    },
-    {
-     "source": "Dân Trí",
-     "title": "Gia Lai trước bài toán biến tiềm năng thành động lực tăng trưởng",
-     "url": "https://dantri.com.vn/kinh-doanh/gia-lai-truoc-bai-toan-bien-tiem-nang-thanh-dong-luc-tang-truong-20261223155227079.htm",
-     "summary": "(Dân trí) - Việc đăng cai các sự kiện quốc tế, công bố hàng trăm dự án đầu tư và triển khai những chính sách đột phá đang mở ra kỳ vọng về một giai đoạn phát triển mới cho Gia Lai.",
-     "topic": "Kinh tế"
-    },
-    {
-     "source": "VnExpress",
-     "title": "Hành trình gần một thập kỷ SpaceX chinh phục cú bắt kép Starship",
-     "url": "https://vnexpress.net/hanh-trinh-gan-mot-thap-ky-spacex-chinh-phuc-cu-bat-kep-starship-5159295.html",
-     "summary": "Quá trình phát triển siêu tên lửa Starship trải qua nhiều thăng trầm với loạt thất bại và những cải tiến đột phá trước khi giấc mơ thu hồi trọn vẹn hai tầng thành hiện thực.",
-     "topic": "Công nghệ"
-    },
-    {
-     "source": "Tuổi Trẻ",
-     "title": "AI giả làm 'con mồi', tiếp cận hàng trăm kẻ lừa đảo",
-     "url": "https://tuoitre.vn/ai-gia-lam-con-moi-tiep-can-hang-tram-ke-lua-dao-100261223074454946.htm",
-     "summary": "Ba tác nhân AI được tạo hồ sơ như người thật, chủ động trò chuyện với hơn 100 đối tượng tình nghi lừa đảo, qua đó phát hiện các ví tiền mã hóa và hàng trăm tài khoản đáng ngờ trên mạng xã hội.",
-     "topic": "Công nghệ"
-    },
-    {
-     "source": "Thanh Niên",
-     "title": "Tân lãnh đạo Samsung công bố chiến lược phát triển thiết bị Galaxy",
-     "url": "https://thanhnien.vn/tan-lanh-dao-samsung-cong-bo-chien-luoc-phat-trien-thiet-bi-galaxy-185261222183135803.htm",
-     "summary": "Tân lãnh đạo Samsung muốn tập trung vào người dùng Galaxy hiện tại, đồng thời tìm cách khiến việc nâng cấp điện thoại hấp dẫn hơn.",
-     "topic": "Công nghệ"
-    },
-    {
-     "source": "VnExpress",
-     "title": "Lazio và chiếc vương miện vô hình",
-     "url": "https://vnexpress.net/lazio-va-chiec-vuong-mien-vo-hinh-5159322.html",
-     "summary": "Hạ Inter 2-1 ngay tại San Siro để đoạt Siêu Cup Italy, Lazio của Gennaro Gattuso giành danh hiệu đầu tiên sau đúng 7 năm, và có thêm lý do để tin vào một điều mà chưa ai trong đội dám gọi tên.",
-     "topic": "Thể thao"
-    },
-    {
-     "source": "Tuổi Trẻ",
-     "title": "Thomas Muller nối gót Messi sở hữu bộ 3 chức vô địch ít người có",
-     "url": "https://tuoitre.vn/thomas-muller-noi-got-messi-so-huu-bo-3-chuc-vo-dich-it-nguoi-co-100261220091416258.htm",
-     "summary": "Một năm sau khi thua Inter Miami của Lionel Messi ở chung kết MLS Cup, Thomas Muller trở thành cầu thủ thứ ba trong lịch sử vô địch cả World Cup, Champions League và MLS Cup.",
-     "topic": "Thể thao"
-    },
-    {
-     "source": "Thanh Niên",
-     "title": "Lịch thi đấu vòng loại phía bắc TNSV THACO CUP 2027 mới nhất",
-     "url": "https://thanhnien.vn/lich-thi-dau-vong-loai-phia-bac-tnsv-thaco-cup-2027-moi-nhat-185261223171804568.htm",
-     "summary": "Vòng loại phía bắc giải bóng đá Thanh Niên sinh viên Việt Nam lần V - 2027 cúp THACO (TNSV THACO CUP 2027) diễn ra từ ngày 14.1 đến 22.1.2027 tại sân vận động Hoàng Liệt (Hà Nội).",
-     "topic": "Thể thao"
-    },
-    {
-     "source": "Dân Trí",
-     "title": "Cựu Chủ tịch LĐBĐ Tây Ban Nha thua kiện sau nụ hôn gây chấn động World Cup",
-     "url": "https://dantri.com.vn/the-thao/cuu-chu-tich-ldbd-tay-ban-nha-thua-kien-sau-nu-hon-gay-chan-dong-world-cup-20261223143559557.htm",
-     "summary": "(Dân trí) - Tòa án Tối cao Tây Ban Nha giữ nguyên phán quyết đối với cựu Chủ tịch Liên đoàn bóng đá (LĐBĐ) Tây Ban Nha Luis Rubiales vì hành vi hôn Jenni Hermoso tại lễ trao chức vô địch World Cup nữ 2023.",
      "topic": "Thể thao"
     }
    ]
