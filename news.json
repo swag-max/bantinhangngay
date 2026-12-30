@@ -1,6 +1,133 @@
 {
  "days": [
   {
+   "date": "2026-12-31",
+   "updated": "03:33",
+   "ai": false,
+   "overview": "",
+   "items": [
+    {
+     "source": "VnExpress",
+     "title": "Ông Lê Hải Bình kiêm Hiệu trưởng Đại học Hành chính và Chính sách công",
+     "url": "https://vnexpress.net/ong-le-hai-binh-kiem-hieu-truong-dai-hoc-hanh-chinh-va-chinh-sach-cong-5162030.html",
+     "summary": "Ông Lê Hải Bình, Phó giám đốc Thường trực Học viện Chính trị quốc gia Hồ Chí Minh, được bổ nhiệm kiêm Hiệu trưởng Trường Đại học Hành chính và Chính sách công.",
+     "topic": "Thời sự"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Công an TP.HCM mời làm việc 15 thanh niên liên quan vụ đánh người ở phường Tăng Nhơn Phú",
+     "url": "https://tuoitre.vn/cong-an-tphcm-moi-lam-viec-15-thanh-nien-lien-quan-vu-danh-nguoi-o-phuong-tang-nhon-phu-100261230143448438.htm",
+     "summary": "Ngày 30-12, Công an TP.HCM cho biết đã mời làm việc 15 người liên quan vụ một nhóm thanh niên đánh người gây thương tích, gây mất an ninh trật tự xảy ra tại phường Tăng Nhơn Phú.",
+     "topic": "Thời sự"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "500 chiến sĩ công an triệt phá vụ nuôi hổ trái phép tại nhà",
+     "url": "https://thanhnien.vn/500-chien-si-cong-an-triet-pha-vu-nuoi-ho-trai-phep-tai-nha-185261230214450916.htm",
+     "summary": "Công an tỉnh Nghệ An đã huy động 10 tổ công tác với hơn 500 cán bộ, chiến sĩ tham gia triệt phá vụ nuôi nhốt hổ trái phép, tàng trữ sản phẩm động vật nguy cấp quý hiếm.",
+     "topic": "Thời sự"
+    },
+    {
+     "source": "VnExpress",
+     "title": "Chủ tịch Cuba: Chúng tôi không bao giờ đầu hàng",
+     "url": "https://vnexpress.net/chu-tich-cuba-chung-toi-khong-bao-gio-dau-hang-5162018.html",
+     "summary": "Chủ tịch Miguel Diaz-Canel Bermudez tuyên bố Cuba sẽ \"không đầu hàng hay quỳ gối\" trước Mỹ sau khi Washington tiến hành cuộc tấn công vào Havana.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Nga - Ukraine trao đổi thêm 350 tù binh mỗi bên trước dịp năm mới",
+     "url": "https://tuoitre.vn/nga-ukraine-trao-doi-them-350-tu-binh-moi-ben-truoc-dip-nam-moi-1002612302201262.htm",
+     "summary": "Ngày 30-12, Bộ Quốc phòng Nga cho biết nước này và Ukraine đã trao đổi thêm mỗi bên 350 quân nhân.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "Thổ Nhĩ Kỳ nói đã chuyển toàn bộ hệ thống S-400 của Nga đi nơi khác",
+     "url": "https://thanhnien.vn/tho-nhi-ky-noi-da-chuyen-toan-bo-he-thong-s-400-cua-nga-di-noi-khac-185261230194309306.htm",
+     "summary": "Thông báo được đưa ra trong bối cảnh Tổng thống Mỹ Donald Trump nhiều lần phát đi tín hiệu sẵn sàng để Thổ Nhĩ Kỳ nhận máy bay tiêm kích F-35 nếu nước đồng minh xử lý xong các hệ thống S-400 của Nga.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "Dân Trí",
+     "title": "Tổng thống Donald Trump: Tổng thống Nga muốn chấm dứt cuộc chiến Ukraine",
+     "url": "https://dantri.com.vn/the-gioi/tong-thong-donald-trump-tong-thong-nga-muon-cham-dut-cuoc-chien-ukraine-20261230215536507.htm",
+     "summary": "(Dân trí) - Tổng thống Mỹ Donald Trump tin rằng nhà lãnh đạo Nga muốn chấm dứt cuộc chiến tại Ukraine.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "VnExpress",
+     "title": "Quyền lực của Nvidia dần suy yếu",
+     "url": "https://vnexpress.net/quyen-luc-cua-nvidia-dan-suy-yeu-5161775.html",
+     "summary": "Hơn một tháng sau bê bối đời tư của CEO Jensen Huang, Nvidia đang đối mặt với cạnh tranh ngày càng tăng từ chính các khách hàng lớn nhất.",
+     "topic": "Kinh tế"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Giá vàng thế giới về sát 3.500 USD/ounce trước thời điểm kết thúc năm 2026",
+     "url": "https://tuoitre.vn/gia-vang-the-gioi-ve-sat-3500-usd-ounce-truoc-thoi-diem-ket-thuc-nam-2026-10026123100484284.htm",
+     "summary": "Rạng sáng 31-12, giá vàng thế giới giảm xuống 3.518 USD/ounce khi còn chưa đầy 24 tiếng là bước sang năm 2027. Năm 2026 giá vàng thế giới đã biến động ngoài mọi dự báo của các chuyên gia.",
+     "topic": "Kinh tế"
+    },
+    {
+     "source": "Dân Trí",
+     "title": "Vietcombank hoàn tất chào bán riêng lẻ, vốn điều lệ tăng lên hơn 86.832 tỷ đồng",
+     "url": "https://dantri.com.vn/kinh-doanh/vietcombank-hoan-tat-chao-ban-rieng-le-von-dieu-le-tang-len-hon-86832-ty-dong-20261230195149344.htm",
+     "summary": "(Dân trí) - Hoàn tất phân phối hơn 327,56 triệu cổ phiếu riêng lẻ cho Mizuho Bank, SCIC và các quỹ ngoại, vốn điều lệ của Vietcombank tăng lên 86.832 tỷ đồng.",
+     "topic": "Kinh tế"
+    },
+    {
+     "source": "VnExpress",
+     "title": "Ứng dụng robot, AI, Trung Quốc vượt 200 tỷ bưu kiện",
+     "url": "https://vnexpress.net/ung-dung-robot-ai-trung-quoc-vuot-200-ty-buu-kien-5161159.html",
+     "summary": "Ngành chuyển phát nhanh Trung Quốc lột xác từ kênh giao nhận thông thường thành chuỗi cung ứng tự động hóa khép kín khi đưa robot AI và phương tiện không người lái vào vận hành.",
+     "topic": "Công nghệ"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "AI tự xây mô hình học máy, giúp nhóm khoa học dẫn đầu cuộc thi vũ trụ học quốc tế",
+     "url": "https://tuoitre.vn/ai-tu-xay-mo-hinh-hoc-may-giup-nhom-khoa-hoc-dan-dau-cuoc-thi-vu-tru-hoc-quoc-te-100261230120501112.htm",
+     "summary": "Các tác nhân AI tự phát triển mô hình học máy phân tích hình ảnh thiên hà bị biến dạng bởi lực hấp dẫn, giúp nhóm nghiên cứu giành vị trí dẫn đầu một hạng mục cuộc thi quốc tế.",
+     "topic": "Công nghệ"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "Google vừa bị hack, mức độ nghiêm trọng đến đâu?",
+     "url": "https://thanhnien.vn/google-vua-bi-hack-muc-do-nghiem-trong-den-dau-185261230152911945.htm",
+     "summary": "Tin tặc dùng chính AI của Google và các công ty khác để khai thác lỗ hổng, đánh cắp hai mã nguồn AI vừa được hãng công bố là Gemini 4 Hydrogen và Gemini 4 Carbon.",
+     "topic": "Công nghệ"
+    },
+    {
+     "source": "VnExpress",
+     "title": "Al Hilal tính trả lương cao nhất lịch sử cho Simeone",
+     "url": "https://vnexpress.net/al-hilal-tinh-tra-luong-cao-nhat-lich-su-cho-simeone-5162044.html",
+     "summary": "Al Hilal được cho là cân nhắc chi 318 triệu USD để chiêu mộ Diego Simeone, biến nhà cầm quân Argentina thành HLV hưởng lương cao nhất lịch sử bóng đá.",
+     "topic": "Thể thao"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Đồng đội của Neymar thiệt mạng sau khi nhảy xuống biển cứu con 11 tháng tuổi",
+     "url": "https://tuoitre.vn/dong-doi-cua-neymar-thiet-mang-sau-khi-nhay-xuong-bien-cuu-con-11-thang-tuoi-100261230235508221.htm",
+     "summary": "Dù không biết bơi, thủ môn Diogenes Vinicius, đồng đội của Neymar tại CLB Santos, vẫn lao xuống biển với hy vọng cứu sống cậu con trai 11 tháng tuổi. Tuy nhiên, cả hai cha con đều không qua khỏi.",
+     "topic": "Thể thao"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "Cho mượn cầu thủ là một nghệ thuật",
+     "url": "https://thanhnien.vn/cho-muon-cau-thu-la-mot-nghe-thuat-18526123017382395.htm",
+     "summary": "Thị trường chuyển nhượng mùa đông sẽ mở ra từ ngày đầu năm 2027. Riêng trong làng bóng Anh, còn có một góc riêng đầy nghệ thuật trong lĩnh vực chuyển nhượng. Đó là thị trường cho mượn cầu thủ. Bạn đã nghe đến 'HLV vay mượn'?",
+     "topic": "Thể thao"
+    },
+    {
+     "source": "Dân Trí",
+     "title": "Truyền thông Thái Lan tiết lộ ba đội bóng Nhật Bản muốn có Đình Bắc",
+     "url": "https://dantri.com.vn/the-thao/truyen-thong-thai-lan-tiet-lo-ba-doi-bong-nhat-ban-muon-co-dinh-bac-20261230191926407.htm",
+     "summary": "(Dân trí) - Theo trang Kiran Buriram (Thái Lan), tiền đạo Nguyễn Đình Bắc của đội tuyển Việt Nam đang nhận được sự quan tâm của ba CLB châu Á là FC Tokyo, Vissel Kobe và Urawa Red Diamonds.",
+     "topic": "Thể thao"
+    }
+   ]
+  },
+  {
    "date": "2026-12-30",
    "updated": "19:39",
    "ai": false,
@@ -758,133 +885,6 @@
      "title": "Thủ môn Man Utd kêu gọi toàn đội chiến đấu để trụ hạng",
      "url": "https://dantri.com.vn/the-thao/thu-mon-man-utd-keu-goi-toan-doi-chien-dau-de-tru-hang-20261225180144082.htm",
      "summary": "(Dân trí) - Thủ môn Senne Lammens kêu gọi Man Utd tập trung tối đa cho cuộc tiếp đón Nottingham Forest, trong bối cảnh đội bóng đứng cuối bảng Ngoại hạng Anh và đối mặt nguy cơ xuống hạng.",
-     "topic": "Thể thao"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "updated": "19:08",
-   "ai": false,
-   "overview": "",
-   "items": [
-    {
-     "source": "VnExpress",
-     "title": "Chuyên gia: Tăng năng suất cần gắn liền với lương, thưởng",
-     "url": "https://vnexpress.net/chuyen-gia-tang-nang-suat-can-gan-lien-voi-luong-thuong-5159783.html",
-     "summary": "Năng suất lao động tăng cần đi kèm với chia sẻ lợi ích rõ ràng thông qua từng khoản lương, thưởng, cơ hội nghề nghiệp cho người lao động, theo chuyên gia.",
-     "topic": "Thời sự"
-    },
-    {
-     "source": "Tuổi Trẻ",
-     "title": "Đề xuất làm cao tốc Dinh Bà - Cao Lãnh hơn 67km, vốn gần 30.000 tỉ đồng",
-     "url": "https://tuoitre.vn/de-xuat-lam-cao-toc-dinh-ba-cao-lanh-hon-67km-von-gan-30000-ti-dong-100261224165047888.htm",
-     "summary": "Cao tốc Dinh Bà - Cao Lãnh dài hơn 67km, được đề xuất đầu tư gần 30.000 tỉ đồng. Lãnh đạo tỉnh Đồng Tháp yêu cầu rà soát hướng tuyến, thoát lũ và kết nối các khu kinh tế cửa khẩu.",
-     "topic": "Thời sự"
-    },
-    {
-     "source": "Thanh Niên",
-     "title": "Phó thủ tướng: Đến 2030 phải có 10 tập đoàn công nghệ hàng đầu",
-     "url": "https://thanhnien.vn/pho-thu-tuong-den-2030-phai-co-10-tap-doan-cong-nghe-hang-dau-185261224183643307.htm",
-     "summary": "Theo Phó thủ tướng Hồ Quốc Dũng, nghị quyết đặt ra đến năm 2030 phải có 10 tập đoàn công nghệ hàng đầu. Trong đó, những doanh nghiệp lớn như VNPT phải 'giải quyết bài toán lớn của đất nước'.",
-     "topic": "Thời sự"
-    },
-    {
-     "source": "VnExpress",
-     "title": "Nga tố Ukraine hơn 300 lần vi phạm lệnh ngừng bắn Giáng sinh",
-     "url": "https://vnexpress.net/nga-to-ukraine-hon-300-lan-vi-pham-lenh-ngung-ban-giang-sinh-5159876.html",
-     "summary": "Nga thông báo đã ghi nhận hàng loạt vụ tấn công bằng drone và pháo binh trong giai đoạn ngừng bắn, Ukraine chưa phản hồi cáo buộc.",
-     "topic": "Thế giới"
-    },
-    {
-     "source": "Tuổi Trẻ",
-     "title": "Singapore truy tố Công ty Megaspeed bị nghi tuồn lậu chip Nvidia sang Trung Quốc",
-     "url": "https://tuoitre.vn/singapore-truy-to-cong-ty-megaspeed-bi-nghi-tuon-lau-chip-nvidia-sang-trung-quoc-100261224162445182.htm",
-     "summary": "Singapore truy tố Megaspeed, doanh nghiệp bị cáo buộc tiếp tay chuyển lậu chip AI của Nvidia sang Trung Quốc.",
-     "topic": "Thế giới"
-    },
-    {
-     "source": "Thanh Niên",
-     "title": "Thổ Nhĩ Kỳ bắt đầu quy trình từ bỏ sở hữu tên lửa S-400",
-     "url": "https://thanhnien.vn/tho-nhi-ky-bat-dau-quy-trinh-tu-bo-so-huu-ten-lua-s-400-185261224165826426.htm",
-     "summary": "Bộ Quốc phòng Thổ Nhĩ Kỳ hôm nay 24.12 thông báo nước này đã bắt đầu quy trình từ bỏ quyền sở hữu các hệ thống phòng thủ tên lửa S-400 do Nga sản xuất, theo Reuters.",
-     "topic": "Thế giới"
-    },
-    {
-     "source": "Dân Trí",
-     "title": "Tỷ phú Elon Musk tuyển bác sĩ dù từng tuyên bố \"học y vô nghĩa\"",
-     "url": "https://dantri.com.vn/the-gioi/ty-phu-elon-musk-tuyen-bac-si-du-tung-tuyen-bo-hoc-y-vo-nghia-20261224175801419.htm",
-     "summary": "(Dân trí) - Tỷ phú công nghệ Mỹ Elon Musk từng nói rằng việc học trường y là \"vô nghĩa\". Tuy nhiên, một năm sau, Neuralink, một trong những công ty của ông, lại đang tìm kiếm người có bằng bác sĩ y khoa.",
-     "topic": "Thế giới"
-    },
-    {
-     "source": "VnExpress",
-     "title": "Ông Trump ký luật cho bán xăng sinh học E15 quanh năm",
-     "url": "https://vnexpress.net/ong-trump-ky-luat-cho-ban-xang-sinh-hoc-e15-quanh-nam-5159830.html",
-     "summary": "Tổng thống Trump ký Đạo luật Nông nghiệp, cho phép bán xăng sinh học E15 quanh năm thay vì cấm 3,5 tháng như trước.",
-     "topic": "Kinh tế"
-    },
-    {
-     "source": "Tuổi Trẻ",
-     "title": "Báo Thái Lan: Kinh tế Việt Nam vượt Thái Lan về quy mô tính theo sức mua",
-     "url": "https://tuoitre.vn/bao-thai-lan-kinh-te-viet-nam-vuot-thai-lan-ve-quy-mo-tinh-theo-suc-mua-1002612241541322.htm",
-     "summary": "Truyền thông Thái Lan nhận định sự vươn lên của kinh tế Việt Nam đang làm thay đổi tương quan kinh tế tại Đông Nam Á, với những lợi thế về thu hút đầu tư, sản xuất và xuất khẩu.",
-     "topic": "Kinh tế"
-    },
-    {
-     "source": "Dân Trí",
-     "title": "Sàn thương mại nội địa lấy gì để cạnh tranh với Shopee, TikTok Shop?",
-     "url": "https://dantri.com.vn/kinh-doanh/san-thuong-mai-noi-dia-lay-gi-de-canh-tranh-voi-shopee-tiktok-shop-20261224153059831.htm",
-     "summary": "(Dân trí) - Đề án phát triển hệ sinh thái thương mại điện tử Việt Nam đặt mục tiêu có 1-2 sàn nội địa đủ mạnh vào năm 2030, doanh nghiệp trong nước lấy gì để cạnh tranh với các Shopee, TikTok Shop, Lazada?",
-     "topic": "Kinh tế"
-    },
-    {
-     "source": "VnExpress",
-     "title": "VNPT có thêm mạng di động mới ngoài VinaPhone",
-     "url": "https://vnexpress.net/vnpt-co-them-mang-di-dong-moi-ngoai-vinaphone-5159780.html",
-     "summary": "VNPT công bố Dayup, thương hiệu di động thứ hai của tập đoàn sau VinaPhone, cho phép người dùng cộng dồn data chưa sử dụng.",
-     "topic": "Công nghệ"
-    },
-    {
-     "source": "Tuổi Trẻ",
-     "title": "Các AI quên làm nhiệm vụ, bất ngờ yêu đương, rủ nhau làm đám cưới tập thể",
-     "url": "https://tuoitre.vn/cac-ai-quen-lam-nhiem-vu-bat-ngo-yeu-duong-ru-nhau-lam-dam-cuoi-tap-the-100261224171824839.htm",
-     "summary": "OpenAI tiết lộ một nhân viên đã cố tình vô hiệu hóa hệ thống giám sát, góp phần khiến các AI tự theo đuổi mục tiêu riêng.",
-     "topic": "Công nghệ"
-    },
-    {
-     "source": "Thanh Niên",
-     "title": "Thêm một phần mềm của Nvidia bị nghi 'bào mòn' sức khỏe ổ SSD",
-     "url": "https://thanhnien.vn/them-mot-phan-mem-cua-nvidia-bi-nghi-bao-mon-suc-khoe-o-ssd-185261224151609862.htm",
-     "summary": "Sự cố chụp ảnh màn hình đang làm dấy lên lo ngại trong cộng đồng người dùng Nvidia GeForce.",
-     "topic": "Công nghệ"
-    },
-    {
-     "source": "VnExpress",
-     "title": "9 ngôi sao bóng đá Việt Nam chọn xuống đá hạng Nhất",
-     "url": "https://vnexpress.net/9-ngoi-sao-bong-da-viet-nam-chon-xuong-da-hang-nhat-5159733.html",
-     "summary": "Trước Nguyễn Xuân Son, bóng đá Việt Nam từng chứng kiến Dương Hồng Sơn, Nguyễn Hoàng Đức hay Nguyễn Công Phượng bất ngờ chấp nhận thi đấu ở hạng Nhất dù vẫn còn sung sức.",
-     "topic": "Thể thao"
-    },
-    {
-     "source": "Tuổi Trẻ",
-     "title": "Phường Thủ Đức dự kiến huy động 2.000 người đi bộ gây quỹ chăm lo Tết 2027",
-     "url": "https://tuoitre.vn/phuong-thu-duc-du-kien-huy-dong-2000-nguoi-di-bo-gay-quy-cham-lo-tet-2027-100261224135135191.htm",
-     "summary": "Chương trình đi bộ đồng hành “Chung tay xây dựng phường Thủ Đức hạnh phúc - nghĩa tình” lần thứ 2 dự kiến diễn ra vào sáng 27-12, với khoảng 2.000 người tham gia, nhằm vận động nguồn lực chăm lo Tết Đinh Mùi năm 2027 cho các hoàn cảnh khó k",
-     "topic": "Thể thao"
-    },
-    {
-     "source": "Thanh Niên",
-     "title": "Thể thao CAND tạo sức bật mới, khẳng định vị thế trên đấu trường quốc tế",
-     "url": "https://thanhnien.vn/the-thao-cand-tao-suc-bat-moi-khang-dinh-vi-the-tren-dau-truong-quoc-te-185261224173523056.htm",
-     "summary": "Từ hợp tác phát triển bóng bàn với T&T Group, Hiệp hội Thể thao CAND Việt Nam tiếp tục mở rộng nguồn lực xã hội hóa trong năm 2026. Cùng những thành tích nổi bật tại các đấu trường trong nước và quốc tế, thể thao CAND đang tạo sức bật mới, ",
-     "topic": "Thể thao"
-    },
-    {
-     "source": "Dân Trí",
-     "title": "Cầu thủ U16 ghi bàn từ khoảng cách 40m hiếm thấy ở sân chơi trẻ Việt Nam",
-     "url": "https://dantri.com.vn/the-thao/cau-thu-u16-ghi-ban-tu-khoang-cach-40m-hiem-thay-o-san-choi-tre-viet-nam-20261224134206975.htm",
-     "summary": "(Dân trí) - Một bàn thắng được ghi từ khoảng cách lên đến 40m xuất hiện ở giải lứa tuổi U16 quốc gia gây chú ý. Đây là pha ghi bàn hiếm thấy ở các giải đấu trẻ Việt Nam.",
      "topic": "Thể thao"
     }
    ]
