@@ -1,6 +1,133 @@
 {
  "days": [
   {
+   "date": "2027-01-02",
+   "updated": "00:56",
+   "ai": false,
+   "overview": "",
+   "items": [
+    {
+     "source": "VnExpress",
+     "title": "Bộ Chính trị yêu cầu phát triển con người từ trước khi sinh đến tuổi già",
+     "url": "https://vnexpress.net/bo-chinh-tri-yeu-cau-phat-trien-con-nguoi-tu-truoc-khi-sinh-den-tuoi-gia-5162693.html",
+     "summary": "Bộ Chính trị yêu cầu hoàn thiện chính sách phát triển con người xuyên suốt vòng đời, khắc phục khoảng trống, chồng chéo, nhất là ở những thời điểm chuyển tiếp giữa các giai đoạn.",
+     "topic": "Thời sự"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "El Nino có thể kéo dài đến hè 2027, thời tiết nước ta sẽ ra sao?",
+     "url": "https://tuoitre.vn/el-nino-co-the-keo-dai-den-he-2027-thoi-tiet-nuoc-ta-se-ra-sao-100270101171001501.htm",
+     "summary": "Do tác động của El Nino rất mạnh, dự báo nửa đầu năm 2027, thời tiết nước ta tiếp tục có xu thế ấm hơn, nắng nóng xuất hiện sớm và mùa mưa có thể đến muộn hơn.",
+     "topic": "Thời sự"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "'Người hùng' cứu người trước mũi tàu hỏa mang tiền thưởng giúp người nghèo ngày đầu năm",
+     "url": "https://thanhnien.vn/nguoi-hung-cuu-nguoi-truoc-mui-tau-hoa-mang-tien-thuong-giup-nguoi-ngheo-ngay-dau-nam-185270101173359593.htm",
+     "summary": "Sau khi được trao Huân chương Dũng cảm và nhận nhiều phần thưởng vì hành động cứu người trước mũi tàu hỏa, 'người hùng' ở thành phố Đà Nẵng đã dành một phần tiền thưởng để giúp đỡ những hoàn cảnh khó khăn tại quê nhà trong ngày đầu năm mới ",
+     "topic": "Thời sự"
+    },
+    {
+     "source": "VnExpress",
+     "title": "Người Trung Quốc chuộng kết hôn ngày đầu năm mới",
+     "url": "https://vnexpress.net/nguoi-trung-quoc-chuong-ket-hon-ngay-dau-nam-moi-5162703.html",
+     "summary": "Nhiều đôi uyên ương Trung Quốc lựa chọn đăng ký kết hôn vào đầu năm mới, dựa trên ý nghĩa biểu tượng của ngày 1/1.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Tổng thống Trump khẳng định chưa có kế hoạch tấn công Iran",
+     "url": "https://tuoitre.vn/tong-thong-trump-khang-dinh-chua-co-ke-hoach-tan-cong-iran-100270101221531981.htm",
+     "summary": "Tổng thống Trump cho biết Mỹ chưa có kế hoạch tấn công Iran, song ông chỉ trích Tehran đang \"hành xử không đúng mực\".",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "Giáo hoàng Leo XIV cảnh báo tham vọng thống trị",
+     "url": "https://thanhnien.vn/giao-hoang-leo-xiv-canh-bao-tham-vong-thong-tri-185270101204930496.htm",
+     "summary": "Trong thông điệp nhân dịp ngày Hòa bình thế giới, Giáo hoàng Leo XIV cảnh báo rằng tham vọng thống trị lẫn tiến bộ công nghệ đều không thỏa mãn khát vọng hòa bình và tự do, đồng thời kêu gọi hàn gắn những chia rẽ bằng tình yêu thương.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "Dân Trí",
+     "title": "EU từ bỏ khí đốt hóa lỏng của Nga, Ukraine đưa ra đề nghị với châu Âu",
+     "url": "https://dantri.com.vn/the-gioi/eu-tu-bo-khi-dot-hoa-long-cua-nga-ukraine-dua-ra-de-nghi-voi-chau-au-20270101203937028.htm",
+     "summary": "(Dân trí) - Lệnh cấm nhập khẩu khí tự nhiên hóa lỏng (LNG) từ Nga của Liên minh châu Âu (EU) chính thức có hiệu lực đầy đủ từ ngày 1/1.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "VnExpress",
+     "title": "Elon Musk có thêm gần 227 tỷ USD năm 2026",
+     "url": "https://vnexpress.net/elon-musk-co-them-gan-227-ty-usd-nam-2026-5162694.html",
+     "summary": "Hết năm 2026, tỷ phú Elon Musk sở hữu 953,2 tỷ USD, tăng gần 227 tỷ USD so với đầu năm và vượt quy mô GDP dự báo của một số quốc gia.",
+     "topic": "Kinh tế"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Đầu năm mới, có ngân hàng chào lãi suất tiết kiệm tới 9,5%/năm",
+     "url": "https://tuoitre.vn/dau-nam-moi-co-ngan-hang-chao-lai-suat-tiet-kiem-toi-95-nam-100270101224021905.htm",
+     "summary": "Lãi suất tiết kiệm trực tuyến bất ngờ vượt 9%/năm ngay ngày đầu năm 2027 tại một số ngân hàng nhờ các chương trình ưu đãi. Trong đó, mức cao nhất lên tới 9,5%/năm đối với tiền gửi kỳ hạn 12-13 tháng.",
+     "topic": "Kinh tế"
+    },
+    {
+     "source": "Dân Trí",
+     "title": "Giá dầu thế giới tăng mạnh phiên cuối năm, kịch bản nào cho 2027?",
+     "url": "https://dantri.com.vn/kinh-doanh/gia-dau-the-gioi-tang-manh-phien-cuoi-nam-kich-ban-nao-cho-2027-20270101173150381.htm",
+     "summary": "(Dân trí) - Dù kho dầu Mỹ tăng thêm 5 triệu thùng, giá dầu thế giới vẫn bật tăng hơn 7% trong phiên cuối năm 2026, mức tăng năm mạnh nhất kể từ năm 2021 vì nỗi lo nghẽn nguồn cung.",
+     "topic": "Kinh tế"
+    },
+    {
+     "source": "VnExpress",
+     "title": "Phát hiện bêtông 132 năm tuổi vẫn còn khả năng tự phục hồi",
+     "url": "https://vnexpress.net/phat-hien-betong-132-nam-tuoi-van-con-kha-nang-tu-phuc-hoi-5162669.html",
+     "summary": "Các nhà khoa học phân tích mẫu bêtông cốt thép do kỹ sư người Pháp François Hennebique phát triển sau 132 năm tuổi phát hiện chúng vẫn có thể tự lành các vết nứt.",
+     "topic": "Công nghệ"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Sinh viên làm ứng dụng AI giúp ngư dân ghi nhật ký bằng giọng nói, nhận tài trợ 150 triệu đồng",
+     "url": "https://tuoitre.vn/sinh-vien-lam-ung-dung-ai-giup-ngu-dan-ghi-nhat-ky-bang-giong-noi-nhan-tai-tro-150-trieu-dong-100261231141659854.htm",
+     "summary": "Từ những khó khăn của ngư dân trong ghi chép nhật ký khai thác thủy sản, sinh viên Võ Hoàng Khang cùng các bạn đã phát triển ứng dụng AI và nhận tài trợ hàng trăm triệu đồng để đưa sản phẩm vào thực tế.",
+     "topic": "Công nghệ"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "5 thói quen công nghệ lỗi thời đã đến lúc từ bỏ",
+     "url": "https://thanhnien.vn/5-thoi-quen-cong-nghe-loi-thoi-da-den-luc-tu-bo-185270101170735979.htm",
+     "summary": "Nhiều thói quen công nghệ từng được xem là hữu ích nhưng nay đã lỗi thời, thậm chí khiến thiết bị gặp thêm rắc rối.",
+     "topic": "Công nghệ"
+    },
+    {
+     "source": "VnExpress",
+     "title": "10 ngôi sao cần hồi sinh để cứu vãn mùa giải",
+     "url": "https://vnexpress.net/10-ngoi-sao-can-hoi-sinh-de-cuu-van-mua-giai-5156641.html",
+     "summary": "Vinicius Junior, Alexander Isak và Viktor Gyokeres nằm trong số những ngôi sao chưa đáp ứng kỳ vọng ở nửa đầu mùa 2026-2027, và cần tìm lại phong độ trong năm mới.",
+     "topic": "Thể thao"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Cầu thủ nhập tịch trái phép của Malaysia trải lòng ngày đầu năm",
+     "url": "https://tuoitre.vn/cau-thu-nhap-tich-trai-phep-cua-malaysia-trai-long-ngay-dau-nam-100270101152231596.htm",
+     "summary": "Khá im hơi lặng tiếng sau vụ bê bối nhập tịch liên quan đến tuyển Malaysia, tiền đạo Rodrigo Holgado chọn ngày đầu năm 2027 để đưa ra chia sẻ về bản thân.",
+     "topic": "Thể thao"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "U.23 Việt Nam khát khao chinh phục vũ đài châu lục",
+     "url": "https://thanhnien.vn/u23-viet-nam-khat-khao-chinh-phuc-vu-dai-chau-luc-185261230172857125.htm",
+     "summary": "U.23 VN bước vào năm 2027 với hành trình mới, nơi 4 giải đấu liên tiếp với độ khó tăng dần sẽ là phép thử cho tham vọng vươn tầm châu Á của bóng đá trẻ nước nhà.",
+     "topic": "Thể thao"
+    },
+    {
+     "source": "Dân Trí",
+     "title": "Báo Trung Quốc nói thẳng về tình trạng buồn của bóng đá Việt Nam",
+     "url": "https://dantri.com.vn/the-thao/bao-trung-quoc-noi-thang-ve-tinh-trang-buon-cua-bong-da-viet-nam-20270101192236389.htm",
+     "summary": "(Dân trí) - Tờ Sina (Trung Quốc) cho rằng bóng đá Việt Nam đang tồn tại một vấn đề rất lớn khiến người hâm mộ phải lo lắng.",
+     "topic": "Thể thao"
+    }
+   ]
+  },
+  {
    "date": "2027-01-01",
    "updated": "12:23",
    "ai": false,
@@ -758,133 +885,6 @@
      "title": "Ngôi sao gốc Việt đắt giá nhất lập siêu phẩm khi đá phủi ở Việt Nam",
      "url": "https://dantri.com.vn/the-thao/ngoi-sao-goc-viet-dat-gia-nhat-lap-sieu-pham-khi-da-phui-o-viet-nam-20261227180805324.htm",
      "summary": "(Dân trí) - Ibrahim Maza, tiền đạo gốc Việt có giá trị 65 triệu euro (hơn 1.800 tỷ đồng), đã lập siêu phẩm trên sân phủi khi tranh thủ về quê ngoại ở Việt Nam để nghỉ đông.",
-     "topic": "Thể thao"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-26",
-   "updated": "18:27",
-   "ai": false,
-   "overview": "",
-   "items": [
-    {
-     "source": "VnExpress",
-     "title": "Ôtô 5 chỗ bị tàu hỏa tông văng khi đi vào đường cấm",
-     "url": "https://vnexpress.net/oto-5-cho-bi-tau-hoa-tong-vang-khi-di-vao-duong-cam-5160518.html",
-     "summary": "Ôtô 5 chỗ đi vào đường cấm ở khu gian Cầu Giát - Yên Lý, bị tàu hàng tông văng vài mét, một người bị thương nhẹ, tài xế thoát nạn.",
-     "topic": "Thời sự"
-    },
-    {
-     "source": "Tuổi Trẻ",
-     "title": "Những dấu ấn nổi bật của Công an TP.HCM trong năm 2026",
-     "url": "https://tuoitre.vn/nhung-dau-an-noi-bat-cua-cong-an-tphcm-trong-nam-2026-10026122615151021.htm",
-     "summary": "Công an TP.HCM đã chủ động đổi mới tư duy, quyết liệt trong hành động với mục tiêu xuyên suốt: giữ vững an ninh, trật tự, bảo vệ cuộc sống bình yên, hạnh phúc của nhân dân, gia tăng đóng góp, kiến tạo cho sự phát triển của Thành phố.",
-     "topic": "Thời sự"
-    },
-    {
-     "source": "Thanh Niên",
-     "title": "Phường ở Ninh Bình hủy kết quả đấu giá 41 lô đất trong nửa tháng",
-     "url": "https://thanhnien.vn/phuong-o-ninh-binh-huy-ket-qua-dau-gia-41-lo-dat-trong-nua-thang-185261226180241761.htm",
-     "summary": "UBND phường Tiên Sơn (Ninh Bình) vừa hủy kết quả trúng đấu giá 20 lô đất trị giá hơn 66 tỉ đồng do 14 người trúng đấu giá không nộp đủ tiền. Đây là lần thứ 2 trong nửa tháng phường này hủy kết quả đấu giá đất với tổng cộng 41 lô.",
-     "topic": "Thời sự"
-    },
-    {
-     "source": "VnExpress",
-     "title": "Nam giới Trung Quốc chật vật tìm vợ vì tiền sính lễ tăng cao",
-     "url": "https://vnexpress.net/nam-gioi-trung-quoc-chat-vat-tim-vo-vi-tien-sinh-le-tang-cao-5160536.html",
-     "summary": "Tiền sính lễ tại một số khu vực ở Trung Quốc vẫn liên tục tăng bất chấp nỗ lực kiểm soát của chính phủ, khiến nhiều nam giới không thể lập gia đình.",
-     "topic": "Thế giới"
-    },
-    {
-     "source": "Tuổi Trẻ",
-     "title": "Đi du học về làm shipper: Thế hệ 'hải quy' ở Trung Quốc có hết thời?",
-     "url": "https://tuoitre.vn/di-du-hoc-ve-lam-shipper-the-he-hai-quy-o-trung-quoc-co-het-thoi-100261226101821809.htm",
-     "summary": "Từng chi hàng tỉ đồng cho những năm tháng du học ở các quốc gia phát triển, không ít 'hải quy' - thế hệ du học sinh trở về Trung Quốc - nay phải chật vật tìm việc, thậm chí chấp nhận làm shipper để gánh khoản vay mua nhà.",
-     "topic": "Thế giới"
-    },
-    {
-     "source": "Thanh Niên",
-     "title": "Bùng nổ kim cương nuôi cấy, giá giảm đến mức nào?",
-     "url": "https://thanhnien.vn/bung-no-kim-cuong-nuoi-cay-gia-giam-den-muc-nao-185261226114010031.htm",
-     "summary": "Trung Quốc đang xuất xưởng ồ ạt kim cương nuôi cấy nhân tạo với giá rẻ, trong khi người tiêu dùng Trung Quốc lại quay lưng với kim cương tự nhiên, theo Reuters.",
-     "topic": "Thế giới"
-    },
-    {
-     "source": "Dân Trí",
-     "title": "Thị trấn ở Italia sắp bỏ phiếu về loài ong",
-     "url": "https://dantri.com.vn/the-gioi/thi-tran-o-italia-sap-bo-phieu-ve-loai-ong-20261226110028939.htm",
-     "summary": "(Dân trí) - Thị trấn nhỏ Sant’Angelo Limosano ở miền Nam Italia với dân số chưa đầy 1.000 người, sẽ bỏ phiếu về việc công nhận ong là sinh vật có tri giác.",
-     "topic": "Thế giới"
-    },
-    {
-     "source": "VnExpress",
-     "title": "Cục Thuế: Kiều bào yên tâm về quê ăn Tết, thăm người thân",
-     "url": "https://vnexpress.net/cuc-thue-kieu-bao-yen-tam-ve-que-an-tet-tham-nguoi-than-5160521.html",
-     "summary": "Người Việt định cư ở nước ngoài được tạm dừng hoãn xuất cảnh 180 ngày kể từ 25/12, kể cả khi nợ thuế vượt ngưỡng quy định, trừ trường hợp trốn, gian lận thuế.",
-     "topic": "Kinh tế"
-    },
-    {
-     "source": "Tuổi Trẻ",
-     "title": "Trung tâm Tài chính quốc tế tại Đà Nẵng tuyển dụng 7-10 nhân sự, làm việc ngay từ đầu 2027",
-     "url": "https://tuoitre.vn/trung-tam-tai-chinh-quoc-te-tai-da-nang-tuyen-dung-7-10-nhan-su-lam-viec-ngay-tu-dau-2027-100261226153911154.htm",
-     "summary": "Chuyên gia ứng tuyển vào Cơ quan điều hành Trung tâm Tài chính quốc tế tại Đà Nẵng phải có ít nhất 15-20 năm kinh nghiệm. Người Việt Nam và người nước ngoài đều có thể dự tuyển, mức lương và chế độ đãi ngộ được thương thảo trực tiếp.",
-     "topic": "Kinh tế"
-    },
-    {
-     "source": "Dân Trí",
-     "title": "Cục Thuế: Kiều bào hoàn toàn yên tâm về nước đón Tết",
-     "url": "https://dantri.com.vn/kinh-doanh/cuc-thue-kieu-bao-hoan-toan-yen-tam-ve-nuoc-don-tet-20261226153822566.htm",
-     "summary": "(Dân trí) - Trong 180 ngày kể từ khi Nghị quyết 51 có hiệu lực, cơ quan thuế tạm ngừng biện pháp tạm hoãn xuất cảnh với kiều bào để rà soát, đối chiếu nghĩa vụ thuế, không phân biệt mức nợ.",
-     "topic": "Kinh tế"
-    },
-    {
-     "source": "VnExpress",
-     "title": "'Khói đóng băng' chịu nhiệt 1.000 độ C",
-     "url": "https://vnexpress.net/khoi-dong-bang-chiu-nhiet-1-000-do-c-5160197.html",
-     "summary": "Công ty Trung Quốc Hebei Zhongzeng phát triển thành công tấm cách nhiệt aerogel dày 5 mm, có thể chịu được nhiệt độ vượt 1.000 độ C.",
-     "topic": "Công nghệ"
-    },
-    {
-     "source": "Tuổi Trẻ",
-     "title": "Mã độc tự chuyển tiền, doanh nghiệp Nga thiệt hại hàng tỉ ruble",
-     "url": "https://tuoitre.vn/ma-doc-tu-chuyen-tien-doanh-nghiep-nga-thiet-hai-hang-ti-ruble-100261224223858867.htm",
-     "summary": "Mã độc xâm nhập máy tính kế toán, âm thầm thay đổi thông tin người nhận hoặc tự lập lệnh chuyển tiền, khiến doanh nghiệp Nga mất hàng trăm triệu ruble mỗi tuần.",
-     "topic": "Công nghệ"
-    },
-    {
-     "source": "Thanh Niên",
-     "title": "Sàn tiền số lớn nhất nước Mỹ Coinbase bị hack vào ngày Giáng sinh",
-     "url": "https://thanhnien.vn/san-tien-so-lon-nhat-nuoc-my-coinbase-bi-hack-vao-ngay-giang-sinh-185261226171326395.htm",
-     "summary": "Coinbase, sàn tiền số lớn nhất nước Mỹ, xác nhận bị tấn công ngay trong Giáng sinh. Một số công ty phân tích ước tính thiệt hại khoảng 80 triệu USD.",
-     "topic": "Công nghệ"
-    },
-    {
-     "source": "VnExpress",
-     "title": "Diện mạo của Real sáu tháng dưới thời Mourinho",
-     "url": "https://vnexpress.net/dien-mao-cua-real-sau-thang-duoi-thoi-mourinho-5159826.html",
-     "summary": "Jose Mourinho giúp Real Madrid cải thiện lối chơi, ổn định phòng thay đồ và phát huy năng lực của nhiều ngôi sao, nhưng vẫn gặp trở ngại lớn mang tên Barca.",
-     "topic": "Thể thao"
-    },
-    {
-     "source": "Tuổi Trẻ",
-     "title": "Nghịch lý bóng đá Việt Nam",
-     "url": "https://tuoitre.vn/nghich-ly-bong-da-viet-nam-100261226155818202.htm",
-     "summary": "Trong khi cầu thủ các nước cố gắng tìm cơ hội ra nước ngoài thi đấu, lên chơi ở hạng cao hơn để nâng cao trình độ, thì nhiều cầu thủ Việt Nam lại chọn xuống chơi ở giải hạng thấp hơn.",
-     "topic": "Thể thao"
-    },
-    {
-     "source": "Thanh Niên",
-     "title": "Tuyển thủ gốc Việt được định giá 1.900 tỉ đồng về Việt Nam đá 'phủi', là ai?",
-     "url": "https://thanhnien.vn/tuyen-thu-goc-viet-duoc-dinh-gia-1900-ti-dong-ve-viet-nam-da-phui-la-ai-18526122613591449.htm",
-     "summary": "Ngôi sao gốc Việt Ibrahim Maza của Bayer Leverkusen đã tranh thủ kỳ nghỉ đông để trở về Việt Nam thăm gia đình và xỏ giày ra sân bóng 'phủi'.",
-     "topic": "Thể thao"
-    },
-    {
-     "source": "Dân Trí",
-     "title": "Cầu thủ gốc Việt đắt giá nhất thế giới bất ngờ trở về Việt Nam đá phủi",
-     "url": "https://dantri.com.vn/the-thao/cau-thu-goc-viet-dat-gia-nhat-the-gioi-bat-ngo-tro-ve-viet-nam-da-phui-20261226134929209.htm",
-     "summary": "(Dân trí) - Cầu thủ gốc Việt Ibrahim Maza, người đang nổi như cồn ở CLB Leverkusen (Đức) bất ngờ khoe ảnh xuất hiện ở Việt Nam để đá phủi trong bối cảnh giải Bundesliga nghỉ đông.",
      "topic": "Thể thao"
     }
    ]
