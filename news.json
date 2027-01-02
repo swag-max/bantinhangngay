@@ -1,6 +1,133 @@
 {
  "days": [
   {
+   "date": "2027-01-03",
+   "updated": "02:14",
+   "ai": false,
+   "overview": "",
+   "items": [
+    {
+     "source": "VnExpress",
+     "title": "Tháp pháo xe tăng Pháp hơn 70 năm tuổi về bảo tàng",
+     "url": "https://vnexpress.net/thap-phao-xe-tang-phap-hon-70-nam-tuoi-ve-bao-tang-5161694.html",
+     "summary": "Tháp pháo xe tăng Hotchkiss H39 trên nóc lô cốt bêtông ở Xuân Mai, Hà Nội, dấu tích phòng tuyến De Lattre của quân đội Pháp, vừa được đưa về Bảo tàng Lịch sử Quân sự Việt Nam.",
+     "topic": "Thời sự"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Căng thẳng Trung Đông: Việt Nam phản đối các hành động tấn công quân sự vào các quốc gia có chủ quyền",
+     "url": "https://tuoitre.vn/cang-thang-trung-dong-viet-nam-phan-doi-cac-hanh-dong-tan-cong-quan-su-vao-cac-quoc-gia-co-chu-quyen-100270102220906761.htm",
+     "summary": "Trước căng thẳng leo thang tại Trung Đông, Việt Nam kêu gọi các bên liên quan chấm dứt ngay các hành động quân sự, đàm phán và giải quyết bất đồng bằng biện pháp hòa bình.",
+     "topic": "Thời sự"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "Việt Nam lên tiếng về tình hình căng thẳng leo thang tại Trung Đông",
+     "url": "https://thanhnien.vn/viet-nam-len-tieng-ve-tinh-hinh-cang-thang-leo-thang-tai-trung-dong-185270102214723059.htm",
+     "summary": "Việt Nam phản đối các hành động tấn công quân sự vào các quốc gia có chủ quyền, đe dọa nghiêm trọng tính mạng và an toàn của người dân, hòa bình, ổn định của khu vực và thế giới cũng như kinh tế toàn cầu.",
+     "topic": "Thời sự"
+    },
+    {
+     "source": "VnExpress",
+     "title": "Ông Trump: 'Iran đang chống trả yếu ớt'",
+     "url": "https://vnexpress.net/ong-trump-iran-dang-chong-tra-yeu-ot-5162896.html",
+     "summary": "Tổng thống Mỹ tổ chức họp báo, cho rằng cuộc tập kích Iran \"đạt hiệu quả vượt xa chiến dịch năm ngoái\", khiến Tehran không đủ sức chống trả.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "NÓNG: Tổng thống Trump nói Lãnh tụ tối cao Iran Mojtaba Khamenei đã thiệt mạng",
+     "url": "https://tuoitre.vn/nong-tong-thong-trump-noi-lanh-tu-toi-cao-iran-mojtaba-khamenei-da-thiet-mang-100270102171226933.htm",
+     "summary": "Tổng thống Donald Trump cho biết Lãnh tụ tối cao Iran Mojtaba Khamenei cùng nhiều tướng lĩnh cấp cao đã thiệt mạng sau các cuộc không kích của Mỹ và Israel.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "Tổng thống Trump nói về đòn tấn công mới, Iran phát cảnh báo",
+     "url": "https://thanhnien.vn/tong-thong-trump-noi-ve-don-tan-cong-moi-iran-phat-canh-bao-185270102224214626.htm",
+     "summary": "Tổng thống Mỹ Donald Trump nêu mục đích của cuộc tấn công mới nhằm vào Iran, trong khi Ngoại trưởng Iran Abbas Araghchi nói rằng 'mọi thứ đã thay đổi'.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "Dân Trí",
+     "title": "Tổng thống Donald Trump tuyên bố Lãnh tụ Tối cao Iran thiệt mạng",
+     "url": "https://dantri.com.vn/the-gioi/tong-thong-donald-trump-tuyen-bo-lanh-tu-toi-cao-iran-thiet-mang-20270103011444497.htm",
+     "summary": "(Dân trí) - Tổng thống Donald Trump tuyên bố Lãnh tụ Tối cao Iran Mojtaba Khamenei cùng nhiều tướng cấp cao đã thiệt mạng khi Mỹ và Israel mở chiến dịch tấn công mới.",
+     "topic": "Thế giới"
+    },
+    {
+     "source": "VnExpress",
+     "title": "Vì sao Việt Nam vẫn chi gần tỷ USD nhập rau củ?",
+     "url": "https://vnexpress.net/vi-sao-viet-nam-van-chi-gan-ty-usd-nhap-rau-cu-5162851.html",
+     "summary": "Dù có nguồn cung trong nước, Việt Nam vẫn chi gần 860 triệu USD nhập rau củ trong 11 tháng năm 2026, tăng 31% so với cùng kỳ.",
+     "topic": "Kinh tế"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Kiều hối về TP.HCM năm 2026 gần 10 tỉ USD, bằng 45% vốn FDI",
+     "url": "https://tuoitre.vn/kieu-hoi-ve-tphcm-nam-2026-gan-10-ti-usd-bang-45-von-fdi-100270102214924935.htm",
+     "summary": "Theo số liệu dự ước của Ngân hàng Nhà nước (NHNN) Chi nhánh Khu vực 2, tổng lượng kiều hối chuyển về TP.HCM trong năm 2026 đạt khoảng 9,99 tỉ USD. Đáng chú ý, kiều hối về TP.HCM năm 2026 bằng 45% vốn FDI trong khi trước đó có năm kiều hối v",
+     "topic": "Kinh tế"
+    },
+    {
+     "source": "Dân Trí",
+     "title": "Căng thẳng Trung Đông, nhiều chuyến bay từ Việt Nam đi quốc tế bị hủy",
+     "url": "https://dantri.com.vn/kinh-doanh/cang-thang-trung-dong-nhieu-chuyen-bay-tu-viet-nam-di-quoc-te-bi-huy-20270102220052981.htm",
+     "summary": "(Dân trí) - Emirates hủy 4 chuyến bay nối Hà Nội, TPHCM với Dubai; Qatar Airways cũng hủy chuyến TPHCM - Doha. Nhiều đường bay khác tại Trung Đông bị gián đoạn do căng thẳng quân sự.",
+     "topic": "Kinh tế"
+    },
+    {
+     "source": "VnExpress",
+     "title": "Kỹ thuật quang khắc 4 nm không cần EUV",
+     "url": "https://vnexpress.net/ky-thuat-quang-khac-4-nm-khong-can-euv-5162820.html",
+     "summary": "Kỹ thuật DEPL, do các nhà nghiên cứu Trung Quốc phát triển, sử dụng chùm electron để tạo cấu trúc siêu nhỏ cỡ 4 nm trong môi trường không khí, mở ra hướng tiếp cận mới trong chế tạo chip.",
+     "topic": "Công nghệ"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Sinh viên làm ứng dụng AI giúp ngư dân ghi nhật ký bằng giọng nói, nhận tài trợ 150 triệu đồng",
+     "url": "https://tuoitre.vn/sinh-vien-lam-ung-dung-ai-giup-ngu-dan-ghi-nhat-ky-bang-giong-noi-nhan-tai-tro-150-trieu-dong-100261231141659854.htm",
+     "summary": "Từ những khó khăn của ngư dân trong ghi chép nhật ký khai thác thủy sản, sinh viên Võ Hoàng Khang cùng các bạn đã phát triển ứng dụng AI và nhận tài trợ hàng trăm triệu đồng để đưa sản phẩm vào thực tế.",
+     "topic": "Công nghệ"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "Những sai lầm khiến dàn âm thanh đắt tiền vẫn cho chất lượng kém",
+     "url": "https://thanhnien.vn/nhung-sai-lam-khien-dan-am-thanh-dat-tien-van-cho-chat-luong-kem-185270102111132894.htm",
+     "summary": "Chất lượng âm thanh không chỉ phụ thuộc thiết bị mà còn chịu ảnh hưởng từ cách bố trí và lắp đặt trong ngôi nhà.",
+     "topic": "Công nghệ"
+    },
+    {
+     "source": "VnExpress",
+     "title": "Arsenal hơn Man City 9 điểm ở Ngoại hạng Anh",
+     "url": "https://vnexpress.net/arsenal-hon-man-city-9-diem-o-ngoai-hang-anh-5162900.html",
+     "summary": "Arsenal thắng Ipswich Town 2-0 ở vòng 19 Ngoại hạng Anh để gia tăng cách biệt với hai đội bám đuổi Brighton và Man City.",
+     "topic": "Thể thao"
+    },
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Arsenal củng cố vững chắc ngôi đầu, bỏ xa các đội phía sau",
+     "url": "https://tuoitre.vn/arsenal-cung-co-vung-chac-ngoi-dau-bo-xa-cac-doi-phia-sau-100270103002228203.htm",
+     "summary": "Rạng sáng 3-1, Arsenal đã đánh bại Ipswich 2-0 ở vòng 19 Giải ngoại hạng Anh (Premier League) trên sân nhà để tiếp tục củng cố vững chắc ngôi đầu.",
+     "topic": "Thể thao"
+    },
+    {
+     "source": "Thanh Niên",
+     "title": "Lịch thi đấu Cúp quốc gia cực hay hôm nay: 'Derby' TP.HCM nảy lửa, Ninh Bình ngã ngựa?",
+     "url": "https://thanhnien.vn/lich-thi-dau-cup-quoc-gia-cuc-hay-hom-nay-derby-tphcm-nay-lua-ninh-binh-nga-ngua-185270102182018846.htm",
+     "summary": "Vòng 16 đội Cúp quốc gia 2026-2027 tiếp tục diễn ra ngày 3.1 với 4 trận đấu, nổi bật nhất, giàu kịch tính nhất là cuộc đối đầu giữa 2 đại diện TP.HCM trên sân Thống Nhất.",
+     "topic": "Thể thao"
+    },
+    {
+     "source": "Dân Trí",
+     "title": "Liverpool ngược dòng đánh bại Coventry ở phút bù giờ",
+     "url": "https://dantri.com.vn/the-thao/liverpool-nguoc-dong-danh-bai-coventry-o-phut-bu-gio-20270103004953650.htm",
+     "summary": "(Dân trí) - Liverpool gặp nhiều khó khăn trước Coventry City, nhưng vẫn thể hiện bản lĩnh đúng lúc để giành chiến thắng. Trey Nyoni và Alexis Mac Allister lần lượt ghi bàn, giúp The Kop ngược dòng thắng 2-1.",
+     "topic": "Thể thao"
+    }
+   ]
+  },
+  {
    "date": "2027-01-02",
    "updated": "18:57",
    "ai": false,
@@ -751,133 +878,6 @@
      "title": "CLB mới của Xuân Son chơi lớn, chiêu mộ \"bom tấn” người Brazil",
      "url": "https://dantri.com.vn/the-thao/clb-moi-cua-xuan-son-choi-lon-chieu-mo-bom-tan-nguoi-brazil-20261228200201596.htm",
      "summary": "(Dân trí) - CLB Công an Nhân dân vừa thông báo chiêu mộ chân sút hàng đầu V-League là Daniel Passira. Đội bóng này đang cho thấy tham vọng lớn trong cuộc đua giành vé thăng hạng V-League.",
-     "topic": "Thể thao"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-27",
-   "updated": "18:36",
-   "ai": false,
-   "overview": "",
-   "items": [
-    {
-     "source": "VnExpress",
-     "title": "Thang máy khách sạn ở Vũng Tàu rơi từ tầng 9 do lỗi cảm biến",
-     "url": "https://vnexpress.net/su-co-thang-may-khach-san-bach-duong-vung-tau-loi-cam-bien-5160751.html",
-     "summary": "Cơ quan chức năng xác định thang máy chở 8 du khách tại khách sạn ở phường Vũng Tàu bị lỗi cảm biến, vượt tầng 7 lên tầng 9 rồi trả về tầng trệt, khiến 7 người nhập viện.",
-     "topic": "Thời sự"
-    },
-    {
-     "source": "Tuổi Trẻ",
-     "title": "Bình Tân vận động 8,68 tỉ đồng chăm lo Tết cho người dân khó khăn",
-     "url": "https://tuoitre.vn/binh-tan-van-dong-868-ti-dong-cham-lo-tet-cho-nguoi-dan-kho-khan-10026122715512465.htm",
-     "summary": "Phường Bình Tân (TP.HCM) vận động được 8,68 tỉ đồng từ các cơ quan, đơn vị, doanh nghiệp, tổ chức, cá nhân và người dân thông qua chương trình “Nghĩa tình Bình Tân” lần thứ 3, nhằm chăm lo Tết Nguyên đán Đinh Mùi 2027 cho người dân có hoàn ",
-     "topic": "Thời sự"
-    },
-    {
-     "source": "Thanh Niên",
-     "title": "Đề xuất tiếp tục làm rõ trách nhiệm cán bộ vụ 'tòa nhà đẹp nhất Cà Mau'",
-     "url": "https://thanhnien.vn/de-xuat-tiep-tuc-lam-ro-trach-nhiem-can-bo-vu-toa-nha-dep-nhat-ca-mau-18526122715420748.htm",
-     "summary": "Sở Nội vụ tỉnh Cà Mau đang tham mưu xem xét trách nhiệm cán bộ liên quan đến vụ xây dựng 'tòa nhà đẹp nhất Cà Mau'.",
-     "topic": "Thời sự"
-    },
-    {
-     "source": "VnExpress",
-     "title": "Elon Musk tặng thêm cổ phiếu SpaceX cho trẻ em Mỹ",
-     "url": "https://vnexpress.net/elon-musk-tang-them-co-phieu-spacex-cho-tre-em-my-5160742.html",
-     "summary": "Tỷ phú Elon Musk thông báo SpaceX sẽ chuyển thêm hai cổ phiếu cho mỗi trẻ em Mỹ có tài khoản đầu tư chứng khoán Trump Accounts.",
-     "topic": "Thế giới"
-    },
-    {
-     "source": "Tuổi Trẻ",
-     "title": "Thủ tướng Lê Minh Hưng: Hợp tác giữa Quảng Tây với các địa phương Việt Nam ở thời điểm đặc biệt thuận lợi",
-     "url": "https://tuoitre.vn/thu-tuong-le-minh-hung-hop-tac-giua-quang-tay-voi-cac-dia-phuong-viet-nam-o-thoi-diem-dac-biet-thuan-loi-100261227144750136.htm",
-     "summary": "Kết nối giao thông là 1 trong 5 hình mẫu mà Thủ tướng Lê Minh Hưng đề nghị trong hợp tác giữa Quảng Tây với các địa phương Việt Nam.",
-     "topic": "Thế giới"
-    },
-    {
-     "source": "Thanh Niên",
-     "title": "Giá rét bao trùm Đông Bắc Á, Seoul có nhiệt độ cảm nhận -20 độ C",
-     "url": "https://thanhnien.vn/gia-ret-bao-trum-dong-bac-a-seoul-co-nhiet-do-cam-nhan-20-do-c-185261227113519947.htm",
-     "summary": "Nhiều khu vực tại Trung Quốc, Nhật Bản và Hàn Quốc đang trải qua thời tiết lạnh giá, với nhiệt độ xuống sâu dưới 0 độ C, tuyết rơi dày và nguy cơ gián đoạn giao thông trong kỳ nghỉ cuối năm.",
-     "topic": "Thế giới"
-    },
-    {
-     "source": "Dân Trí",
-     "title": "Tuyết rơi dày đặc, hàng không Nhật Bản tê liệt",
-     "url": "https://dantri.com.vn/the-gioi/tuyet-roi-day-dac-hang-khong-nhat-ban-te-liet-20261227154500487.htm",
-     "summary": "(Dân trí) - Tuyết rơi dày khiến các hãng hàng không Nhật Bản hủy hơn 200 chuyến bay khi nhà chức trách phát cảnh báo bão tuyết nghiêm trọng tại miền Bắc gây ảnh hưởng đến hoạt động đi lại trong kỳ nghỉ cuối năm.",
-     "topic": "Thế giới"
-    },
-    {
-     "source": "VnExpress",
-     "title": "Vợ cũ tỷ phú Jeff Bezos quyên góp 1 tỷ USD hỗ trợ đồ ăn cho người nghèo",
-     "url": "https://vnexpress.net/vo-cu-ty-phu-jeff-bezos-quyen-gop-1-ty-usd-ho-tro-do-an-cho-nguoi-ngheo-5160653.html",
-     "summary": "Bà MacKenzie Scott, vợ cũ của tỷ phú Jeff Bezos, quyên góp 1 tỷ USD cho tổ chức hợp tác 250 ngân hàng thực phẩm, hỗ trợ những người nghèo như bà thuở mới tốt nghiệp.",
-     "topic": "Kinh tế"
-    },
-    {
-     "source": "Tuổi Trẻ",
-     "title": "Metro Bến Thành - Tham Lương hoàn thành tường thân chính ga Phạm Văn Bạch",
-     "url": "https://tuoitre.vn/metro-ben-thanh-tham-luong-hoan-thanh-tuong-than-chinh-ga-pham-van-bach-100261227144207972.htm",
-     "summary": "Sau hơn 5 tháng thi công, nhà thầu đã hoàn thành 86 tấm tường vây phần thân chính ga ngầm Phạm Văn Bạch thuộc tuyến metro số 2 Bến Thành - Tham Lương.",
-     "topic": "Kinh tế"
-    },
-    {
-     "source": "Dân Trí",
-     "title": "Doanh nghiệp cần lưu ý điều này khi thuế VAT về lại 10% từ đầu năm 2027",
-     "url": "https://dantri.com.vn/kinh-doanh/doanh-nghiep-can-luu-y-dieu-nay-khi-thue-vat-ve-lai-10-tu-dau-nam-2027-20261227165258787.htm",
-     "summary": "(Dân trí) - Cục Thuế yêu cầu triển khai chính sách thuế VAT mới ở mức 10% từ ngày 1/1/2027 khi ưu đãi giảm thuế cũ hết hạn. Doanh nghiệp cần rà soát hóa đơn, hợp đồng chuyển tiếp để tránh sai thuế suất.",
-     "topic": "Kinh tế"
-    },
-    {
-     "source": "VnExpress",
-     "title": "Hãng ôtô Trung Quốc phóng vệ tinh phủ sóng kết nối thiết bị",
-     "url": "https://vnexpress.net/hang-oto-trung-quoc-phong-ve-tinh-phu-song-ket-noi-thiet-bi-5160703.html",
-     "summary": "Geely hoàn thành triển khai 72 vệ tinh quỹ đạo thấp để kết nối cho ôtô và nhiều loại thiết bị tại những khu vực không có sóng di động.",
-     "topic": "Công nghệ"
-    },
-    {
-     "source": "Tuổi Trẻ",
-     "title": "Năm 2027, một người có thể vận hành cả doanh nghiệp nhờ AI?",
-     "url": "https://tuoitre.vn/nam-2027-mot-nguoi-co-the-van-hanh-ca-doanh-nghiep-nho-ai-100261226173243274.htm",
-     "summary": "Năm 2027 được dự báo sẽ chứng kiến sự phát triển mạnh mẽ của mô hình doanh nghiệp một người (One-Person Company - OPC) nhờ sự hỗ trợ của AI.",
-     "topic": "Công nghệ"
-    },
-    {
-     "source": "Thanh Niên",
-     "title": "Microsoft giúp SSD NVMe trên Windows 11 nhanh hơn",
-     "url": "https://thanhnien.vn/microsoft-giup-ssd-nvme-tren-windows-11-nhanh-hon-185261227133250934.htm",
-     "summary": "Windows 11 sắp đổi cách giao tiếp với ổ SSD NVMe, giúp ổ cứng hoạt động nhanh hơn mà không cần phần cứng mới.",
-     "topic": "Công nghệ"
-    },
-    {
-     "source": "VnExpress",
-     "title": "Bàn phản lưới 'lạ lùng nhất' ở Anh",
-     "url": "https://vnexpress.net/ban-phan-luoi-la-lung-nhat-o-anh-5160672.html",
-     "summary": "Thủ môn và hậu vệ Cambridge United mắc liên tiếp những sai lầm khó tin, và thủng lưới trong trận thua Notts County 0-2 ở League One (hạng Ba Anh).",
-     "topic": "Thể thao"
-    },
-    {
-     "source": "Tuổi Trẻ",
-     "title": "U23 nữ Việt Nam thắng trận giao hữu thứ hai ở Trung Quốc",
-     "url": "https://tuoitre.vn/u23-nu-viet-nam-thang-tran-giao-huu-thu-hai-o-trung-quoc-100261227151227915.htm",
-     "summary": "Sáng 27-12, đội tuyển U23 nữ Việt Nam thắng trận giao hữu thứ hai trong đợt tập huấn ở Trung Quốc, khi đánh bại đội U18 nữ Quảng Châu với tỉ số 5-0.",
-     "topic": "Thể thao"
-    },
-    {
-     "source": "Thanh Niên",
-     "title": "Cú hích của đội Trường ĐH Công nghệ Đồng Nai cho khát vọng đổi màu huy chương",
-     "url": "https://thanhnien.vn/cu-hich-cua-doi-truong-dh-cong-nghe-dong-nai-cho-khat-vong-doi-mau-huy-chuong-185261227175243132.htm",
-     "summary": "Hai lần giành hạng ba giải bóng đá Thanh Niên sinh viên Việt Nam đã tạo nên dấu ấn đáng tự hào cho Trường ĐH Công nghệ Đồng Nai. Với cú hích từ chức vô địch giải Becamex mới đây, đội quyết tâm đổi màu huy chương.",
-     "topic": "Thể thao"
-    },
-    {
-     "source": "Dân Trí",
-     "title": "Ngôi sao gốc Việt đắt giá nhất lập siêu phẩm khi đá phủi ở Việt Nam",
-     "url": "https://dantri.com.vn/the-thao/ngoi-sao-goc-viet-dat-gia-nhat-lap-sieu-pham-khi-da-phui-o-viet-nam-20261227180805324.htm",
-     "summary": "(Dân trí) - Ibrahim Maza, tiền đạo gốc Việt có giá trị 65 triệu euro (hơn 1.800 tỷ đồng), đã lập siêu phẩm trên sân phủi khi tranh thủ về quê ngoại ở Việt Nam để nghỉ đông.",
      "topic": "Thể thao"
     }
    ]
